@@ -1,4 +1,19 @@
 {
-  "items": [],
-  "updated_at": "2026-11-30T08:42:02.718578+00:00"
+  "items": [
+    {
+      "id": 1,
+      "ts": "2026-11-30T08:43:55.183190+00:00",
+      "kind": "system",
+      "mint": null,
+      "name": null,
+      "agent": "desk",
+      "title": "Ticket check",
+      "detail": "tickets bumped to $47.50 = 23.75% of stack",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    }
+  ],
+  "updated_at": "2026-11-30T08:43:55.190710+00:00"
 }
