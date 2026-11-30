@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 47,
+      "ts": "2026-11-30T18:16:46.074544+00:00",
+      "kind": "scan_kill",
+      "mint": "6oNyWZ2t3vb7yeHyiGVPMJZboH6qSBmiPYc6tNPqpump",
+      "name": "The Big Short",
+      "agent": "scanner",
+      "title": "The Big Short",
+      "detail": "top 10 hold 38%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 46,
+      "ts": "2026-11-30T18:16:45.950001+00:00",
+      "kind": "scan_kill",
+      "mint": "DY7DnwnoaYf8vJYCAV7TNhhMBaFoEu7TYwQisCY9pump",
+      "name": "\ud83d\udc38 Moon Frog",
+      "agent": "scanner",
+      "title": "\ud83d\udc38 Moon Frog",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 45,
       "ts": "2026-11-30T18:15:42.317282+00:00",
       "kind": "system",
@@ -631,5 +659,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T18:16:44.274832+00:00"
+  "updated_at": "2026-11-30T18:17:45.626483+00:00"
 }

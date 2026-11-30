@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6oNyWZ2t3vb7yeHyiGVPMJZboH6qSBmiPYc6tNPqpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Big Short",
+    "symbol": "SHORT",
+    "pool": "E8iLPHMTjmqzQm1F4LA6V2vpzYzfDKRAVxP316TWApU9",
     "chain": "solana",
     "creator": "KVsaqc48hbB3bqmqkDAwQ9EC8Sig2hAm1kejcppKpSj",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-11-30T18:15:58.628861+00:00",
     "first_seen_at": "2026-11-30T18:15:58.628954+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T18:16:45.951478+00:00",
+      "price_usd": 1.82e-05,
+      "volume_m5": 10706.18
+    }
+  ],
   "link": "https://fomo.family/coin?address=6oNyWZ2t3vb7yeHyiGVPMJZboH6qSBmiPYc6tNPqpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-11-30T18:16:44.275716+00:00"
+  "scan": {
+    "id": 35,
+    "mint": "6oNyWZ2t3vb7yeHyiGVPMJZboH6qSBmiPYc6tNPqpump",
+    "ts": "2026-11-30T18:16:46.073094+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 37.96529694263285,
+    "h1_change_pct": 774.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 38%"
+  },
+  "updated_at": "2026-11-30T18:17:45.627922+00:00"
 }
