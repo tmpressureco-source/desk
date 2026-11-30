@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 58,
+      "ts": "2026-11-30T19:52:01.728879+00:00",
+      "kind": "scan_kill",
+      "mint": "EDMJHTgNHpDUJK4foh5JAN48inxNRtviJgN6ZMhMpump",
+      "name": "\ud83d\udc38 Moon Frog",
+      "agent": "scanner",
+      "title": "\ud83d\udc38 Moon Frog",
+      "detail": "top 10 hold 97%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 57,
+      "ts": "2026-11-30T19:52:01.628525+00:00",
+      "kind": "scan_kill",
+      "mint": "HAdjyZWnL6B1v9JtrUngfZQZ6xWygwVKWrH6Rzi6pump",
+      "name": "lin",
+      "agent": "scanner",
+      "title": "lin",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 56,
       "ts": "2026-11-30T19:14:01.984258+00:00",
       "kind": "scan_kill",
@@ -785,5 +813,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T19:51:02.902078+00:00"
+  "updated_at": "2026-11-30T19:52:04.483580+00:00"
 }

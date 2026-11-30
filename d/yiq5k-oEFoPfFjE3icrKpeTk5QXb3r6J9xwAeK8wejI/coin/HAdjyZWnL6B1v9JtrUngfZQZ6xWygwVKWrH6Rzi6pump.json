@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "HAdjyZWnL6B1v9JtrUngfZQZ6xWygwVKWrH6Rzi6pump",
+    "name": "lin",
+    "symbol": "lin",
+    "pool": "9axcZVTXDEjyg3R9RnGduhqwiiJSTtRiUoHDuoRFgqh",
+    "chain": "solana",
+    "creator": "CRqxuT4kYKHuEvhWFvoA3357syhpcrJu5Up55X3sSPGg",
+    "creator_balance_at_migration": 1.4930457199753,
+    "migrated_at": "2026-11-30T19:51:19.062334+00:00",
+    "first_seen_at": "2026-11-30T19:51:19.062487+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T19:52:01.442087+00:00",
+      "price_usd": 3.037e-07,
+      "volume_m5": 1175.7
+    }
+  ],
+  "link": "https://fomo.family/coin?address=HAdjyZWnL6B1v9JtrUngfZQZ6xWygwVKWrH6Rzi6pump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 45,
+    "mint": "HAdjyZWnL6B1v9JtrUngfZQZ6xWygwVKWrH6Rzi6pump",
+    "ts": "2026-11-30T19:52:01.627083+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.98201432699254,
+    "h1_change_pct": -83.05,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-11-30T19:52:04.484525+00:00"
+}
