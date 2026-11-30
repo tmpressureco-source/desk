@@ -1,0 +1,47 @@
+STEP 2 proofs / STEP 3 hosting check
+Time: 2026-11-29 ~23:37–23:43 America/Los_Angeles
+
+Live mint from PumpPortal subscribeMigration:
+  Dx7YzRpxZa1yDDvRZSMnXhrkbavhdSxj6JnKuQMpump  (AI BUBBLE / BUBBLE)
+  signature: 2stT3ZrtkvLa1K6DADygjY6BeUHsGRvgzgt9WD9hGokBGTGLGiTSZZfpj4aNUXccyK79PYQcGviA3iF8G4rqCEML
+  txType: migrate
+  pool: "pump-amm"   (string, not a pair address)
+  creator: not in message
+
+DexScreener pairAddress (the actual pool):
+  A5Cfw9bWhiVLe37Bg9XVkLxYudsY46ru6azHob535rdo  dexId=pumpswap
+  First read was empty (too new); a later retry ~1 min after migration returned 1 pair.
+
+RugCheck report: 200, creator AFtWvuTn6becR6u7Mv4MYbqKzuVsB2X8exAr9C3453Fs, creatorBalance 0
+  markets[0].pubkey matches pairAddress, marketType=pump_fun_amm, lp.lpLockedPct=100
+  No burned-percent key.
+  insiders/graph for this mint: 200 with body []
+
+Insiders graph schema (DIFFERENT mint CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27):
+  top-level array of networks: net_id, network_type, nodes, links, relatedMint
+  nodes: {id, participant, holdings}
+  links: {source, target}
+  no "edges" key
+
+RPC:
+  getSlot: 200, slot observed
+  getAccountInfo jsonParsed: Token-2022 mint, mintAuthority=null, freezeAuthority=null,
+    supply/decimals present, extensions metadataPointer + tokenMetadata
+  getTokenSupply: 200
+  getTokenLargestAccounts: 429 Too many requests (default public RPC)
+  getProgramAccounts:
+    Tokenkeg + dataSize 165 + memcmp mint offset 0: 200, account_count=0
+      (expected: this mint is Token-2022)
+    Token-2022 + memcmp mint offset 0, jsonParsed: 200, account_count=168
+      (152 nonzero balance, 0 observed delegate fields, space=170)
+
+Hosting:
+  Box has no inbound public TCP (0.0.0.0:8787 open locally; public IP:port timed out).
+  Outbound DNS/TCP is intercepted by the SAND egress proxy (198.18.0.1, Pingora).
+  cloudflared 2026.11.2 quick tunnel issued https://*.trycloudflare.com but could not
+  reach Cloudflare edge (QUIC and HTTP/2 on 7844 failed). Fetch of the public URL
+  returned Cloudflare 1033 (tunnel not connected).
+  SSH reverse tunnels (localhost.run, serveo.net) failed: port 22 intercepted,
+  HTTP/1.1 400 from Pingora instead of an SSH banner.
+  localtunnel issued https://violet-toes-cry.loca.lt; fetch returned 502 Bad Gateway.
+  Verdict: plan A (public HTTPS from this box, required for web push) is not possible.

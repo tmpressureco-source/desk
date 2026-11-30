@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#000000">
+  <title>Desk</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <div class="brand">Desk</div>
+      <div class="pills">
+        <span class="pill paper" id="mode-pill">PAPER</span>
+        <span class="pill off" id="agents-pill">Agents off</span>
+      </div>
+    </header>
+    <main>
+      <section id="state-loading" class="state loading">
+        <h3>Loading</h3>
+        <p class="dots">···</p>
+      </section>
+      <section id="state-error" class="state error hidden">
+        <h3>Can't reach the desk</h3>
+        <p id="error-detail">Open the private link you were sent.</p>
+        <p><button class="btn" id="retry-btn" type="button">Try again</button></p>
+      </section>
+      <section id="screens" class="hidden">
+        <div id="tab-home" class="tab active">
+          <div class="balance">
+            <div class="label">Paper stack</div>
+            <div class="num" id="balance">—</div>
+            <div class="sub" id="ticket-line"></div>
+          </div>
+          <div class="card">
+            <h2>Tonight</h2>
+            <div class="chart-wrap"><canvas id="home-chart" width="600" height="240"></canvas></div>
+            <p class="note" id="home-note">Agents are not running yet. Balance is the paper starting stack.</p>
+          </div>
+          <div class="card" id="positions-card">
+            <h2>Positions</h2>
+            <div id="positions-empty" class="state" style="padding:24px 8px">
+              <h3>No open positions</h3>
+              <p>When the night starts, open trades will land here.</p>
+            </div>
+            <div id="positions-list"></div>
+          </div>
+        </div>
+        <div id="tab-agents" class="tab">
+          <div class="agents-grid" id="agents-grid"></div>
+          <p class="note" style="margin:8px 4px 0">Scanner, Auditor, Analyst, Executor and Risk are in this process, but the night is not started.</p>
+        </div>
+        <div id="tab-activity" class="tab">
+          <div id="activity-empty" class="state">
+            <h3>No activity yet</h3>
+            <p>Fills, skips and exits will show up here.</p>
+          </div>
+          <div id="activity-list"></div>
+        </div>
+        <div id="tab-account" class="tab">
+          <div class="card">
+            <h2>Account</h2>
+            <div class="row"><span class="k">FOMO</span><span class="v" id="fomo-handle">—</span></div>
+            <div class="row"><span class="k">Notifier</span><span class="v" id="notifier">—</span></div>
+            <div class="row"><span class="k">Analyst</span><span class="v" id="analyst-mode">—</span></div>
+            <div class="row"><span class="k">Mode</span><span class="v">PAPER</span></div>
+          </div>
+          <div class="card settings" id="settings-card">
+            <h2>Settings</h2>
+            <p class="note">Read-only in this shell. Changes will go through the desk process.</p>
+            <div id="settings-rows"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <nav class="tabs" aria-label="Tabs">
+      <button type="button" data-tab="home" class="active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-8.5Z"/></svg>
+        Home
+      </button>
+      <button type="button" data-tab="agents">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="8" r="2.2"/><circle cx="17" cy="8" r="2.2"/><circle cx="12" cy="16" r="2.2"/></svg>
+        Agents
+      </button>
+      <button type="button" data-tab="activity">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 6h14M5 12h10M5 18h7"/></svg>
+        Activity
+      </button>
+      <button type="button" data-tab="account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="3"/><path d="M6 19c1.4-3 3.4-4.5 6-4.5S16.6 16 18 19"/></svg>
+        Account
+      </button>
+    </nav>
+  </div>
+  <script src="chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

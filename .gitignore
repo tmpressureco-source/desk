@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/*.log
+logs/raw/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.venv/
+bin/cloudflared
+web/d/
