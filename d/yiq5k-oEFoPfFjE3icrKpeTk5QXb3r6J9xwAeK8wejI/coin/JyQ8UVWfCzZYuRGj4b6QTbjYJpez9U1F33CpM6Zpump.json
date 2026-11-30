@@ -1,17 +1,23 @@
 {
   "coin": {
     "mint": "JyQ8UVWfCzZYuRGj4b6QTbjYJpez9U1F33CpM6Zpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "US bitcoin reserve",
+    "symbol": "USBR",
+    "pool": "GfT8K3kn73xchiJ622EoBsh6GUxz3jfdK6DHh1uHzS26",
     "chain": "solana",
     "creator": "8S9ceeAMKmuAYuK2A56BUWXkVrg7r5zcVDFSB2rWP8ZW",
     "creator_balance_at_migration": 79.31031015615225,
     "migrated_at": "2026-11-30T09:09:26.046704+00:00",
     "first_seen_at": "2026-11-30T09:09:26.046813+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T09:12:27.316842+00:00",
+      "price_usd": 0.009715,
+      "volume_m5": 105301.12
+    }
+  ],
   "link": "https://fomo.family/coin?address=JyQ8UVWfCzZYuRGj4b6QTbjYJpez9U1F33CpM6Zpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "updated_at": "2026-11-30T09:12:24.464476+00:00"
+  "updated_at": "2026-11-30T09:13:25.689164+00:00"
 }

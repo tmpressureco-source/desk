@@ -130,9 +130,14 @@
       "ts": "2026-11-30T09:12:11.507673+00:00",
       "price_usd": 4.76e-05,
       "volume_m5": 4340.74
+    },
+    {
+      "ts": "2026-11-30T09:12:25.832085+00:00",
+      "price_usd": 4.76e-05,
+      "volume_m5": 4340.74
     }
   ],
   "link": "https://fomo.family/coin?address=EKww2gBLuZUA4J4SJugF84WfWYmKiVEGuXBqNu81pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "updated_at": "2026-11-30T09:12:24.464748+00:00"
+  "updated_at": "2026-11-30T09:13:25.689491+00:00"
 }
