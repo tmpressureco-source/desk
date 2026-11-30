@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 62,
+      "ts": "2026-11-30T21:07:24.382092+00:00",
+      "kind": "scan_kill",
+      "mint": "742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump",
+      "name": "PQC Wallet",
+      "agent": "scanner",
+      "title": "PQC Wallet",
+      "detail": "top 10 hold 39%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 61,
+      "ts": "2026-11-30T21:07:24.297806+00:00",
+      "kind": "scan_kill",
+      "mint": "GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump",
+      "name": "Luna",
+      "agent": "scanner",
+      "title": "Luna",
+      "detail": "top 10 hold 27%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 60,
       "ts": "2026-11-30T20:14:09.462730+00:00",
       "kind": "scan_kill",
@@ -841,5 +869,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T21:06:51.977985+00:00"
+  "updated_at": "2026-11-30T21:07:53.409412+00:00"
 }
