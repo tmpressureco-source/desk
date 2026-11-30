@@ -10,23 +10,23 @@
   "agents": {
     "scanner": {
       "status": "idle",
-      "heartbeat": "2026-11-30T10:19:28.873337+00:00"
+      "heartbeat": "2026-11-30T18:15:42.318160+00:00"
     },
     "auditor": {
       "status": "idle",
-      "heartbeat": "2026-11-30T10:20:40.490147+00:00"
+      "heartbeat": "2026-11-30T18:15:42.318480+00:00"
     },
     "analyst": {
       "status": "idle",
-      "heartbeat": "2026-11-30T10:20:40.495405+00:00"
+      "heartbeat": "2026-11-30T18:15:42.318876+00:00"
     },
     "executor": {
       "status": "idle",
-      "heartbeat": "2026-11-30T10:20:40.496535+00:00"
+      "heartbeat": "2026-11-30T18:15:42.319056+00:00"
     },
     "risk": {
       "status": "idle",
-      "heartbeat": "2026-11-30T10:20:40.500624+00:00"
+      "heartbeat": "2026-11-30T18:15:42.331688+00:00"
     }
   },
   "positions": [],
@@ -116,13 +116,24 @@
     "+8014% in 1h": 1,
     "liq $10.5K": 1,
     "liq $14.2K": 1,
+    "liq $2.9K": 1,
+    "liq $20.4K": 1,
     "liq $3": 1,
     "liq $6": 1,
-    "top 10 hold 100%": 1,
+    "never qualified": 2,
+    "top 10 hold 100%": 7,
+    "top 10 hold 41%": 1,
+    "top 10 hold 46%": 1,
     "top 10 hold 50%": 1,
+    "top 10 hold 59%": 1,
+    "top 10 hold 62%": 1,
     "top 10 hold 64%": 1,
     "top 10 hold 71%": 1,
-    "top 10 hold 89%": 1
+    "top 10 hold 87%": 1,
+    "top 10 hold 89%": 1,
+    "top 10 hold 95%": 2,
+    "top 10 hold 96%": 2,
+    "top 10 hold 99%": 1
   },
-  "updated_at": "2026-11-30T10:20:52.634702+00:00"
+  "updated_at": "2026-11-30T18:15:42.332973+00:00"
 }

@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump",
+    "name": "FORTNITE INFINITE",
+    "symbol": "INFINITE",
+    "pool": "EUnrNcfk5Q4CfzDfajPNup6JZnW6cAe165RY97ZsA7cr",
+    "chain": "solana",
+    "creator": "5W4qr8tUsymqj9RxDH7TcAS9azUmQTLv84VdijXNPELm",
+    "creator_balance_at_migration": null,
+    "migrated_at": "2026-11-30T14:12:43.367177+00:00",
+    "first_seen_at": "2026-11-30T14:12:43.367392+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T14:13:41.676421+00:00",
+      "price_usd": 9.495e-05,
+      "volume_m5": 4762.93
+    }
+  ],
+  "link": "https://fomo.family/coin?address=GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 17,
+    "mint": "GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump",
+    "ts": "2026-11-30T14:13:41.788849+00:00",
+    "liquidity_usd": 20443.87,
+    "top10_pct": 57.4054391067094,
+    "h1_change_pct": 83.46,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $20.4K"
+  },
+  "updated_at": "2026-11-30T18:15:42.338266+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "Hyokoz2YqtCz9bhg8XNrJucfUhZjZqCSzVfw3fz2pump",
+    "name": "Papadacity",
+    "symbol": "Papadacity",
+    "pool": "DYZWJz1LbWHDqKH19wLvBDDyNTf5UG3u3QxFgA5wLP7r",
+    "chain": "solana",
+    "creator": "Gze7LaZrbavuASq27UU2ebUumN1SzQMGVG8krh9mBDP5",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T16:08:47.614400+00:00",
+    "first_seen_at": "2026-11-30T16:08:47.614624+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=Hyokoz2YqtCz9bhg8XNrJucfUhZjZqCSzVfw3fz2pump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 27,
+    "mint": "Hyokoz2YqtCz9bhg8XNrJucfUhZjZqCSzVfw3fz2pump",
+    "ts": "2026-11-30T16:10:10.150911+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.99999999999999,
+    "h1_change_pct": null,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-11-30T18:15:42.335799+00:00"
+}

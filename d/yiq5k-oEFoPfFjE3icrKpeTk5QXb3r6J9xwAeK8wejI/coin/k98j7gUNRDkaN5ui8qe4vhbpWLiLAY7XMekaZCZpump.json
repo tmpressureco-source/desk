@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "k98j7gUNRDkaN5ui8qe4vhbpWLiLAY7XMekaZCZpump",
+    "name": "TomPearlTheReal",
+    "symbol": "TPTR",
+    "pool": "8YmpWRu6VTNyNubJWgdv6GwMbnmcixnsqeE5KzVJF6Kv",
+    "chain": "solana",
+    "creator": "9Z3689J9GgYeXvGRoRTniwiynPXWDAb4JdhCJi5jbZw2",
+    "creator_balance_at_migration": 15.67270927194625,
+    "migrated_at": "2026-11-30T14:13:08.373134+00:00",
+    "first_seen_at": "2026-11-30T14:13:08.373405+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T14:13:41.790975+00:00",
+      "price_usd": 1.296e-08,
+      "volume_m5": 914.15
+    }
+  ],
+  "link": "https://fomo.family/coin?address=k98j7gUNRDkaN5ui8qe4vhbpWLiLAY7XMekaZCZpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 18,
+    "mint": "k98j7gUNRDkaN5ui8qe4vhbpWLiLAY7XMekaZCZpump",
+    "ts": "2026-11-30T14:13:41.904853+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 96.0220462794937,
+    "h1_change_pct": -99.34,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 96%"
+  },
+  "updated_at": "2026-11-30T18:15:42.338081+00:00"
+}

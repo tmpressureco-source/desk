@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "FW7txUzKcHm54ZekhkNRUv7d78Uw9bBu2omY6Dxzpump",
+    "name": "how would you though",
+    "symbol": "dead",
+    "pool": "2BPC4fRUYsMtjYDwiLbTVUFftBLNBdhdxDq4fp6YTcPE",
+    "chain": "solana",
+    "creator": "FJ5R8zHehjLt1WcQW7ris4ryLSe5eQMfqcTKg2bVbGVs",
+    "creator_balance_at_migration": 2.26165414939375,
+    "migrated_at": "2026-11-30T16:11:19.392782+00:00",
+    "first_seen_at": "2026-11-30T16:11:19.400072+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T16:12:10.522819+00:00",
+      "price_usd": 1.577e-08,
+      "volume_m5": 4976.27
+    }
+  ],
+  "link": "https://fomo.family/coin?address=FW7txUzKcHm54ZekhkNRUv7d78Uw9bBu2omY6Dxzpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 29,
+    "mint": "FW7txUzKcHm54ZekhkNRUv7d78Uw9bBu2omY6Dxzpump",
+    "ts": "2026-11-30T16:12:10.701636+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 95.43747893499196,
+    "h1_change_pct": -99.21,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 95%"
+  },
+  "updated_at": "2026-11-30T18:15:42.335439+00:00"
+}

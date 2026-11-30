@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "3ZLBQyUYfnaxdqcbs5JPb4A3QoLkZQoct6V1pXarpump",
+    "name": "MOON CAT ",
+    "symbol": "MOAT",
+    "pool": "KZy6aReKW4QecCJP2LoYqFvCBzW6bcuEkQk9f4CZoo1",
+    "chain": "solana",
+    "creator": "67rFyRsUdNPQA2Roj5CCUg3CC5v8KUzm8jQjiJ26oA7n",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T15:10:15.192343+00:00",
+    "first_seen_at": "2026-11-30T15:10:15.192521+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T15:10:29.256911+00:00",
+      "price_usd": 1.061e-08,
+      "volume_m5": 56.32
+    }
+  ],
+  "link": "https://fomo.family/coin?address=3ZLBQyUYfnaxdqcbs5JPb4A3QoLkZQoct6V1pXarpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 22,
+    "mint": "3ZLBQyUYfnaxdqcbs5JPb4A3QoLkZQoct6V1pXarpump",
+    "ts": "2026-11-30T15:10:29.365407+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": -51.98,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-11-30T18:15:42.337101+00:00"
+}

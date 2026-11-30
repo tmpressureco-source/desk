@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "HM77oPsQm1tAbWXWWjdcB1fpgW7ZJ3Nn5ijgVrs3pump",
+    "name": null,
+    "symbol": null,
+    "pool": null,
+    "chain": "solana",
+    "creator": "9Ur6adVi5CrReAZKPkWhfLMSqVKLFHjdqJSNMY1Pmkjv",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T15:08:13.414637+00:00",
+    "first_seen_at": "2026-11-30T15:08:13.414893+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=HM77oPsQm1tAbWXWWjdcB1fpgW7ZJ3Nn5ijgVrs3pump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 25,
+    "mint": "HM77oPsQm1tAbWXWWjdcB1fpgW7ZJ3Nn5ijgVrs3pump",
+    "ts": "2026-11-30T16:09:09.662544+00:00",
+    "liquidity_usd": null,
+    "top10_pct": null,
+    "h1_change_pct": null,
+    "age_min": 60,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-11-30T18:15:42.337301+00:00"
+}

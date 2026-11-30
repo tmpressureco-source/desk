@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "FfCDwTGoGHBS5tPUziGdotUy6CBiE4fG8LYkrrpWpump",
+    "name": "IShowSpeed",
+    "symbol": "Speed",
+    "pool": "QGRaWAH2AzbVAjgY6pnfWkgL2jBvk5rfPuB4Cb43jJk",
+    "chain": "solana",
+    "creator": "8GMUYXEmqxYjLz3n2DindiFp7PLf3QC6r7UywjeEo6fw",
+    "creator_balance_at_migration": 11.1747204411897,
+    "migrated_at": "2026-11-30T14:12:01.727949+00:00",
+    "first_seen_at": "2026-11-30T14:12:01.728231+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T14:12:41.302647+00:00",
+      "price_usd": 2.144e-05,
+      "volume_m5": 7812.13
+    }
+  ],
+  "link": "https://fomo.family/coin?address=FfCDwTGoGHBS5tPUziGdotUy6CBiE4fG8LYkrrpWpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 15,
+    "mint": "FfCDwTGoGHBS5tPUziGdotUy6CBiE4fG8LYkrrpWpump",
+    "ts": "2026-11-30T14:12:41.389929+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 59.29115323356574,
+    "h1_change_pct": 773.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 59%"
+  },
+  "updated_at": "2026-11-30T18:15:42.338648+00:00"
+}

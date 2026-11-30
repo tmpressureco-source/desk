@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "GKJFjz1UxB83fXtj4riooFY3vedtJqJbAegggCuXGSwM",
+    "name": "Jimmy Rustles",
+    "symbol": "JIMMY",
+    "pool": "6uJXKDak6gF5G9qoJoSNSXFhmA4RkMvyost9dmVkM1uk",
+    "chain": "solana",
+    "creator": "cpRgiBgayhRjXc8HG2XF6W3TxcAxturi9QCJuhyTJSY",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T14:12:28.218257+00:00",
+    "first_seen_at": "2026-11-30T14:12:28.218376+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=GKJFjz1UxB83fXtj4riooFY3vedtJqJbAegggCuXGSwM&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 16,
+    "mint": "GKJFjz1UxB83fXtj4riooFY3vedtJqJbAegggCuXGSwM",
+    "ts": "2026-11-30T14:13:41.673509+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": null,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-11-30T18:15:42.338444+00:00"
+}

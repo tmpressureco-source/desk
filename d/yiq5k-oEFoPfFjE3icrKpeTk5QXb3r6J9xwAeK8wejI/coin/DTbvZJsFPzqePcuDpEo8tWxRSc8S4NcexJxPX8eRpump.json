@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "DTbvZJsFPzqePcuDpEo8tWxRSc8S4NcexJxPX8eRpump",
+    "name": "makemerich",
+    "symbol": "mmrich",
+    "pool": "EyuH8FxgsoUutTurJEFXokhEez2niqMy2uU5XaTKmxDi",
+    "chain": "solana",
+    "creator": "GdTf8WxuDisy3J2u1tnTSzMXZjScJRibRq5QFupL95Ws",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T16:10:37.022837+00:00",
+    "first_seen_at": "2026-11-30T16:10:37.023226+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T16:11:10.249922+00:00",
+      "price_usd": 3.686e-09,
+      "volume_m5": 182.36
+    }
+  ],
+  "link": "https://fomo.family/coin?address=DTbvZJsFPzqePcuDpEo8tWxRSc8S4NcexJxPX8eRpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 28,
+    "mint": "DTbvZJsFPzqePcuDpEo8tWxRSc8S4NcexJxPX8eRpump",
+    "ts": "2026-11-30T16:11:10.420288+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 96.0184638821185,
+    "h1_change_pct": -99.81,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 96%"
+  },
+  "updated_at": "2026-11-30T18:15:42.335626+00:00"
+}

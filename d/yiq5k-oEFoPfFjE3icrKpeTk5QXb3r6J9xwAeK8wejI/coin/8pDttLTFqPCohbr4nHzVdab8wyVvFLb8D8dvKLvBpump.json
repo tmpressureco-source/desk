@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "8pDttLTFqPCohbr4nHzVdab8wyVvFLb8D8dvKLvBpump",
+    "name": "EVERYONE BUY",
+    "symbol": "BUY",
+    "pool": "HujfLwCkSXVMymfhsUWUgMhdw5S7QoSiNkCMKFYkbcU3",
+    "chain": "solana",
+    "creator": "EBUk36ywDbXcGasXauPKL5Wix89HoWeeXN2iwAdYfyEk",
+    "creator_balance_at_migration": 35.6827505322829,
+    "migrated_at": "2026-11-30T16:14:44.684509+00:00",
+    "first_seen_at": "2026-11-30T16:14:44.684638+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=8pDttLTFqPCohbr4nHzVdab8wyVvFLb8D8dvKLvBpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 30,
+    "mint": "8pDttLTFqPCohbr4nHzVdab8wyVvFLb8D8dvKLvBpump",
+    "ts": "2026-11-30T16:16:11.106860+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.99999999999999,
+    "h1_change_pct": null,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-11-30T18:15:42.335267+00:00"
+}

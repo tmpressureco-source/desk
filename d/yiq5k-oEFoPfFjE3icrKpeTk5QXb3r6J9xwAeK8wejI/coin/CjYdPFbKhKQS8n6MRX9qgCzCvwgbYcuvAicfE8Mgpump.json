@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "CjYdPFbKhKQS8n6MRX9qgCzCvwgbYcuvAicfE8Mgpump",
+    "name": "bull + fish = bullish",
+    "symbol": "bullish",
+    "pool": "2MiuyTrvBwNqSVrkfAr4MedxQYoiU1ns6hgt4XEJx5fW",
+    "chain": "solana",
+    "creator": "9iaawVBEsFG35PSwd4PahwT8fYNQe9XYuRdWm872dUqY",
+    "creator_balance_at_migration": 0.3190861069733829,
+    "migrated_at": "2026-11-30T16:16:26.132094+00:00",
+    "first_seen_at": "2026-11-30T16:16:26.132227+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T16:17:11.217862+00:00",
+      "price_usd": 4.915e-10,
+      "volume_m5": 662.75
+    }
+  ],
+  "link": "https://fomo.family/coin?address=CjYdPFbKhKQS8n6MRX9qgCzCvwgbYcuvAicfE8Mgpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 31,
+    "mint": "CjYdPFbKhKQS8n6MRX9qgCzCvwgbYcuvAicfE8Mgpump",
+    "ts": "2026-11-30T16:17:11.365185+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.30760901025016,
+    "h1_change_pct": -99.98,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-11-30T18:15:42.335088+00:00"
+}
