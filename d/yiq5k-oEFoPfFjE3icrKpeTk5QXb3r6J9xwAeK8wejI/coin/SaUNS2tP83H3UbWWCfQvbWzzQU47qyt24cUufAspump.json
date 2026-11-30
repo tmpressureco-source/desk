@@ -1,17 +1,23 @@
 {
   "coin": {
     "mint": "SaUNS2tP83H3UbWWCfQvbWzzQU47qyt24cUufAspump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "XDC NETWORK",
+    "symbol": "XDC NET",
+    "pool": "6y3jSHmoFugmb4oWMTjv7WxytoQ1gfLmKSU6zgy7qVSZ",
     "chain": "solana",
     "creator": "4gMLwaV6rW4rin3MoeC4xAfie4NEXLHttTWXrAbPzL9E",
     "creator_balance_at_migration": 79.31,
     "migrated_at": "2026-11-30T09:15:19.323500+00:00",
     "first_seen_at": "2026-11-30T09:15:19.323645+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T09:16:30.475146+00:00",
+      "price_usd": 0.004789,
+      "volume_m5": 97149.31
+    }
+  ],
   "link": "https://fomo.family/coin?address=SaUNS2tP83H3UbWWCfQvbWzzQU47qyt24cUufAspump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "updated_at": "2026-11-30T09:16:29.246915+00:00"
+  "updated_at": "2026-11-30T09:17:30.426354+00:00"
 }
