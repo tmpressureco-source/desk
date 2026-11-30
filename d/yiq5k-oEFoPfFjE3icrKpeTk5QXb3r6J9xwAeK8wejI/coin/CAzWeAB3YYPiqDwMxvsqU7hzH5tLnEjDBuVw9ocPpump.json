@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "CAzWeAB3YYPiqDwMxvsqU7hzH5tLnEjDBuVw9ocPpump",
+    "name": "Anthropic",
+    "symbol": "Ant",
+    "pool": "BEEtiGagtBfmKT5UbUYGmnJD7Y6FRMzDwg1RsVqxKRBc",
+    "chain": "solana",
+    "creator": "Gtj9CfbKkKw62KiD4ZzCLw45iBoV9TDnjxSN2PzDhBjT",
+    "creator_balance_at_migration": 1.385540106439,
+    "migrated_at": "2026-11-30T19:10:00.685618+00:00",
+    "first_seen_at": "2026-11-30T19:10:00.685809+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T19:10:00.864078+00:00",
+      "price_usd": 1.227e-08,
+      "volume_m5": 191.91
+    }
+  ],
+  "link": "https://fomo.family/coin?address=CAzWeAB3YYPiqDwMxvsqU7hzH5tLnEjDBuVw9ocPpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 40,
+    "mint": "CAzWeAB3YYPiqDwMxvsqU7hzH5tLnEjDBuVw9ocPpump",
+    "ts": "2026-11-30T19:10:01.003632+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": -99.38,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-11-30T19:10:07.977173+00:00"
+}
