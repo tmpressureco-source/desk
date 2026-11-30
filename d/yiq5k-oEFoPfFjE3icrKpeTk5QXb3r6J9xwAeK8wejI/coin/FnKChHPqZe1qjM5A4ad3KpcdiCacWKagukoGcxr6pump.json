@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "FnKChHPqZe1qjM5A4ad3KpcdiCacWKagukoGcxr6pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Naughty List",
+    "symbol": "NAUGHTY",
+    "pool": "6tFCfUBQbdNgDhaN2t3RjePbU8znGxS9ejbA8SLcJfaZ",
     "chain": "solana",
     "creator": "74BwLDn6bq3kf77TCcuWADHMkFtvS8yZHXyrbUZ7QKP",
     "creator_balance_at_migration": 48.442437920354095,
     "migrated_at": "2026-11-30T18:19:08.220787+00:00",
     "first_seen_at": "2026-11-30T18:19:08.220924+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T18:25:59.965935+00:00",
+      "price_usd": 6.446e-05,
+      "volume_m5": 2152.42
+    }
+  ],
   "link": "https://fomo.family/coin?address=FnKChHPqZe1qjM5A4ad3KpcdiCacWKagukoGcxr6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-11-30T18:25:57.287348+00:00"
+  "scan": {
+    "id": 38,
+    "mint": "FnKChHPqZe1qjM5A4ad3KpcdiCacWKagukoGcxr6pump",
+    "ts": "2026-11-30T18:26:00.079044+00:00",
+    "liquidity_usd": 16679.8,
+    "top10_pct": 83.64896041251562,
+    "h1_change_pct": 21.71,
+    "age_min": 6,
+    "verdict": "kill",
+    "reason": "liq $16.7K"
+  },
+  "updated_at": "2026-11-30T19:08:04.715583+00:00"
 }

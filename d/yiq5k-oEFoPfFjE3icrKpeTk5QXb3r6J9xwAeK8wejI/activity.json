@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 50,
+      "ts": "2026-11-30T18:26:00.079999+00:00",
+      "kind": "scan_kill",
+      "mint": "FnKChHPqZe1qjM5A4ad3KpcdiCacWKagukoGcxr6pump",
+      "name": "Naughty List",
+      "agent": "scanner",
+      "title": "Naughty List",
+      "detail": "liq $16.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 49,
+      "ts": "2026-11-30T18:25:59.965351+00:00",
+      "kind": "scan_kill",
+      "mint": "7SkCN2WnunBdNvzASTu4eFBYhQSDCw1oc1Bx1iqMpump",
+      "name": "CRY PROJECT",
+      "agent": "scanner",
+      "title": "CRY PROJECT",
+      "detail": "top 10 hold 87%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 48,
       "ts": "2026-11-30T18:18:48.692717+00:00",
       "kind": "scan_kill",
@@ -673,5 +701,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T18:25:57.285733+00:00"
+  "updated_at": "2026-11-30T19:08:04.714334+00:00"
 }
