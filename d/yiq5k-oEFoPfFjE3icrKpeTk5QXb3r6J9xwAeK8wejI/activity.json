@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 16,
+      "ts": "2026-11-30T09:26:59.909659+00:00",
+      "kind": "system",
+      "mint": null,
+      "name": null,
+      "agent": "desk",
+      "title": "Ticket check",
+      "detail": "tickets bumped to $47.50 = 23.75% of stack",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 15,
+      "ts": "2026-11-30T09:26:19.190372+00:00",
+      "kind": "scan_kill",
+      "mint": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+      "name": "\u308a\u304f\u304f\u3093",
+      "agent": "scanner",
+      "title": "\u308a\u304f\u304f\u3093",
+      "detail": "liq $10.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 14,
       "ts": "2026-11-30T09:22:14.329324+00:00",
       "kind": "scan_kill",
@@ -197,5 +225,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T09:26:17.712424+00:00"
+  "updated_at": "2026-11-30T09:26:59.923697+00:00"
 }
