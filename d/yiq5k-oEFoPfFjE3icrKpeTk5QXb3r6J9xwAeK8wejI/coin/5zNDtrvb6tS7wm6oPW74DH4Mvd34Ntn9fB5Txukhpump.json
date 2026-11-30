@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "5zNDtrvb6tS7wm6oPW74DH4Mvd34Ntn9fB5Txukhpump",
+    "name": "SpaceXSI.com",
+    "symbol": "SpaceXSI",
+    "pool": "GDtBMymzw8BF7B55x7bi8Sm47GE7aEvZNvGY4GMeg7hU",
+    "chain": "solana",
+    "creator": "EJnEY7BehdEChzaG8EaLCUa1mpS4pyAwCnRnepMGm1xA",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T19:08:39.327201+00:00",
+    "first_seen_at": "2026-11-30T19:08:39.327365+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T19:09:00.526188+00:00",
+      "price_usd": 3.361e-05,
+      "volume_m5": 14819.69
+    }
+  ],
+  "link": "https://fomo.family/coin?address=5zNDtrvb6tS7wm6oPW74DH4Mvd34Ntn9fB5Txukhpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 39,
+    "mint": "5zNDtrvb6tS7wm6oPW74DH4Mvd34Ntn9fB5Txukhpump",
+    "ts": "2026-11-30T19:09:00.713656+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 43.01808075801425,
+    "h1_change_pct": 965.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 43%"
+  },
+  "updated_at": "2026-11-30T19:09:06.186969+00:00"
+}
