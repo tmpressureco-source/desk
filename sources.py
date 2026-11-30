@@ -146,6 +146,14 @@ class Sources:
             return []
         return (result or {}).get("value") or []
 
+    async def get_multiple_accounts(self, addresses: list[str]) -> list:
+        if not addresses:
+            return []
+        result = await self.rpc("getMultipleAccounts", [addresses, {"encoding": "jsonParsed"}])
+        if not result:
+            return [None] * len(addresses)
+        return (result or {}).get("value") or [None] * len(addresses)
+
     async def get_token_accounts_by_owner(self, owner: str, mint: str) -> list[dict]:
         accounts = []
         for program in (TOKEN_PROGRAM, TOKEN_2022_PROGRAM):

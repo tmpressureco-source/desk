@@ -35,7 +35,7 @@ class Scanner:
         silent_s = int(self.cfg.get("scanner.poll_s")) and 120
         while self.running:
             try:
-                await self._session(silent_for=120)
+                await self._session()
                 backoff = 1
             except asyncio.CancelledError:
                 raise
@@ -45,27 +45,23 @@ class Scanner:
                 await asyncio.sleep(backoff)
                 backoff = min(backoff * 2, 60)
 
-    async def _session(self, silent_for: int = 120):
+    async def _session(self):
         log.info("connecting %s", PUMPPORTAL_WS)
+        # aiohttp heartbeat pings keep the socket alive. Do not reconnect
+        # just because the market is quiet (migrations can be minutes apart).
         async with self.sources.session.ws_connect(PUMPPORTAL_WS, heartbeat=30) as ws:
             await ws.send_json({"method": "subscribeMigration"})
             log.info("subscribed subscribeMigration")
-            last = time.monotonic()
             poll = asyncio.create_task(self._poll_loop())
             try:
                 while self.running:
-                    timeout = max(1, silent_for - (time.monotonic() - last))
-                    try:
-                        msg = await asyncio.wait_for(ws.receive(), timeout=timeout)
-                    except asyncio.TimeoutError:
-                        raise ConnectionError(f"silent for {silent_for}s")
+                    msg = await ws.receive()
                     from aiohttp import WSMsgType
 
                     if msg.type in (WSMsgType.CLOSED, WSMsgType.CLOSE, WSMsgType.ERROR):
                         raise ConnectionError(f"ws {msg.type}")
                     if msg.type != WSMsgType.TEXT:
                         continue
-                    last = time.monotonic()
                     try:
                         data = json.loads(msg.data)
                     except json.JSONDecodeError:
@@ -136,6 +132,7 @@ class Scanner:
                 await self.poll_once()
             except RateLimit as e:
                 log.info("429 %s, wait %ss, keeping waiting room", e.source, e.retry_s)
+                self.db.heartbeat(self.name)
                 await asyncio.sleep(e.retry_s)
                 continue
             except asyncio.CancelledError:
@@ -189,7 +186,11 @@ class Scanner:
 
             liq = pair.get("liquidityUsd")
             h1 = (pair.get("priceChange") or {}).get("h1")
-            top10 = await self._top10_pct(mint, pair.get("pairAddress"))
+            try:
+                top10 = await self._top10_pct(mint, pair.get("pairAddress"))
+            except RateLimit:
+                # Keep the room; try again next poll. Do not pass without top-10.
+                raise
 
             reason = None
             if liq is not None and float(liq) < min_liq:
@@ -207,6 +208,11 @@ class Scanner:
                 await self._kill(row, pair, reason, age, top10)
                 continue
 
+            # Do not pass until liquidity and top-10 are both known.
+            if liq is None or top10 is None:
+                log.info("%s waiting on data liq=%s top10=%s age=%s", mint[:8], liq, top10, age)
+                continue
+
             if age >= min_age and not self.db.already_passed(mint):
                 await self._pass(row, pair, age, top10)
 
@@ -219,19 +225,22 @@ class Scanner:
             if raw_supply <= 0:
                 return None
             largest = await self.sources.get_token_largest(mint)
-            # largest items: address (token account), amount, uiAmount...
-            # Need owners. Fetch account info for each.
-            held = []
+            addrs = []
+            amts = []
             for item in largest:
                 addr = item.get("address")
                 amt = int(item.get("amount") or 0)
                 if not addr or amt <= 0:
                     continue
-                info = await self.sources.get_account_info(addr)
+                addrs.append(addr)
+                amts.append(amt)
+            infos = await self.sources.get_multiple_accounts(addrs)
+            held = []
+            for amt, value in zip(amts, infos):
                 owner = None
-                if info:
+                if value:
                     try:
-                        owner = info["result"]["value"]["data"]["parsed"]["info"]["owner"]
+                        owner = value["data"]["parsed"]["info"]["owner"]
                     except Exception:
                         owner = None
                 if owner and pool and owner == pool:
