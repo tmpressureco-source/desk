@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "YEET",
+    "symbol": "YEET",
+    "pool": "6W3KViUzy8n7rZe2WZWDkBUmgBJbeLrxNahfd1vuuBaE",
     "chain": "solana",
     "creator": "LRBHcqq7uDUCLZzTBRjza9BYPoShgJNoEAFqS8HSZpe",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-11-30T21:23:47.606406+00:00",
     "first_seen_at": "2026-11-30T21:23:47.606534+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T22:07:11.753300+00:00",
+      "price_usd": 1.471e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-11-30T22:07:10.030205+00:00"
+  "scan": {
+    "id": 53,
+    "mint": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
+    "ts": "2026-11-30T22:07:11.909260+00:00",
+    "liquidity_usd": 1509.32,
+    "top10_pct": 1.8108866876180685,
+    "h1_change_pct": -94.87,
+    "age_min": 43,
+    "verdict": "kill",
+    "reason": "liq $1.5K"
+  },
+  "updated_at": "2026-11-30T22:08:11.587697+00:00"
 }
