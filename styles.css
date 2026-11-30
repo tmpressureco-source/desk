@@ -131,3 +131,35 @@ nav.tabs button svg { width: 22px; height: 22px; }
 nav.tabs button.active { color: var(--lime); }
 .chart-wrap { height: 140px; margin-top: 8px; }
 .hidden { display: none !important; }
+
+.agent-card .hb { margin-top: 8px; font-size: 10px; color: var(--dim); font-variant-numeric: tabular-nums; }
+.layers { margin-top: 8px; }
+.layer {
+  display: grid;
+  grid-template-columns: 18px 1fr auto auto;
+  gap: 8px;
+  align-items: baseline;
+  padding: 6px 0;
+  border-top: 0.5px solid var(--line);
+  font-size: 13px;
+}
+.layer:first-child { border-top: 0; }
+.layer .n { color: var(--dim); font-variant-numeric: tabular-nums; }
+.layer .val { color: var(--muted); text-align: right; }
+.layer .mark { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; }
+.layer.ok .mark { color: var(--lime); }
+.layer.red .mark { color: var(--red); }
+.layer.skip .mark, .layer.skip .val { color: var(--dim); }
+.audit-card, .coin-link { cursor: pointer; }
+.back {
+  appearance: none; background: none; border: 0; color: var(--lime);
+  font-size: 15px; font-weight: 600; padding: 4px 0 12px; letter-spacing: -0.01em;
+}
+.fomo-link {
+  color: var(--cyan); font-size: 12px; line-height: 1.4; word-break: break-all;
+  text-decoration: none;
+}
+.coin-head { margin: 8px 0 16px; }
+.coin-head .name { font-size: 28px; font-weight: 650; letter-spacing: -0.03em; }
+.coin-head .num { font-size: 22px; font-variant-numeric: tabular-nums; margin-top: 6px; }
+#coin-screen { min-height: 100%; }
