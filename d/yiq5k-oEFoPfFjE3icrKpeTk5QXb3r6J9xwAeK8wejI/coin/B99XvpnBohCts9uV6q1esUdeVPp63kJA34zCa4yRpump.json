@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+    "name": "allin",
+    "symbol": "ALLIN",
+    "pool": "Bqcben9cMLGDMGr79ukRoqeokT3u8xQsWEcMuGRczYye",
+    "chain": "solana",
+    "creator": "GtwieXshCAapoqQFyLJq9UQD2DKvpm8zPUYRiK7G3C5H",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T19:13:44.496901+00:00",
+    "first_seen_at": "2026-11-30T19:13:44.497040+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T19:14:01.847367+00:00",
+      "price_usd": 2.06e-05,
+      "volume_m5": 19327.66
+    }
+  ],
+  "link": "https://fomo.family/coin?address=B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 44,
+    "mint": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+    "ts": "2026-11-30T19:14:01.982512+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 36.546243093050904,
+    "h1_change_pct": 888.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 37%"
+  },
+  "updated_at": "2026-11-30T19:14:13.592028+00:00"
+}

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 56,
+      "ts": "2026-11-30T19:14:01.984258+00:00",
+      "kind": "scan_kill",
+      "mint": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+      "name": "allin",
+      "agent": "scanner",
+      "title": "allin",
+      "detail": "top 10 hold 37%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 55,
       "ts": "2026-11-30T19:13:01.803109+00:00",
       "kind": "scan_kill",
@@ -771,5 +785,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T19:13:12.202645+00:00"
+  "updated_at": "2026-11-30T19:14:13.591278+00:00"
 }
