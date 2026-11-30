@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "EKL7RH8k8pXAWLUAozvKFtMrju7cMsGmsKtK8biBcMx3",
+    "name": "Google | Official Team",
+    "symbol": "Gemini",
+    "pool": "EAGdWfuXLf79rPjvF3Pr6LsARcVUNG4cG62quHpBAAh2",
+    "chain": "solana",
+    "creator": "2myegkG9rtNGvGfoHsyYj8uCXr16DJoCbJCQy6VoYUrx",
+    "creator_balance_at_migration": 6.3497694985417,
+    "migrated_at": "2026-11-30T19:12:12.198328+00:00",
+    "first_seen_at": "2026-11-30T19:12:12.198408+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T19:13:01.636044+00:00",
+      "price_usd": 3.226e-05,
+      "volume_m5": 513.35
+    }
+  ],
+  "link": "https://fomo.family/coin?address=EKL7RH8k8pXAWLUAozvKFtMrju7cMsGmsKtK8biBcMx3&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 43,
+    "mint": "EKL7RH8k8pXAWLUAozvKFtMrju7cMsGmsKtK8biBcMx3",
+    "ts": "2026-11-30T19:13:01.800383+00:00",
+    "liquidity_usd": 11398.93,
+    "top10_pct": 35.58335241688374,
+    "h1_change_pct": 10.42,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $11.4K"
+  },
+  "updated_at": "2026-11-30T19:13:12.203778+00:00"
+}
