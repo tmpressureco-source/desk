@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 48,
+      "ts": "2026-11-30T18:18:48.692717+00:00",
+      "kind": "scan_kill",
+      "mint": "D9fdwNa9CKdkB66qM5DdCNaHpHWoSDErELzW3oRTpump",
+      "name": "...",
+      "agent": "scanner",
+      "title": "...",
+      "detail": "top 10 hold 87%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 47,
       "ts": "2026-11-30T18:16:46.074544+00:00",
       "kind": "scan_kill",
@@ -659,5 +673,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T18:18:46.953356+00:00"
+  "updated_at": "2026-11-30T18:25:57.285733+00:00"
 }
