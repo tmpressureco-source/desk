@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 13,
+      "ts": "2026-11-30T09:21:13.202511+00:00",
+      "kind": "scan_kill",
+      "mint": "AGEoidYpWXwdz1LpkkeoEJ1716LgtnL5DXLBBxeJpump",
+      "name": "Tesla",
+      "agent": "scanner",
+      "title": "Tesla",
+      "detail": "top 10 hold 71%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 12,
       "ts": "2026-11-30T09:21:11.731799+00:00",
       "kind": "system",
@@ -169,5 +183,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T09:21:11.740912+00:00"
+  "updated_at": "2026-11-30T09:22:12.916318+00:00"
 }
