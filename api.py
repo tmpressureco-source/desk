@@ -34,6 +34,7 @@ class PlanBWriter:
         self.db = db
         self.cfg = cfg
         self.data_root = Path(data_root)
+        self.agents_running = False
 
     def write_all(self) -> Path:
         root = self.data_root
@@ -70,7 +71,7 @@ class PlanBWriter:
             "fomo_handle": self.cfg.get("desk.fomo_handle"),
             "notifier": self.cfg.get("desk.notifier"),
             "analyst_mode": self.cfg.get("analyst.mode"),
-            "agents_running": False,
+            "agents_running": bool(self.agents_running),
             "agents": agents,
             "positions": self.db.open_positions(),
             "ticket": ticket,
@@ -80,12 +81,11 @@ class PlanBWriter:
         }
 
     def chart(self) -> dict[str, Any]:
-        # Home equity curve starts as a flat paper line at the starting stack.
         start = float(self.cfg.get("desk.paper_start_stack"))
-        balance = self.db.paper_balance(start)
+        series = self.db.equity_series(start)
         return {
             "title": "Paper stack",
-            "series": [{"t": _now(), "v": balance}],
+            "series": series,
             "updated_at": _now(),
         }
 
@@ -97,9 +97,11 @@ class PlanBWriter:
         from links import coin_url
 
         chain = row.get("chain") or "solana"
+        audit = self.db.latest_audit(mint)
         return {
             "coin": row,
             "prices": self.db.prices_for(mint),
             "link": coin_url(mint, chain),
+            "audit": audit,
             "updated_at": _now(),
         }

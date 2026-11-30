@@ -10,3 +10,4 @@ logs/raw/
 .venv/
 bin/cloudflared
 web/d/
+*.pid

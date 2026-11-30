@@ -1,4 +1,4 @@
-"""One asyncio desk process (STEP 3 skeleton). Agents are not running yet."""
+"""One asyncio desk process. Five agents + the Pages publisher, PAPER only."""
 
 from __future__ import annotations
 
@@ -11,10 +11,16 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from agents.analyst import Analyst
+from agents.auditor import Auditor
+from agents.executor import Executor
+from agents.risk import Risk
+from agents.scanner import Scanner
 from api import PlanBWriter
 from bus import Bus
 from config import Config, load
 from db import DB, flatten_settings
+from sources import Sources
 
 ROOT = Path("/workspace/desk")
 DATA_LOCAL = Path("/workspace/desk-data-local")
@@ -97,9 +103,7 @@ async def run() -> None:
     setup_logging()
     cfg = load()
     db = DB()
-    bus = Bus()  # unused until agents start; kept so the process shape is complete
-    _ = bus
-    # PAPER balance starts at paper_start_stack and stays there until Risk/Executor run.
+    bus = Bus()
     start = float(cfg.get("desk.paper_start_stack"))
     balance = db.paper_balance(start)
     ticket = cfg.ticket_check(balance)
@@ -114,15 +118,6 @@ async def run() -> None:
         )
 
     writer = PlanBWriter(db, cfg, DATA_LOCAL / "json")
-    writer.write_all()
-    log.info(
-        "desk starting mode=%s balance=%.2f agents_running=false notifier=%s analyst=%s",
-        cfg.get("desk.mode"),
-        balance,
-        cfg.get("desk.notifier"),
-        cfg.get("analyst.mode"),
-    )
-
     interval = int(cfg.get("desk.pages_push_s"))
     stop = asyncio.Event()
 
@@ -137,9 +132,40 @@ async def run() -> None:
             pass
 
     PID_PATH.write_text(str(os.getpid()))
+    rpc_url = str(cfg.get("desk.rpc_url"))
+    agents = []
+    tasks: list[asyncio.Task] = []
     try:
-        await publisher_loop(writer, interval, stop)
+        async with Sources(rpc_url=rpc_url) as sources:
+            scanner = Scanner(db, cfg, bus, sources)
+            auditor = Auditor(db, cfg, bus, sources)
+            analyst = Analyst(db, cfg, bus, sources)
+            executor = Executor(db, cfg, bus, sources)
+            risk = Risk(db, cfg, bus, sources)
+            agents = [scanner, auditor, analyst, executor, risk]
+            for a in agents:
+                db.heartbeat(a.name)
+            writer.agents_running = True
+            writer.write_all()
+            log.info(
+                "desk starting mode=%s balance=%.2f agents_running=true notifier=%s analyst=%s",
+                cfg.get("desk.mode"),
+                balance,
+                cfg.get("desk.notifier"),
+                cfg.get("analyst.mode"),
+            )
+            for a in agents:
+                tasks.append(asyncio.create_task(a.run(), name=a.name))
+            tasks.append(asyncio.create_task(publisher_loop(writer, interval, stop), name="publisher"))
+            await stop.wait()
     finally:
+        writer.agents_running = False
+        for a in agents:
+            a.running = False
+        for t in tasks:
+            t.cancel()
+        if tasks:
+            await asyncio.gather(*tasks, return_exceptions=True)
         try:
             PID_PATH.unlink(missing_ok=True)
         except OSError:

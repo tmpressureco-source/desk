@@ -84,5 +84,39 @@ class TestLinks(unittest.TestCase):
             self.assertTrue(url.startswith("https://fomo.family/"))
 
 
+    def test_repo_referral_and_no_shorteners(self):
+        """Every FOMO URL in the desk source carries r=savipww; no shorteners."""
+        import os
+        root = Path(__file__).resolve().parents[1]
+        skip_dirs = {".git", "__pycache__", "logs", "node_modules"}
+        suffixes = {".py", ".js", ".html", ".css", ".json", ".md", ".txt"}
+        shorteners = ("bit.ly", "t.co/", "tinyurl.com", "goo.gl", "is.gd")
+        bad = []
+        missing = []
+        for dirpath, dirnames, filenames in os.walk(root):
+            dirnames[:] = [d for d in dirnames if d not in skip_dirs]
+            # tests themselves may mention shorteners as strings to forbid — skip this file's "bad" list
+            for name in filenames:
+                path = Path(dirpath) / name
+                if path.suffix.lower() not in suffixes:
+                    continue
+                text = path.read_text(errors="replace")
+                if path.parent.resolve() == Path(__file__).resolve().parent:
+                    # Test files mention host prefixes and shortener names on purpose.
+                    continue
+                lower = text.lower()
+                for s in shorteners:
+                    if s in lower:
+                        bad.append(f"{path}: {s}")
+                # Any fomo.family URL (except maybe comments) must carry the referral.
+                for line in text.splitlines():
+                    if "fomo.family" in line and "savipww" not in line and "fomo.family/" in line:
+                        # allow mentions of the host alone, or path fragments without a full URL
+                        if "https://fomo.family/" in line or "http://fomo.family/" in line:
+                            missing.append(f"{path}: {line.strip()[:160]}")
+        self.assertEqual(bad, [])
+        self.assertEqual(missing, [])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
