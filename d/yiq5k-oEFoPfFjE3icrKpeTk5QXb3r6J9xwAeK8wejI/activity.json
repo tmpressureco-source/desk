@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 64,
+      "ts": "2026-11-30T21:11:04.299362+00:00",
+      "kind": "scan_kill",
+      "mint": "F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump",
+      "name": "Maxcoin",
+      "agent": "scanner",
+      "title": "Maxcoin",
+      "detail": "liq $11.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 63,
+      "ts": "2026-11-30T21:11:04.136188+00:00",
+      "kind": "scan_kill",
+      "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
+      "name": "geeg",
+      "agent": "scanner",
+      "title": "geeg",
+      "detail": "liq $11.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 62,
       "ts": "2026-11-30T21:07:24.382092+00:00",
       "kind": "scan_kill",
@@ -869,5 +897,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T21:11:02.199902+00:00"
+  "updated_at": "2026-11-30T21:22:25.995111+00:00"
 }

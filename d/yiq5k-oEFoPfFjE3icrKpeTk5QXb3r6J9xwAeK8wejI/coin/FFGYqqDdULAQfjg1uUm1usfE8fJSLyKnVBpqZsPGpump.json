@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "geeg",
+    "symbol": "geeg",
+    "pool": "AkoemBrSBXWPGMpPAaSBGuJQKxcuNhCcRGttmxpofykr",
     "chain": "solana",
     "creator": "J2sLMFZ7xx2C1EpZ8thFJx4BVwuV51NmE6dBqMq4cAvx",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-11-30T21:07:33.036243+00:00",
     "first_seen_at": "2026-11-30T21:07:33.036472+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T21:11:03.947344+00:00",
+      "price_usd": 3.307e-05,
+      "volume_m5": 26585.76
+    }
+  ],
   "link": "https://fomo.family/coin?address=FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-11-30T21:11:02.201319+00:00"
+  "scan": {
+    "id": 51,
+    "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
+    "ts": "2026-11-30T21:11:04.133308+00:00",
+    "liquidity_usd": 11631.45,
+    "top10_pct": 23.16028238640146,
+    "h1_change_pct": 0.98,
+    "age_min": 3,
+    "verdict": "kill",
+    "reason": "liq $11.6K"
+  },
+  "updated_at": "2026-11-30T21:22:25.996710+00:00"
 }
