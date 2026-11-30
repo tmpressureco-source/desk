@@ -10,23 +10,23 @@
   "agents": {
     "scanner": {
       "status": "idle",
-      "heartbeat": "2026-11-30T09:19:33.928228+00:00"
+      "heartbeat": "2026-11-30T09:21:11.733655+00:00"
     },
     "auditor": {
       "status": "idle",
-      "heartbeat": "2026-11-30T09:20:24.736740+00:00"
+      "heartbeat": "2026-11-30T09:21:11.734910+00:00"
     },
     "analyst": {
       "status": "idle",
-      "heartbeat": "2026-11-30T09:20:24.737708+00:00"
+      "heartbeat": "2026-11-30T09:21:11.735176+00:00"
     },
     "executor": {
       "status": "idle",
-      "heartbeat": "2026-11-30T09:20:24.738039+00:00"
+      "heartbeat": "2026-11-30T09:21:11.735326+00:00"
     },
     "risk": {
       "status": "idle",
-      "heartbeat": "2026-11-30T09:20:24.739982+00:00"
+      "heartbeat": "2026-11-30T09:21:11.739444+00:00"
     }
   },
   "positions": [],
@@ -100,7 +100,7 @@
       "paper_start_stack": 200.0,
       "report_time": "08:00",
       "notifier": "imessage",
-      "rpc_url": "https://api.mainnet-beta.solana.com",
+      "rpc_url": "helius",
       "push_rejects": false,
       "fees_ref_discount": 0.1,
       "fomo_handle": "TimT32258",
@@ -108,5 +108,5 @@
     }
   },
   "signup_url": "https://fomo.family/r/savipww",
-  "updated_at": "2026-11-30T09:20:33.934391+00:00"
+  "updated_at": "2026-11-30T09:21:11.740485+00:00"
 }
