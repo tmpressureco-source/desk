@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3BKtAAAvPHCBF2SXtRJ9pnFgz6pNRVXnMEdGFA4Vpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TOONE",
+    "symbol": "TOONE",
+    "pool": "CiCky8cv8ChpVAjsmgG4uPXHX2i2irEi4dK1pkMtx8nE",
     "chain": "solana",
     "creator": "EVqTacBAyxnqbhjBMqDockzS79SNAcvvXHXdq256FY61",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-11-30T09:54:08.053750+00:00",
     "first_seen_at": "2026-11-30T09:54:08.053880+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T09:55:06.597649+00:00",
+      "price_usd": 1.153e-08,
+      "volume_m5": 34.23
+    }
+  ],
   "link": "https://fomo.family/coin?address=3BKtAAAvPHCBF2SXtRJ9pnFgz6pNRVXnMEdGFA4Vpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-11-30T09:55:05.126156+00:00"
+  "scan": {
+    "id": 11,
+    "mint": "3BKtAAAvPHCBF2SXtRJ9pnFgz6pNRVXnMEdGFA4Vpump",
+    "ts": "2026-11-30T09:55:06.734509+00:00",
+    "liquidity_usd": 5.5,
+    "top10_pct": 57.74937049042895,
+    "h1_change_pct": -29.04,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6"
+  },
+  "updated_at": "2026-11-30T09:56:06.503625+00:00"
 }
