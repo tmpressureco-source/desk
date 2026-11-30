@@ -188,9 +188,11 @@ class Scanner:
             h1 = (pair.get("priceChange") or {}).get("h1")
             try:
                 top10 = await self._top10_pct(mint, pair.get("pairAddress"))
-            except RateLimit:
-                # Keep the room; try again next poll. Do not pass without top-10.
-                raise
+            except RateLimit as e:
+                # Don't abort the rest of the room. Liquidity kills can
+                # still fire; a pass still requires a real top-10.
+                log.info("429 %s on top10 %s, defer", e.source, mint[:8])
+                top10 = None
 
             reason = None
             if liq is not None and float(liq) < min_liq:
