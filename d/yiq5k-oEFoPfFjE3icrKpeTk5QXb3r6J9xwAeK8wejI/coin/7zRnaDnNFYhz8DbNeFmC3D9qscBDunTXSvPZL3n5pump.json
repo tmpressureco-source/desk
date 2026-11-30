@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "jewsen huang",
+    "symbol": "jersen",
+    "pool": "3jLtBos9KtBirovVYXoESzwJVejZeApXFzwk6r2p57iw",
     "chain": "solana",
     "creator": "ES28cgWsQnM7jaKBt6a2iJCq8DnopKh1Qi8PzueiPBZB",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-11-30T22:07:20.850659+00:00",
     "first_seen_at": "2026-11-30T22:07:20.850787+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T22:08:13.210243+00:00",
+      "price_usd": 3.097e-05,
+      "volume_m5": 244.21
+    }
+  ],
   "link": "https://fomo.family/coin?address=7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-11-30T22:08:11.586439+00:00"
+  "scan": {
+    "id": 54,
+    "mint": "7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump",
+    "ts": "2026-11-30T22:08:13.360536+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 69.4935660132705,
+    "h1_change_pct": 4.12,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 69%"
+  },
+  "updated_at": "2026-11-30T22:10:15.255135+00:00"
 }

@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "4JzZGQNiY9aVDEhq5LNY3Yzqj3NJejP6tAf8AFNKpump",
+    "name": "Energy Coin",
+    "symbol": "ENERGY",
+    "pool": "F49rhFBxVnvfUBZXwTtNgpVBFUfWDt6nKk6CXBmP7GFo",
+    "chain": "solana",
+    "creator": "DP5qoi2WNudrJSz4jUePFqm1BDmW3waqtoN8vuKo8Ljm",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T22:08:13.042608+00:00",
+    "first_seen_at": "2026-11-30T22:08:13.042772+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=4JzZGQNiY9aVDEhq5LNY3Yzqj3NJejP6tAf8AFNKpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 56,
+    "mint": "4JzZGQNiY9aVDEhq5LNY3Yzqj3NJejP6tAf8AFNKpump",
+    "ts": "2026-11-30T22:08:13.532178+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 44.69523331295937,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 45%"
+  },
+  "updated_at": "2026-11-30T22:10:15.254364+00:00"
+}

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "ASEiKgQtBCrDEFK1U1yAGUGTjNZMv8b2GxUEfzddpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "PatrickTheRabbit",
+    "symbol": "PAT",
+    "pool": "BSjKVBUfwyg6ca7j65q52iphaZQ8mtqZM5qaxoxMbHbf",
     "chain": "solana",
     "creator": "2RK6AvFmaGPR7b8tJWFQKpaRytsycKWVrRnubd94VJzq",
     "creator_balance_at_migration": 7.5278157910314,
     "migrated_at": "2026-11-30T22:08:04.305717+00:00",
     "first_seen_at": "2026-11-30T22:08:04.305932+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T22:08:13.363435+00:00",
+      "price_usd": 1.237e-07,
+      "volume_m5": 920.72
+    }
+  ],
   "link": "https://fomo.family/coin?address=ASEiKgQtBCrDEFK1U1yAGUGTjNZMv8b2GxUEfzddpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-11-30T22:08:11.586149+00:00"
+  "scan": {
+    "id": 55,
+    "mint": "ASEiKgQtBCrDEFK1U1yAGUGTjNZMv8b2GxUEfzddpump",
+    "ts": "2026-11-30T22:08:13.440922+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.4078838526278,
+    "h1_change_pct": -93.93,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-11-30T22:10:15.254697+00:00"
 }

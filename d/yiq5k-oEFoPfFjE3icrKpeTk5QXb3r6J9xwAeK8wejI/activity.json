@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 68,
+      "ts": "2026-11-30T22:08:13.535671+00:00",
+      "kind": "scan_kill",
+      "mint": "4JzZGQNiY9aVDEhq5LNY3Yzqj3NJejP6tAf8AFNKpump",
+      "name": "Energy Coin",
+      "agent": "scanner",
+      "title": "Energy Coin",
+      "detail": "top 10 hold 45%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 67,
+      "ts": "2026-11-30T22:08:13.443765+00:00",
+      "kind": "scan_kill",
+      "mint": "ASEiKgQtBCrDEFK1U1yAGUGTjNZMv8b2GxUEfzddpump",
+      "name": "PatrickTheRabbit",
+      "agent": "scanner",
+      "title": "PatrickTheRabbit",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 66,
+      "ts": "2026-11-30T22:08:13.361798+00:00",
+      "kind": "scan_kill",
+      "mint": "7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump",
+      "name": "jewsen huang",
+      "agent": "scanner",
+      "title": "jewsen huang",
+      "detail": "top 10 hold 69%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 65,
       "ts": "2026-11-30T22:07:11.911644+00:00",
       "kind": "scan_kill",
@@ -911,5 +953,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T22:08:11.585137+00:00"
+  "updated_at": "2026-11-30T22:10:15.250331+00:00"
 }
