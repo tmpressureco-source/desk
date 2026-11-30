@@ -20,6 +20,7 @@ from api import PlanBWriter
 from bus import Bus
 from config import Config, load
 from db import DB, flatten_settings
+from rpc import RPC_ALIAS, resolve_rpc_url
 from sources import Sources
 
 ROOT = Path("/workspace/desk")
@@ -132,7 +133,11 @@ async def run() -> None:
             pass
 
     PID_PATH.write_text(str(os.getpid()))
-    rpc_url = str(cfg.get("desk.rpc_url"))
+    # Setting stays 'helius'; the real URL is built from HELIUS_API_KEY.
+    if str(cfg.get("desk.rpc_url")) != RPC_ALIAS:
+        cfg.set("desk.rpc_url", RPC_ALIAS)
+        persist_config(db, cfg)
+    rpc_url = resolve_rpc_url(cfg.get("desk.rpc_url"))
     agents = []
     tasks: list[asyncio.Task] = []
     try:

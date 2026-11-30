@@ -73,7 +73,7 @@ DEFAULTS: dict[str, Any] = {
         "paper_start_stack": PAPER_START_STACK,
         "report_time": "08:00",
         "notifier": NOTIFIER,
-        "rpc_url": "https://api.mainnet-beta.solana.com",
+        "rpc_url": "helius",  # redacted alias; real URL is built at runtime
         "push_rejects": False,
         "fees_ref_discount": 0.10,
         "fomo_handle": FOMO_HANDLE,
@@ -203,7 +203,10 @@ class Config:
             if not (hh.isdigit() and mm.isdigit() and 0 <= int(hh) <= 23 and 0 <= int(mm) <= 59):
                 raise SettingError("desk.report_time must be HH:MM")
             return value
-        if key in ("desk.rpc_url", "desk.fomo_handle", "desk.notifier", "analyst.mode", "executor.below_min", "desk.mode"):
+        if key == "desk.rpc_url":
+            from rpc import redact_rpc_setting
+            return redact_rpc_setting(value)
+        if key in ("desk.fomo_handle", "desk.notifier", "analyst.mode", "executor.below_min", "desk.mode"):
             return value
         if key in BOUNDS:
             lo, hi = BOUNDS[key]
@@ -249,8 +252,12 @@ class Config:
         old = _get_path(self.data, key)
         _set_path(self.data, key, value)
         if log and old != value:
+            log_old, log_new = old, value
+            if key == "desk.rpc_url":
+                from rpc import redact_rpc_setting
+                log_old, log_new = redact_rpc_setting(old), redact_rpc_setting(value)
             self._changelog.append(
-                {"key": key, "old": old, "new": value, "ts": _now()}
+                {"key": key, "old": log_old, "new": log_new, "ts": _now()}
             )
         return key, old, value
 
@@ -299,8 +306,15 @@ class Config:
         return result
 
     def public_dict(self) -> dict:
-        """Settings safe to publish (no secrets)."""
-        return deepcopy(self.data)
+        """Settings safe to publish (no secrets). rpc_url is always the alias."""
+        from rpc import redact_rpc_setting
+        data = deepcopy(self.data)
+        try:
+            data["desk"]["rpc_url"] = redact_rpc_setting(data.get("desk", {}).get("rpc_url"))
+        except Exception:
+            if "desk" in data:
+                data["desk"]["rpc_url"] = "helius"
+        return data
 
 
 def load() -> Config:

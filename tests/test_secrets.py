@@ -88,6 +88,7 @@ class TestSecrets(unittest.TestCase):
             "APP_TOKEN",
             "INKBOX_API_KEY",
             "GITHUB_TOKEN",
+            "HELIUS_API_KEY",
             "TYPESAFE_API_KEY",
             "TG_TOKEN",
         ]

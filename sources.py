@@ -10,6 +10,7 @@ from typing import Any
 
 import aiohttp
 
+from rpc import mask_rpc_text
 from fields import (
     TOKEN_2022_PROGRAM,
     TOKEN_PROGRAM,
@@ -113,16 +114,23 @@ class Sources:
 
     async def rpc(self, method: str, params: list, timeout: float = 30) -> Any:
         body = {"jsonrpc": "2.0", "id": 1, "method": method, "params": params}
-        async with self.session.post(self.rpc_url, json=body, timeout=timeout) as resp:
-            if resp.status == 429:
-                raise RateLimit("rpc", 30)
-            payload = await resp.json(content_type=None)
+        try:
+            async with self.session.post(self.rpc_url, json=body, timeout=timeout) as resp:
+                status = resp.status
+                if status == 429:
+                    raise RateLimit("rpc", 30)
+                payload = await resp.json(content_type=None)
+        except RateLimit:
+            raise
+        except Exception as e:
+            raise SourceError(f"rpc {method}: {mask_rpc_text(str(e))}") from None
         if not isinstance(payload, dict):
             raise SourceError("rpc: bad payload")
         if payload.get("error"):
             err = payload["error"]
             msg = err.get("message", "") if isinstance(err, dict) else str(err)
-            if "429" in str(err) or "Too many requests" in msg:
+            msg = mask_rpc_text(msg)
+            if status == 429 or "429" in str(err) or "Too many requests" in msg:
                 raise RateLimit("rpc", 30)
             raise SourceError(f"rpc {method}: {msg}")
         return payload.get("result")
