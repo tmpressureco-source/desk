@@ -3,7 +3,7 @@
     "mint": "EKww2gBLuZUA4J4SJugF84WfWYmKiVEGuXBqNu81pump",
     "name": "Grok AI",
     "symbol": "Grok AI",
-    "pool": "71Ks5ygk9iHLtBgEek53B8dDnVJ4Mh74pyHtscqWhhB",
+    "pool": "Ap26UmidXyJ7G7CbnwyBo6ZRBKBUED4PKrQ2Tf5VkHpj",
     "chain": "solana",
     "creator": "3Hm4GuUCRfUVUn9zm6ZF5rRB3HrYqHKju4iSCaf5XqVL",
     "creator_balance_at_migration": 9.101354639386518,
@@ -20,9 +20,19 @@
       "ts": "2026-11-30T09:00:56.176011+00:00",
       "price_usd": 2.938e-05,
       "volume_m5": 1647.37
+    },
+    {
+      "ts": "2026-11-30T09:01:27.147290+00:00",
+      "price_usd": 3.363e-05,
+      "volume_m5": 658.07
+    },
+    {
+      "ts": "2026-11-30T09:01:56.723353+00:00",
+      "price_usd": 3.412e-05,
+      "volume_m5": 831.98
     }
   ],
   "link": "https://fomo.family/coin?address=EKww2gBLuZUA4J4SJugF84WfWYmKiVEGuXBqNu81pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "updated_at": "2026-11-30T09:01:25.956828+00:00"
+  "updated_at": "2026-11-30T09:02:28.229346+00:00"
 }
