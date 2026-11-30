@@ -129,7 +129,9 @@ nav.tabs button {
 }
 nav.tabs button svg { width: 22px; height: 22px; }
 nav.tabs button.active { color: var(--lime); }
-.chart-wrap { height: 140px; margin-top: 8px; }
+.chart-wrap { height: 140px; margin-top: 8px; overflow: hidden; }
+.activity-list .row .k { flex: 1; padding-right: 8px; }
+.activity-list .row .v { flex: 0 1 48%; text-align: right; }
 .hidden { display: none !important; }
 
 .agent-card .hb { margin-top: 8px; font-size: 10px; color: var(--dim); font-variant-numeric: tabular-nums; }

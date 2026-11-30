@@ -40,9 +40,14 @@
       return;
     }
     const pad = 12;
-    const min = Math.min(...values);
-    const max = Math.max(...values);
-    const span = max - min || Math.max(1, max * 0.05);
+    let min = Math.min(...values);
+    let max = Math.max(...values);
+    if (max === min) {
+      const padV = Math.max(1, Math.abs(max) * 0.05);
+      min -= padV;
+      max += padV;
+    }
+    const span = max - min;
     const pts = values.map((v, i) => {
       const x = pad + (i / Math.max(values.length - 1, 1)) * (w - pad * 2);
       const y = pad + (1 - (v - min) / span) * (h - pad * 2);

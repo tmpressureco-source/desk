@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "674BEeLLvYzbh9bESnooeszV5se6i8TZE9ynzynSpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "dumbfuckinyankee",
+    "symbol": "USA1",
+    "pool": "EL5G3v14j2bK6nggetgPPWyNt9iMJ4o9kdQodt45VU9N",
     "chain": "solana",
     "creator": "FJ5R8zHehjLt1WcQW7ris4ryLSe5eQMfqcTKg2bVbGVs",
     "creator_balance_at_migration": 24.6617593170195,
     "migrated_at": "2026-11-30T09:27:15.083656+00:00",
     "first_seen_at": "2026-11-30T09:27:15.083744+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-11-30T09:28:02.461112+00:00",
+      "price_usd": 6.846e-07,
+      "volume_m5": 636.3
+    }
+  ],
   "link": "https://fomo.family/coin?address=674BEeLLvYzbh9bESnooeszV5se6i8TZE9ynzynSpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-11-30T09:28:01.139470+00:00"
+  "scan": {
+    "id": 10,
+    "mint": "674BEeLLvYzbh9bESnooeszV5se6i8TZE9ynzynSpump",
+    "ts": "2026-11-30T09:28:02.590772+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.99823285488381,
+    "h1_change_pct": -65.97,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-11-30T09:29:02.372206+00:00"
 }

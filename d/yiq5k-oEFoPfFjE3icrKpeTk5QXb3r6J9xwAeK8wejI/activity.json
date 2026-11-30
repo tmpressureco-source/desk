@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 17,
+      "ts": "2026-11-30T09:28:02.593011+00:00",
+      "kind": "scan_kill",
+      "mint": "674BEeLLvYzbh9bESnooeszV5se6i8TZE9ynzynSpump",
+      "name": "dumbfuckinyankee",
+      "agent": "scanner",
+      "title": "dumbfuckinyankee",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 16,
       "ts": "2026-11-30T09:26:59.909659+00:00",
       "kind": "system",
@@ -225,5 +239,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-11-30T09:28:01.138934+00:00"
+  "updated_at": "2026-11-30T09:29:02.371610+00:00"
 }

@@ -43,6 +43,15 @@
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  function fmtHb(ts) {
+    if (!ts) return "";
+    try {
+      const d = new Date(ts);
+      if (isNaN(d.getTime())) return "";
+      return d.toLocaleString("en-US", { timeZone: "America/Los_Angeles", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " PT";
+    } catch (e) { return ""; }
+  }
+
   function shortMint(m) {
     m = String(m || "");
     return m.length > 12 ? m.slice(0, 4) + "…" + m.slice(-4) : m;
@@ -87,6 +96,7 @@
     show($("state-error"), false);
     show($("screens"), false);
     show($("coin-screen"), true);
+    document.querySelectorAll("nav.tabs button").forEach((b) => b.classList.remove("active"));
     show($("coin-empty"), false);
     show($("coin-error"), false);
     show($("coin-body"), false);
@@ -179,6 +189,12 @@
 
     const pos = state.positions || [];
     show($("positions-empty"), pos.length === 0);
+    const posEmpty = $("positions-empty");
+    if (posEmpty && pos.length === 0) {
+      posEmpty.querySelector("p").textContent = state.agents_running
+        ? "No open trades right now."
+        : "When the night starts, open trades will land here.";
+    }
     $("positions-list").innerHTML = pos.map((p) => {
       return '<div class="row coin-link" data-mint="' + escapeHtml(p.mint) + '"><span class="k">' + escapeHtml(p.name || p.mint) + '</span><span class="v">' + money(p.size_usd) + '</span></div>';
     }).join("");
@@ -186,7 +202,7 @@
     const grid = $("agents-grid");
     grid.innerHTML = AGENTS.map((k) => {
       const a = (state.agents || {})[k] || { status: "off" };
-      const hb = a.heartbeat ? String(a.heartbeat) : "";
+      const hb = fmtHb(a.heartbeat);
       return '<div class="agent-card"><div class="name">' + LABELS[k] + '</div><div class="status ' + escapeHtml(a.status) + '">' + escapeHtml(a.status) + '</div>'
         + (hb ? '<div class="hb">' + escapeHtml(hb.replace("T", " ").slice(0, 19)) + '</div>' : "")
         + '</div>';
