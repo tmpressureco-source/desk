@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "HjkdAzJC55kQ9q58hgbz8e6RR9xfr5LsENFaHGpmpump",
+    "name": "Retarded Super Inu",
+    "symbol": "RSI",
+    "pool": "A28LoqUKx7wAGmUWgugoCcA5hv5GeMyw3KKhCUm2hssF",
+    "chain": "solana",
+    "creator": "FMGQNbyRUvHVGFBTveRZcXqwjusKQZV774CLq3mQ1eGW",
+    "creator_balance_at_migration": 11.14967092720959,
+    "migrated_at": "2026-11-30T20:14:00.907362+00:00",
+    "first_seen_at": "2026-11-30T20:14:00.907481+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T20:14:09.253047+00:00",
+      "price_usd": 1.246e-05,
+      "volume_m5": 5944.5
+    }
+  ],
+  "link": "https://fomo.family/coin?address=HjkdAzJC55kQ9q58hgbz8e6RR9xfr5LsENFaHGpmpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 47,
+    "mint": "HjkdAzJC55kQ9q58hgbz8e6RR9xfr5LsENFaHGpmpump",
+    "ts": "2026-11-30T20:14:09.378058+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 65.79462492695343,
+    "h1_change_pct": 410.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 66%"
+  },
+  "updated_at": "2026-11-30T20:18:04.120042+00:00"
+}

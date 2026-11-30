@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "CGEYuiXo5BHZRr9QNmdGz4DqXJ7UvWCP5jRCuFNgpump",
+    "name": "Winston",
+    "symbol": "Winston",
+    "pool": "CddnCaTkHEUM8mgKrqazXA5UAxDk7QgVyKgdE1KJTgmV",
+    "chain": "solana",
+    "creator": "4JXGVrBqiNRMrv7uySbHrR2LvJ8ziFupwPjwTwtXS7xK",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-11-30T20:14:02.271454+00:00",
+    "first_seen_at": "2026-11-30T20:14:02.271556+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-11-30T20:14:09.381314+00:00",
+      "price_usd": 1.811e-05,
+      "volume_m5": 14373.94
+    }
+  ],
+  "link": "https://fomo.family/coin?address=CGEYuiXo5BHZRr9QNmdGz4DqXJ7UvWCP5jRCuFNgpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 48,
+    "mint": "CGEYuiXo5BHZRr9QNmdGz4DqXJ7UvWCP5jRCuFNgpump",
+    "ts": "2026-11-30T20:14:09.461940+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 42.83597999265859,
+    "h1_change_pct": 727.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 43%"
+  },
+  "updated_at": "2026-11-30T20:18:04.119711+00:00"
+}
