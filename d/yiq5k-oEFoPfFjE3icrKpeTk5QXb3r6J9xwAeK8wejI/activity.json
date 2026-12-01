@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 72,
+      "ts": "2026-12-01T08:10:34.512716+00:00",
+      "kind": "scan_kill",
+      "mint": "5zmpk3WsgScm4DDjxaYxDFTwZkzTdTxTmZAFjaWJpump",
+      "name": "You Here me",
+      "agent": "scanner",
+      "title": "You Here me",
+      "detail": "liq $68",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 71,
       "ts": "2026-12-01T08:09:33.213621+00:00",
       "kind": "scan_kill",
@@ -995,5 +1009,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-01T08:10:32.956929+00:00"
+  "updated_at": "2026-12-01T08:16:28.318599+00:00"
 }
