@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EbVQhVnXPBytWmov93kCW4XDQQiK1AjbFv7Z1uFQpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BetOnBlack",
+    "symbol": "BetOnBlak",
+    "pool": "CH2ZpGLDFSA1ujsh2xiDvxpRgqZUKPXq2gewhxidzrrG",
     "chain": "solana",
     "creator": "2c1GfFSvkCd6Q5djW6Dxo1BqAZsFFKCjhG8bqYWgKzNF",
     "creator_balance_at_migration": 4.25771937892665,
     "migrated_at": "2026-12-01T18:06:50.282528+00:00",
     "first_seen_at": "2026-12-01T18:06:50.282666+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-01T18:07:22.036064+00:00",
+      "price_usd": 7.282e-08,
+      "volume_m5": 918.8
+    }
+  ],
   "link": "https://fomo.family/coin?address=EbVQhVnXPBytWmov93kCW4XDQQiK1AjbFv7Z1uFQpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-01T18:07:19.820168+00:00"
+  "scan": {
+    "id": 62,
+    "mint": "EbVQhVnXPBytWmov93kCW4XDQQiK1AjbFv7Z1uFQpump",
+    "ts": "2026-12-01T18:07:22.154516+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 90.44911881450986,
+    "h1_change_pct": -96.45,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 90%"
+  },
+  "updated_at": "2026-12-01T18:23:30.246239+00:00"
 }
