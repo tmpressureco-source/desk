@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Harvestia",
+    "symbol": "Harvestia",
+    "pool": "8hGrEx31RBKBFVKtcVnvsicQaoCySoR5WHxxbhvpb2DG",
     "chain": "solana",
     "creator": "Aue54V4t9qVUvXXZ9ZwtEvtX6WgG17h21cMqSSs2FxG1",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-01T19:06:02.252527+00:00",
     "first_seen_at": "2026-12-01T19:06:02.252852+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-01T19:06:55.224883+00:00",
+      "price_usd": 3.026e-05,
+      "volume_m5": 38458.38
+    }
+  ],
   "link": "https://fomo.family/coin?address=FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-01T19:06:53.260052+00:00"
+  "scan": {
+    "id": 65,
+    "mint": "FN6eT74D557ik6fsdXE4LWCcmurrb5SbWqwEgFMLhvst",
+    "ts": "2026-12-01T19:06:55.367562+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 36.84930141713062,
+    "h1_change_pct": 1329.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 37%"
+  },
+  "updated_at": "2026-12-01T19:16:49.801368+00:00"
 }
