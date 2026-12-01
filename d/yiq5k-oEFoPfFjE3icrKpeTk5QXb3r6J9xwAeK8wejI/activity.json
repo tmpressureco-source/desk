@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 73,
+      "ts": "2026-12-01T18:06:20.633430+00:00",
+      "kind": "scan_kill",
+      "mint": "Dh64FDPbCww6m9j5QPBKcBFAA32o8okJM1zLrngipump",
+      "name": "PHANTOMIE ",
+      "agent": "scanner",
+      "title": "PHANTOMIE ",
+      "detail": "liq $8",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 72,
       "ts": "2026-12-01T08:10:34.512716+00:00",
       "kind": "scan_kill",
@@ -1009,5 +1023,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-01T18:06:17.214158+00:00"
+  "updated_at": "2026-12-01T18:07:19.819367+00:00"
 }
