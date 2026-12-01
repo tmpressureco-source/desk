@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6AHLWAeS6UZZ7qVNHDSNimqLLzwBSVvZ4qupecd8pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BTC SANTA",
+    "symbol": "BTC SANTA",
+    "pool": "EGbo1Ca4cW1HpVZrvRxsdB4Let9J5mtRQBgnsBngDQH5",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "GED99L8jx2kW164yHnayfkXnqW8mC1Hb36gpr2Fbew9B",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-01T02:08:44.175224+00:00",
     "first_seen_at": "2026-12-01T02:08:44.175434+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-01T02:08:45.925629+00:00",
+      "price_usd": 7.627e-08,
+      "volume_m5": 6.91
+    }
+  ],
   "link": "https://fomo.family/coin?address=6AHLWAeS6UZZ7qVNHDSNimqLLzwBSVvZ4qupecd8pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-01T02:08:44.198519+00:00"
+  "scan": {
+    "id": 58,
+    "mint": "6AHLWAeS6UZZ7qVNHDSNimqLLzwBSVvZ4qupecd8pump",
+    "ts": "2026-12-01T02:08:46.067175+00:00",
+    "liquidity_usd": 36.59,
+    "top10_pct": 90.29933653268026,
+    "h1_change_pct": -26.37,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $37"
+  },
+  "updated_at": "2026-12-01T03:06:03.536640+00:00"
 }
