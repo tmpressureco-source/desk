@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "53KdRzUkF2FKaoxqcLwzVV9w5BAnpVpzvgAxbvAepump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Egg",
+    "symbol": "$egg",
+    "pool": "hnU6aKAc79d5q3MgJXPPuUi2KdHsT5cQa1akFcr3kRs",
     "chain": "solana",
     "creator": "5byH6qhdRaV7kCvPUnHexuVf8u3wDZaY6g7pNopm7mww",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-01T18:40:57.383608+00:00",
     "first_seen_at": "2026-12-01T18:40:57.383861+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-01T18:41:24.939131+00:00",
+      "price_usd": 7.068e-08,
+      "volume_m5": 280.82
+    }
+  ],
   "link": "https://fomo.family/coin?address=53KdRzUkF2FKaoxqcLwzVV9w5BAnpVpzvgAxbvAepump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-01T18:41:22.878814+00:00"
+  "scan": {
+    "id": 63,
+    "mint": "53KdRzUkF2FKaoxqcLwzVV9w5BAnpVpzvgAxbvAepump",
+    "ts": "2026-12-01T18:41:25.122124+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.9908606945522,
+    "h1_change_pct": -97.37,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-01T18:54:52.014510+00:00"
 }

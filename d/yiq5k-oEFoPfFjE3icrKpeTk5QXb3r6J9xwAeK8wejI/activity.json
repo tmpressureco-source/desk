@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 76,
+      "ts": "2026-12-01T18:41:25.340386+00:00",
+      "kind": "scan_kill",
+      "mint": "3MKAraJVPMb931M1BRmBPnicyyjQFTwbUQeKE5TRpump",
+      "name": "The Black Coat",
+      "agent": "scanner",
+      "title": "The Black Coat",
+      "detail": "top 10 hold 33%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 75,
+      "ts": "2026-12-01T18:41:25.123169+00:00",
+      "kind": "scan_kill",
+      "mint": "53KdRzUkF2FKaoxqcLwzVV9w5BAnpVpzvgAxbvAepump",
+      "name": "Egg",
+      "agent": "scanner",
+      "title": "Egg",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 74,
       "ts": "2026-12-01T18:07:22.155647+00:00",
       "kind": "scan_kill",
@@ -1037,5 +1065,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-01T18:41:22.877671+00:00"
+  "updated_at": "2026-12-01T18:54:52.005626+00:00"
 }
