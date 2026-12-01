@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 78,
+      "ts": "2026-12-01T22:04:52.642058+00:00",
+      "kind": "scan_kill",
+      "mint": "GfEFiay4om4qKwbpNWyhj1cUJTRmLX3tkyWbkLADpump",
+      "name": "Space Inu",
+      "agent": "scanner",
+      "title": "Space Inu",
+      "detail": "liq $12.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 77,
       "ts": "2026-12-01T19:06:55.369128+00:00",
       "kind": "scan_kill",
@@ -1079,5 +1093,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-01T22:04:49.721881+00:00"
+  "updated_at": "2026-12-01T22:05:51.974698+00:00"
 }

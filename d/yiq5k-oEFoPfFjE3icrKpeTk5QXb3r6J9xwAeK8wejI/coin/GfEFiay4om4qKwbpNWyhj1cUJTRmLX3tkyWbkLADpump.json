@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GfEFiay4om4qKwbpNWyhj1cUJTRmLX3tkyWbkLADpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Space Inu",
+    "symbol": "SI",
+    "pool": "FHndfcGGiZtnEXVYrvpGhWmnymhJZjgVWNExcnCsN1J2",
     "chain": "solana",
     "creator": "9uRbtMrxS6rewrzYwg1jw1hQabQxLMAUgkYSpK9i1wf6",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-01T22:00:19.974544+00:00",
     "first_seen_at": "2026-12-01T22:00:19.974708+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-01T22:04:52.502134+00:00",
+      "price_usd": 3.654e-05,
+      "volume_m5": 44308.0
+    }
+  ],
   "link": "https://fomo.family/coin?address=GfEFiay4om4qKwbpNWyhj1cUJTRmLX3tkyWbkLADpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-01T22:04:49.723805+00:00"
+  "scan": {
+    "id": 66,
+    "mint": "GfEFiay4om4qKwbpNWyhj1cUJTRmLX3tkyWbkLADpump",
+    "ts": "2026-12-01T22:04:52.641400+00:00",
+    "liquidity_usd": 12514.76,
+    "top10_pct": 16.3022055556094,
+    "h1_change_pct": 23.45,
+    "age_min": 4,
+    "verdict": "kill",
+    "reason": "liq $12.5K"
+  },
+  "updated_at": "2026-12-01T22:05:51.975820+00:00"
 }
