@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BsBkEUFxcrtNQELaG9WRdf9b3a7cjzQkC8f5rfm4pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "STARNET",
+    "symbol": "STARNET",
+    "pool": "3sBP541ngG8AExbzHipVkYHwGxftNQb3TP8GP8ywmHpi",
     "chain": "solana",
     "creator": "418FJkS2vDyVkuRCEpR6JHfgaofSjBhhsBEDFf5k7oWg",
     "creator_balance_at_migration": 14.05026619447875,
     "migrated_at": "2026-12-01T00:07:51.005331+00:00",
     "first_seen_at": "2026-12-01T00:07:51.005469+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-01T00:08:30.940407+00:00",
+      "price_usd": 1.76e-08,
+      "volume_m5": 684.86
+    }
+  ],
   "link": "https://fomo.family/coin?address=BsBkEUFxcrtNQELaG9WRdf9b3a7cjzQkC8f5rfm4pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-01T00:08:29.456978+00:00"
+  "scan": {
+    "id": 57,
+    "mint": "BsBkEUFxcrtNQELaG9WRdf9b3a7cjzQkC8f5rfm4pump",
+    "ts": "2026-12-01T00:08:31.125966+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.76322020997235,
+    "h1_change_pct": -99.13,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-01T00:10:49.490690+00:00"
 }
