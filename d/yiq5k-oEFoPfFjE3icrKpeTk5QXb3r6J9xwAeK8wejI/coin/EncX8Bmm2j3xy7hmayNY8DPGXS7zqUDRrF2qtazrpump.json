@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EncX8Bmm2j3xy7hmayNY8DPGXS7zqUDRrF2qtazrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ULTRAPAID",
+    "symbol": "ULTRA",
+    "pool": "3WsBuK39UNCWz18jU1VXM25prXFiw5fEthUXCDzp3USy",
     "chain": "solana",
     "creator": "8mC9h8sjwXo3jFEYnEgJmg4tpVoi3fC47jGcyPrWZH8e",
     "creator_balance_at_migration": 37.1636760124584,
     "migrated_at": "2026-12-02T12:05:43.890747+00:00",
     "first_seen_at": "2026-12-02T12:05:43.890853+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T12:06:14.640308+00:00",
+      "price_usd": 1.061e-07,
+      "volume_m5": 688.05
+    }
+  ],
   "link": "https://fomo.family/coin?address=EncX8Bmm2j3xy7hmayNY8DPGXS7zqUDRrF2qtazrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T12:06:11.919377+00:00"
+  "scan": {
+    "id": 77,
+    "mint": "EncX8Bmm2j3xy7hmayNY8DPGXS7zqUDRrF2qtazrpump",
+    "ts": "2026-12-02T12:06:14.701383+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.7511011849607,
+    "h1_change_pct": -94.8,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-02T12:11:08.095403+00:00"
 }
