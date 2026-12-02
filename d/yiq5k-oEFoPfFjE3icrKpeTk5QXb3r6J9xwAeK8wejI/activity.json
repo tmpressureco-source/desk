@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 87,
+      "ts": "2026-12-02T10:10:48.641661+00:00",
+      "kind": "scan_kill",
+      "mint": "dKM2L5NWoNCoBueknCeXgKGnSxpWu1DXEdpW5Sgpump",
+      "name": "WBR",
+      "agent": "scanner",
+      "title": "WBR",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 86,
       "ts": "2026-12-02T08:13:53.330025+00:00",
       "kind": "scan_kill",
@@ -1205,5 +1219,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T10:10:45.668432+00:00"
+  "updated_at": "2026-12-02T10:11:47.975483+00:00"
 }

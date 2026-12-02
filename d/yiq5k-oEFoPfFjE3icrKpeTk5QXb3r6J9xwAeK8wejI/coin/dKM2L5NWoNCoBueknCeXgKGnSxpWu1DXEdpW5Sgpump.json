@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "dKM2L5NWoNCoBueknCeXgKGnSxpWu1DXEdpW5Sgpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "WBR",
+    "symbol": "WBR",
+    "pool": "8yAuxMjL5a2rHf96LdULooUDGKwVrahAXmxFUxqDMhZg",
     "chain": "solana",
     "creator": "Caqd8iJ6wzyD4bfSNFusGPvz781cQEyJ68vS7bykdpD2",
     "creator_balance_at_migration": 79.31068499754255,
     "migrated_at": "2026-12-02T09:07:24.530980+00:00",
     "first_seen_at": "2026-12-02T09:07:24.531175+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T10:10:48.640049+00:00",
+      "price_usd": 0.003165,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=dKM2L5NWoNCoBueknCeXgKGnSxpWu1DXEdpW5Sgpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T10:10:45.670452+00:00"
+  "scan": {
+    "id": 75,
+    "mint": "dKM2L5NWoNCoBueknCeXgKGnSxpWu1DXEdpW5Sgpump",
+    "ts": "2026-12-02T10:10:48.641097+00:00",
+    "liquidity_usd": 125965.92,
+    "top10_pct": null,
+    "h1_change_pct": 2.91,
+    "age_min": 63,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-02T10:11:47.976631+00:00"
 }
