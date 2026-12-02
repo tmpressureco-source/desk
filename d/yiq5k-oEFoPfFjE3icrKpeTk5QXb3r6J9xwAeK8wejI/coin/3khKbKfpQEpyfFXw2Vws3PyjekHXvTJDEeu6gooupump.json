@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3khKbKfpQEpyfFXw2Vws3PyjekHXvTJDEeu6gooupump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "OTTERPRENEUR",
+    "symbol": "OTTER",
+    "pool": "7UY5GJpE2B9VqhYfGoiru1eVvafgYA7kJidZhDVZy2cq",
     "chain": "solana",
     "creator": "BjD2HHepguECa7evn1WPXHHkzmnUYMyXXXYYFADazft7",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-01T23:14:32.016636+00:00",
     "first_seen_at": "2026-12-01T23:14:32.016782+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-01T23:15:10.044378+00:00",
+      "price_usd": 6.487e-09,
+      "volume_m5": 1.96
+    }
+  ],
   "link": "https://fomo.family/coin?address=3khKbKfpQEpyfFXw2Vws3PyjekHXvTJDEeu6gooupump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-01T23:15:08.076072+00:00"
+  "scan": {
+    "id": 67,
+    "mint": "3khKbKfpQEpyfFXw2Vws3PyjekHXvTJDEeu6gooupump",
+    "ts": "2026-12-01T23:15:10.192384+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.97143734413665,
+    "h1_change_pct": 335.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-02T00:12:54.920692+00:00"
 }

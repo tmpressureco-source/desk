@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 79,
+      "ts": "2026-12-01T23:15:10.195585+00:00",
+      "kind": "scan_kill",
+      "mint": "3khKbKfpQEpyfFXw2Vws3PyjekHXvTJDEeu6gooupump",
+      "name": "OTTERPRENEUR",
+      "agent": "scanner",
+      "title": "OTTERPRENEUR",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 78,
       "ts": "2026-12-01T22:04:52.642058+00:00",
       "kind": "scan_kill",
@@ -1093,5 +1107,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-01T23:15:08.075025+00:00"
+  "updated_at": "2026-12-02T00:12:54.918185+00:00"
 }
