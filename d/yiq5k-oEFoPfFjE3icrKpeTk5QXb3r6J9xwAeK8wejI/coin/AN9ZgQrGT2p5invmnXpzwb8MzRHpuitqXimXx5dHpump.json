@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "AN9ZgQrGT2p5invmnXpzwb8MzRHpuitqXimXx5dHpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "FROGGY",
+    "symbol": "FRG",
+    "pool": "AeQjzDbJa1Ywfic5A9EdUhopUmT5mFqcL2aub9SeUGK7",
     "chain": "solana",
     "creator": "61C4F2zazBWwjB947otVhkYQu79cjK1oW82MVMdSWdsT",
     "creator_balance_at_migration": 15.99939813117435,
     "migrated_at": "2026-12-02T17:14:15.256601+00:00",
     "first_seen_at": "2026-12-02T17:14:15.256774+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T18:08:25.494725+00:00",
+      "price_usd": 2.666e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=AN9ZgQrGT2p5invmnXpzwb8MzRHpuitqXimXx5dHpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T18:08:22.545580+00:00"
+  "scan": {
+    "id": 91,
+    "mint": "AN9ZgQrGT2p5invmnXpzwb8MzRHpuitqXimXx5dHpump",
+    "ts": "2026-12-02T18:08:25.608385+00:00",
+    "liquidity_usd": 4.92,
+    "top10_pct": 54.0125785520861,
+    "h1_change_pct": -96.0,
+    "age_min": 54,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-02T18:09:25.039642+00:00"
 }
