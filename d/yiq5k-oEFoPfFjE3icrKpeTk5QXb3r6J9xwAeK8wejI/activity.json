@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 110,
+      "ts": "2026-12-02T22:13:29.581401+00:00",
+      "kind": "scan_kill",
+      "mint": "77CuHvCbXKCevyJqEtgQ2VV4XnDaP9gE6DxeY7S5pump",
+      "name": "Justice for Shiloh",
+      "agent": "scanner",
+      "title": "Justice for Shiloh",
+      "detail": "top 10 hold 66%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 109,
+      "ts": "2026-12-02T22:13:29.465407+00:00",
+      "kind": "scan_kill",
+      "mint": "89wshQU5ntvPEoLy7cGVj1BYDjNbToV7x7HXDasxpump",
+      "name": "PUMP",
+      "agent": "scanner",
+      "title": "PUMP",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 108,
       "ts": "2026-12-02T22:12:27.445979+00:00",
       "kind": "scan_kill",
@@ -1513,5 +1541,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T22:13:27.201677+00:00"
+  "updated_at": "2026-12-02T23:08:16.434673+00:00"
 }
