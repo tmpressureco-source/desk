@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Charity",
+    "symbol": "CHARITY",
+    "pool": "7CE1NUb3Kp7mrxN8ZLZz3Jmkm4GA8yMkp4ZmEHC7dozQ",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "EoH43tYU5PomjqdmqbgGd693V9AfdWTH7ncuAp84jAVg",
+    "creator_balance_at_migration": 1.3691995365307927,
     "migrated_at": "2026-12-02T15:14:27.073793+00:00",
     "first_seen_at": "2026-12-02T15:14:27.074279+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T15:14:29.940213+00:00",
+      "price_usd": 3.539e-05,
+      "volume_m5": 33893.87
+    }
+  ],
   "link": "https://fomo.family/coin?address=CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T15:14:27.139982+00:00"
+  "scan": {
+    "id": 80,
+    "mint": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
+    "ts": "2026-12-02T15:14:30.137771+00:00",
+    "liquidity_usd": 12431.89,
+    "top10_pct": 26.840917687036576,
+    "h1_change_pct": 18.05,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $12.4K"
+  },
+  "updated_at": "2026-12-02T16:06:23.307843+00:00"
 }
