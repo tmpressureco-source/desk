@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 106,
+      "ts": "2026-12-02T19:13:57.510102+00:00",
+      "kind": "scan_kill",
+      "mint": "92w19gtucgLnU1F697msVBVhFr4fnJ3FKHNWSut9EJwF",
+      "name": "FAILCoin",
+      "agent": "scanner",
+      "title": "FAILCoin",
+      "detail": "top 10 hold 44%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 105,
       "ts": "2026-12-02T18:17:39.852173+00:00",
       "kind": "scan_kill",
@@ -1471,5 +1485,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T19:13:55.146823+00:00"
+  "updated_at": "2026-12-02T19:18:40.191645+00:00"
 }
