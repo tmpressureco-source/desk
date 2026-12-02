@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "sN1ZGMQ7agfZQzXLTMpzss9KoEYCrwHML4UjxWjpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Buffett",
+    "symbol": "BuffetCoin",
+    "pool": "A35GwCfQ94MvufhDx2wD4xXwWSmxT1s7KoYn2eopNKbE",
     "chain": "solana",
     "creator": "3GMGoJiXtjCRBbvqXZsW7BHHa12jS17ymamxDCQdVvFK",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-01T23:15:36.650010+00:00",
     "first_seen_at": "2026-12-01T23:15:36.650216+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T00:12:57.255581+00:00",
+      "price_usd": 8.893e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=sN1ZGMQ7agfZQzXLTMpzss9KoEYCrwHML4UjxWjpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T00:12:54.920007+00:00"
+  "scan": {
+    "id": 68,
+    "mint": "sN1ZGMQ7agfZQzXLTMpzss9KoEYCrwHML4UjxWjpump",
+    "ts": "2026-12-02T00:12:57.350125+00:00",
+    "liquidity_usd": 37.14,
+    "top10_pct": 2.597352368625899,
+    "h1_change_pct": -98.89,
+    "age_min": 57,
+    "verdict": "kill",
+    "reason": "liq $37"
+  },
+  "updated_at": "2026-12-02T00:13:57.175281+00:00"
 }
