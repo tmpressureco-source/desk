@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BALUN",
+    "symbol": "BALUN",
+    "pool": "GGJykrpghBoDrPfdYvEU86JV4TQvTRdag3GbRNnJsmEQ",
     "chain": "solana",
     "creator": "4iWnKAu91uJCRrkhaxSFDrFnXpYCshy1GMeWwvTvg5qt",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T16:18:37.836846+00:00",
     "first_seen_at": "2026-12-02T16:18:37.836976+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T16:18:53.794999+00:00",
+      "price_usd": 1.819e-05,
+      "volume_m5": 75344.82
+    }
+  ],
   "link": "https://fomo.family/coin?address=Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T16:18:51.285868+00:00"
+  "scan": {
+    "id": 90,
+    "mint": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
+    "ts": "2026-12-02T16:18:53.874954+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 43.16756368271316,
+    "h1_change_pct": 495.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 43%"
+  },
+  "updated_at": "2026-12-02T16:43:09.591613+00:00"
 }

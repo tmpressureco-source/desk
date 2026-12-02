@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Fortnite 2",
+    "symbol": "Fortnite2",
+    "pool": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
     "chain": "solana",
     "creator": "4bfBxpMJavpvc5fgJfheXDfcEnFRfKRsowtvFgHMF27j",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T16:18:28.103457+00:00",
     "first_seen_at": "2026-12-02T16:18:28.103638+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T16:18:53.578982+00:00",
+      "price_usd": 4.665e-05,
+      "volume_m5": 25.32
+    }
+  ],
   "link": "https://fomo.family/coin?address=Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T16:18:51.286101+00:00"
+  "scan": {
+    "id": 89,
+    "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+    "ts": "2026-12-02T16:18:53.792436+00:00",
+    "liquidity_usd": 18545.28,
+    "top10_pct": 20.31756702432073,
+    "h1_change_pct": 5.69,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $18.5K"
+  },
+  "updated_at": "2026-12-02T16:43:09.594861+00:00"
 }

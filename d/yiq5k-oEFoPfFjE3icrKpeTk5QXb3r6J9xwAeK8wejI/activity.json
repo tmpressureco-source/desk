@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 102,
+      "ts": "2026-12-02T16:18:53.876078+00:00",
+      "kind": "scan_kill",
+      "mint": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
+      "name": "BALUN",
+      "agent": "scanner",
+      "title": "BALUN",
+      "detail": "top 10 hold 43%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 101,
+      "ts": "2026-12-02T16:18:53.793400+00:00",
+      "kind": "scan_kill",
+      "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+      "name": "Fortnite 2",
+      "agent": "scanner",
+      "title": "Fortnite 2",
+      "detail": "liq $18.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 100,
       "ts": "2026-12-02T16:15:46.813770+00:00",
       "kind": "scan_kill",
@@ -1401,5 +1429,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T16:18:51.283854+00:00"
+  "updated_at": "2026-12-02T16:43:09.578098+00:00"
 }
