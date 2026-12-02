@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 107,
+      "ts": "2026-12-02T22:11:25.710443+00:00",
+      "kind": "scan_kill",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "name": "USD Coin",
+      "agent": "scanner",
+      "title": "USD Coin",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 106,
       "ts": "2026-12-02T19:13:57.510102+00:00",
       "kind": "scan_kill",
@@ -1485,5 +1499,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T22:11:22.300591+00:00"
+  "updated_at": "2026-12-02T22:12:25.015623+00:00"
 }
