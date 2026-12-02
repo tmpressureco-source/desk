@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "E2uoUdsiWEJhpme9GmxY8N2KcdFs3djB1ye4qqyWpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Warren Currency",
+    "symbol": "Warren",
+    "pool": "9jGEd9ps9CvZs9jZV7YPNUyf4YcpnGxKuPSBfVYFM3xb",
     "chain": "solana",
     "creator": "6FAsdmiVk8F6WR3tgD1VbvESxYjLzDaStbanp6vVZ2pc",
     "creator_balance_at_migration": 11.104675915614184,
     "migrated_at": "2026-12-02T07:14:46.947074+00:00",
     "first_seen_at": "2026-12-02T07:14:46.947214+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T08:13:53.156924+00:00",
+      "price_usd": 7.649e-05,
+      "volume_m5": 5971.87
+    }
+  ],
   "link": "https://fomo.family/coin?address=E2uoUdsiWEJhpme9GmxY8N2KcdFs3djB1ye4qqyWpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T08:13:50.308329+00:00"
+  "scan": {
+    "id": 74,
+    "mint": "E2uoUdsiWEJhpme9GmxY8N2KcdFs3djB1ye4qqyWpump",
+    "ts": "2026-12-02T08:13:53.302049+00:00",
+    "liquidity_usd": 18683.14,
+    "top10_pct": 38.6314342259729,
+    "h1_change_pct": 131.0,
+    "age_min": 59,
+    "verdict": "kill",
+    "reason": "liq $18.7K"
+  },
+  "updated_at": "2026-12-02T08:14:52.552447+00:00"
 }

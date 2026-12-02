@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 86,
+      "ts": "2026-12-02T08:13:53.330025+00:00",
+      "kind": "scan_kill",
+      "mint": "E2uoUdsiWEJhpme9GmxY8N2KcdFs3djB1ye4qqyWpump",
+      "name": "Warren Currency",
+      "agent": "scanner",
+      "title": "Warren Currency",
+      "detail": "liq $18.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 85,
       "ts": "2026-12-02T06:09:44.211194+00:00",
       "kind": "scan_kill",
@@ -1191,5 +1205,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T08:13:50.306055+00:00"
+  "updated_at": "2026-12-02T08:14:52.551243+00:00"
 }
