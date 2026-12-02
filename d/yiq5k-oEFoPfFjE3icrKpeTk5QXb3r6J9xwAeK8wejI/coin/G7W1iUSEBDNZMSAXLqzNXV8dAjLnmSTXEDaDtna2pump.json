@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "G7W1iUSEBDNZMSAXLqzNXV8dAjLnmSTXEDaDtna2pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Bullcember",
+    "symbol": "BULLCEMBER",
+    "pool": "8FPvTJFaCLbu1xsmQp6euarwhgpjn5A9j3pogzXDnVhL",
     "chain": "solana",
     "creator": "G8Jwhbqne2rCzsGXVW8mvvLyKDcvuA9Cto9jiZoqKdDY",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T16:07:47.751708+00:00",
     "first_seen_at": "2026-12-02T16:07:47.751839+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T16:08:30.523975+00:00",
+      "price_usd": 2.88e-05,
+      "volume_m5": 12561.43
+    }
+  ],
   "link": "https://fomo.family/coin?address=G7W1iUSEBDNZMSAXLqzNXV8dAjLnmSTXEDaDtna2pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T16:08:28.249026+00:00"
+  "scan": {
+    "id": 81,
+    "mint": "G7W1iUSEBDNZMSAXLqzNXV8dAjLnmSTXEDaDtna2pump",
+    "ts": "2026-12-02T16:08:30.659671+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 29.030243269912145,
+    "h1_change_pct": 1282.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 29%"
+  },
+  "updated_at": "2026-12-02T16:09:30.468458+00:00"
 }
