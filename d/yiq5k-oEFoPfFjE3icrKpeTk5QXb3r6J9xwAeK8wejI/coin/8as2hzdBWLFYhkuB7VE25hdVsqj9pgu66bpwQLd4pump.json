@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8as2hzdBWLFYhkuB7VE25hdVsqj9pgu66bpwQLd4pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BullCoin",
+    "symbol": "BUllCoin",
+    "pool": "Hvi6LhWGGedrVwjTjukRKUnticELnfzJyQtooSoUQYvD",
     "chain": "solana",
     "creator": "2fiGQ4mZn3td55GPF253b3g1Wy5pJLjJkVrGkwnw9ZAm",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T05:14:33.910224+00:00",
     "first_seen_at": "2026-12-02T05:14:33.910356+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T06:09:43.970145+00:00",
+      "price_usd": 1.895e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=8as2hzdBWLFYhkuB7VE25hdVsqj9pgu66bpwQLd4pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T06:09:39.499823+00:00"
+  "scan": {
+    "id": 71,
+    "mint": "8as2hzdBWLFYhkuB7VE25hdVsqj9pgu66bpwQLd4pump",
+    "ts": "2026-12-02T06:09:44.067656+00:00",
+    "liquidity_usd": 7.19,
+    "top10_pct": 5.13428036139335,
+    "h1_change_pct": -98.83,
+    "age_min": 55,
+    "verdict": "kill",
+    "reason": "liq $7"
+  },
+  "updated_at": "2026-12-02T06:10:43.749762+00:00"
 }

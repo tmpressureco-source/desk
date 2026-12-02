@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8xnKcV6ougQKiLzZLP2UCCWeV69KvGzcWBniaDzdpthS",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Stonkball",
+    "symbol": "SBALL",
+    "pool": "BM8WizdBVynmT1yTMS5vkEpc33LNe5EHTKKQaPBcd3Au",
     "chain": "solana",
     "creator": "2tcXC7Sw85DixNimhbMuUzKWRnVcNsoiVNBEJbLFYaGm",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T05:14:48.282046+00:00",
     "first_seen_at": "2026-12-02T05:14:48.282230+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T06:09:44.070063+00:00",
+      "price_usd": 3.609e-06,
+      "volume_m5": 315.12
+    }
+  ],
   "link": "https://fomo.family/coin?address=8xnKcV6ougQKiLzZLP2UCCWeV69KvGzcWBniaDzdpthS&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T06:09:39.499323+00:00"
+  "scan": {
+    "id": 72,
+    "mint": "8xnKcV6ougQKiLzZLP2UCCWeV69KvGzcWBniaDzdpthS",
+    "ts": "2026-12-02T06:09:44.140316+00:00",
+    "liquidity_usd": 4324.16,
+    "top10_pct": 83.69898075294125,
+    "h1_change_pct": -87.94,
+    "age_min": 54,
+    "verdict": "kill",
+    "reason": "liq $4.3K"
+  },
+  "updated_at": "2026-12-02T06:10:43.749440+00:00"
 }

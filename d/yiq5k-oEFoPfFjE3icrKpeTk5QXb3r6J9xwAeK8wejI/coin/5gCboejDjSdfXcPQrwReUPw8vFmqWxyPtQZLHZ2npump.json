@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5gCboejDjSdfXcPQrwReUPw8vFmqWxyPtQZLHZ2npump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "JEWBACCA",
+    "symbol": "JEWIE",
+    "pool": "5zdor79uqxmYnYwVKBFNa8s9KF7ULc8zAGnbze3dsDey",
     "chain": "solana",
     "creator": "3fkaFGKqyv5xrzyzgDp57yiZWb6ibgdLjcKGvkbPAxtd",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T05:14:27.334482+00:00",
     "first_seen_at": "2026-12-02T05:14:27.334599+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T06:09:43.824382+00:00",
+      "price_usd": 1.42e-05,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=5gCboejDjSdfXcPQrwReUPw8vFmqWxyPtQZLHZ2npump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T06:09:39.500322+00:00"
+  "scan": {
+    "id": 70,
+    "mint": "5gCboejDjSdfXcPQrwReUPw8vFmqWxyPtQZLHZ2npump",
+    "ts": "2026-12-02T06:09:43.968145+00:00",
+    "liquidity_usd": 4426.53,
+    "top10_pct": 35.80305244184846,
+    "h1_change_pct": 34.96,
+    "age_min": 55,
+    "verdict": "kill",
+    "reason": "liq $4.4K"
+  },
+  "updated_at": "2026-12-02T06:10:43.749987+00:00"
 }

@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "H4JGe1CnDn4bGfLtyX2ZXsdPsB39waiCTTtcm8fqpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Top Floor Boss",
+    "symbol": "TJR",
+    "pool": "BuNNve6bSjGo6As5mkGWw12C7PnWDfwm16pd2hgWpFch",
     "chain": "solana",
     "creator": "4dzUM6oPsS1BVzLgSvS3Eodbo5tdEPvCXC5R9jx3Smzn",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=H4JGe1CnDn4bGfLtyX2ZXsdPsB39waiCTTtcm8fqpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T06:09:39.497273+00:00"
+  "scan": {
+    "id": 73,
+    "mint": "H4JGe1CnDn4bGfLtyX2ZXsdPsB39waiCTTtcm8fqpump",
+    "ts": "2026-12-02T06:09:44.210282+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.59401639860833,
+    "h1_change_pct": null,
+    "age_min": 54,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-02T06:10:43.748930+00:00"
 }

@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": 85,
+      "ts": "2026-12-02T06:09:44.211194+00:00",
+      "kind": "scan_kill",
+      "mint": "H4JGe1CnDn4bGfLtyX2ZXsdPsB39waiCTTtcm8fqpump",
+      "name": "The Top Floor Boss",
+      "agent": "scanner",
+      "title": "The Top Floor Boss",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 84,
+      "ts": "2026-12-02T06:09:44.141351+00:00",
+      "kind": "scan_kill",
+      "mint": "8xnKcV6ougQKiLzZLP2UCCWeV69KvGzcWBniaDzdpthS",
+      "name": "Stonkball",
+      "agent": "scanner",
+      "title": "Stonkball",
+      "detail": "liq $4.3K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 83,
+      "ts": "2026-12-02T06:09:44.068783+00:00",
+      "kind": "scan_kill",
+      "mint": "8as2hzdBWLFYhkuB7VE25hdVsqj9pgu66bpwQLd4pump",
+      "name": "BullCoin",
+      "agent": "scanner",
+      "title": "BullCoin",
+      "detail": "liq $7",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 82,
+      "ts": "2026-12-02T06:09:43.969450+00:00",
+      "kind": "scan_kill",
+      "mint": "5gCboejDjSdfXcPQrwReUPw8vFmqWxyPtQZLHZ2npump",
+      "name": "JEWBACCA",
+      "agent": "scanner",
+      "title": "JEWBACCA",
+      "detail": "liq $4.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 81,
       "ts": "2026-12-02T01:07:08.362080+00:00",
       "kind": "scan_kill",
@@ -1135,5 +1191,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T06:09:39.493304+00:00"
+  "updated_at": "2026-12-02T06:10:43.747383+00:00"
 }
