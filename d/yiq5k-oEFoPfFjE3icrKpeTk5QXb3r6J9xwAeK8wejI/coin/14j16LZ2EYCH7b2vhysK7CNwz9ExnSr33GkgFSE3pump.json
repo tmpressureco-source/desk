@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "14j16LZ2EYCH7b2vhysK7CNwz9ExnSr33GkgFSE3pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SPEEDY 01",
+    "symbol": "SPD-01",
+    "pool": "21cLaeC6c1M65TJX3o63wKUiiFpkm6cL24cruV2vgtwa",
     "chain": "solana",
     "creator": "G334GqopKj3mkyVUNnz1Ge3QnmdmpDhrk4c6DGYPxGFU",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T16:14:51.039051+00:00",
     "first_seen_at": "2026-12-02T16:14:51.039226+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T16:15:46.661563+00:00",
+      "price_usd": 2.97e-05,
+      "volume_m5": 24298.99
+    }
+  ],
   "link": "https://fomo.family/coin?address=14j16LZ2EYCH7b2vhysK7CNwz9ExnSr33GkgFSE3pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T16:15:44.253461+00:00"
+  "scan": {
+    "id": 88,
+    "mint": "14j16LZ2EYCH7b2vhysK7CNwz9ExnSr33GkgFSE3pump",
+    "ts": "2026-12-02T16:15:46.813056+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 48.90007702048677,
+    "h1_change_pct": 821.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 49%"
+  },
+  "updated_at": "2026-12-02T16:16:46.588930+00:00"
 }
