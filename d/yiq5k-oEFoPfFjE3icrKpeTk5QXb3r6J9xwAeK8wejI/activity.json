@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 96,
+      "ts": "2026-12-02T16:11:37.686883+00:00",
+      "kind": "scan_kill",
+      "mint": "AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp",
+      "name": "KINDNESS COIN",
+      "agent": "scanner",
+      "title": "KINDNESS COIN",
+      "detail": "top 10 hold 43%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 95,
+      "ts": "2026-12-02T16:11:37.611314+00:00",
+      "kind": "scan_kill",
+      "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+      "name": "Blackout",
+      "agent": "scanner",
+      "title": "Blackout",
+      "detail": "top 10 hold 73%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 94,
+      "ts": "2026-12-02T16:11:37.533030+00:00",
+      "kind": "scan_kill",
+      "mint": "CzxG1QKvx3W1yJ1GyD1Jzyc9czmkxkTnGSN49MLYN4Ua",
+      "name": "Speedy 1s",
+      "agent": "scanner",
+      "title": "Speedy 1s",
+      "detail": "liq $10.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 93,
       "ts": "2026-12-02T16:08:30.660950+00:00",
       "kind": "scan_kill",
@@ -1303,5 +1345,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T16:11:35.172248+00:00"
+  "updated_at": "2026-12-02T16:12:37.365088+00:00"
 }

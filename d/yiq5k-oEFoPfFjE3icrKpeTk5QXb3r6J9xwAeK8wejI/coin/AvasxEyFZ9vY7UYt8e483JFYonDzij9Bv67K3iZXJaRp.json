@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "KINDNESS COIN",
+    "symbol": "KINDNESS",
+    "pool": "3fDjaVQrt4vvYegzyXvVX8NNtc1xnTceAU4iCbf3tX1f",
     "chain": "solana",
     "creator": "7notnTrCo66WgkFoQATqM6ZvREidC8s4zpuff11iSdVS",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T16:11:22.258204+00:00",
     "first_seen_at": "2026-12-02T16:11:22.258352+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T16:11:37.611745+00:00",
+      "price_usd": 1.623e-05,
+      "volume_m5": 16237.56
+    }
+  ],
   "link": "https://fomo.family/coin?address=AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T16:11:35.173837+00:00"
+  "scan": {
+    "id": 84,
+    "mint": "AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp",
+    "ts": "2026-12-02T16:11:37.686224+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 42.90022509888961,
+    "h1_change_pct": 494.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 43%"
+  },
+  "updated_at": "2026-12-02T16:12:37.367180+00:00"
 }

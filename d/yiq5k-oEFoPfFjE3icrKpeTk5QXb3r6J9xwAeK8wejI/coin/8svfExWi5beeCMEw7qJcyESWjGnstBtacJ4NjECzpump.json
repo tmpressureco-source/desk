@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Blackout",
+    "symbol": "BLACKOUT",
+    "pool": "Ghp5MbBZfhtTia2wBrTKmRqpWup4RydzDteeGAxYHtaL",
     "chain": "solana",
     "creator": "HzSZDQkrFsqKa3C2hzbKSyumi51k8d8gtGZxQfZQe4Jq",
     "creator_balance_at_migration": 1.0103437167968679,
     "migrated_at": "2026-12-02T16:10:41.498544+00:00",
     "first_seen_at": "2026-12-02T16:10:41.498651+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T16:11:37.533482+00:00",
+      "price_usd": 1.727e-05,
+      "volume_m5": 3524.4
+    }
+  ],
   "link": "https://fomo.family/coin?address=8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T16:11:35.174044+00:00"
+  "scan": {
+    "id": 83,
+    "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+    "ts": "2026-12-02T16:11:37.610774+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 73.19471909690878,
+    "h1_change_pct": 741.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 73%"
+  },
+  "updated_at": "2026-12-02T16:12:37.367435+00:00"
 }
