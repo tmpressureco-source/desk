@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "damian?",
+    "symbol": "damnian",
+    "pool": "6WGVvfAG7tsM6xuCWHzDJLa61jmSStgvKZBvqhTswSKP",
     "chain": "solana",
     "creator": "Fz1eBAo3MFkFFDgryUmid9BuMfsSgxZie1kAtjmfuEPg",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T18:09:46.427987+00:00",
     "first_seen_at": "2026-12-02T18:09:46.428208+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T18:17:39.587420+00:00",
+      "price_usd": 1.551e-08,
+      "volume_m5": 2.75
+    }
+  ],
   "link": "https://fomo.family/coin?address=Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T18:17:36.861064+00:00"
+  "scan": {
+    "id": 92,
+    "mint": "Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump",
+    "ts": "2026-12-02T18:17:39.730995+00:00",
+    "liquidity_usd": 4.72,
+    "top10_pct": 92.5575548390669,
+    "h1_change_pct": 149.0,
+    "age_min": 7,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-02T19:12:53.095945+00:00"
 }

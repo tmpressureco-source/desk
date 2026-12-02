@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 105,
+      "ts": "2026-12-02T18:17:39.852173+00:00",
+      "kind": "scan_kill",
+      "mint": "58cenG3JJukhtZbvre69mJap8usyHopNSBQjRVSkpump",
+      "name": "SWAG INU",
+      "agent": "scanner",
+      "title": "SWAG INU",
+      "detail": "liq $9",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 104,
+      "ts": "2026-12-02T18:17:39.731999+00:00",
+      "kind": "scan_kill",
+      "mint": "Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump",
+      "name": "damian?",
+      "agent": "scanner",
+      "title": "damian?",
+      "detail": "liq $5",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 103,
       "ts": "2026-12-02T18:08:25.613012+00:00",
       "kind": "scan_kill",
@@ -1443,5 +1471,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T18:17:36.856939+00:00"
+  "updated_at": "2026-12-02T19:12:53.093650+00:00"
 }

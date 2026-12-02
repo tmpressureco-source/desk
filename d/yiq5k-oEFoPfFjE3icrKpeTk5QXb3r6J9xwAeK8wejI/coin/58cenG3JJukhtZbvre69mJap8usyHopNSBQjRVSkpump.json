@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "58cenG3JJukhtZbvre69mJap8usyHopNSBQjRVSkpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SWAG INU",
+    "symbol": "$SI",
+    "pool": "FmR2X8G5EgzxqbpCRQgYTqJnUj7omUHDe3UmnFkGFMre",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "oztoR5Q9cgWQo57uaZ8Dx5yssQmjtUCXJAXS2MGVZSm",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T18:17:36.834117+00:00",
     "first_seen_at": "2026-12-02T18:17:36.834320+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T18:17:39.732750+00:00",
+      "price_usd": 5.141e-09,
+      "volume_m5": 2.02
+    }
+  ],
   "link": "https://fomo.family/coin?address=58cenG3JJukhtZbvre69mJap8usyHopNSBQjRVSkpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T18:17:36.860799+00:00"
+  "scan": {
+    "id": 93,
+    "mint": "58cenG3JJukhtZbvre69mJap8usyHopNSBQjRVSkpump",
+    "ts": "2026-12-02T18:17:39.851281+00:00",
+    "liquidity_usd": 9.37,
+    "top10_pct": 53.86257873117805,
+    "h1_change_pct": -92.04,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9"
+  },
+  "updated_at": "2026-12-02T19:12:53.095414+00:00"
 }
