@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 90,
+      "ts": "2026-12-02T13:10:52.247195+00:00",
+      "kind": "scan_kill",
+      "mint": "mz8Z8mcL9CbpiVNMW5q2uuMb4woZpq7jEiRX3qepump",
+      "name": "OpenFile",
+      "agent": "scanner",
+      "title": "OpenFile",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 89,
       "ts": "2026-12-02T12:06:14.702167+00:00",
       "kind": "scan_kill",
@@ -1247,5 +1261,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T13:10:49.461716+00:00"
+  "updated_at": "2026-12-02T13:11:51.752690+00:00"
 }
