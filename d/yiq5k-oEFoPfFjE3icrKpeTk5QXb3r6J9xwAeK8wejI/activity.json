@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 91,
+      "ts": "2026-12-02T15:08:28.835282+00:00",
+      "kind": "scan_kill",
+      "mint": "5md9MMLjN3mQ9D9ycUc7Po4Q1pGu42R3gbDWFsxpump",
+      "name": "SLOPAGANDA",
+      "agent": "scanner",
+      "title": "SLOPAGANDA",
+      "detail": "liq $1.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 90,
       "ts": "2026-12-02T13:10:52.247195+00:00",
       "kind": "scan_kill",
@@ -1261,5 +1275,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-02T15:07:34.875969+00:00"
+  "updated_at": "2026-12-02T15:08:37.323081+00:00"
 }
