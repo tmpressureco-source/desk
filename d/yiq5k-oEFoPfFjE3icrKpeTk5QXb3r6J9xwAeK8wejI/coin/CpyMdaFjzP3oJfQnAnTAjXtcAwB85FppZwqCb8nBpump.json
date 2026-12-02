@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CpyMdaFjzP3oJfQnAnTAjXtcAwB85FppZwqCb8nBpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Never lose money",
+    "symbol": "NLM",
+    "pool": "VWWGDgm158mRyHPq6Er24XTejhBxjWiWo9chrTJvP57",
     "chain": "solana",
     "creator": "6jXh2XkeMXYmwjqfMAzguydyXcLdEuA3YiETZw3FWqt4",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-02T00:14:41.082245+00:00",
     "first_seen_at": "2026-12-02T00:14:41.082358+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-02T01:07:08.245424+00:00",
+      "price_usd": 1.483e-06,
+      "volume_m5": 0.9
+    }
+  ],
   "link": "https://fomo.family/coin?address=CpyMdaFjzP3oJfQnAnTAjXtcAwB85FppZwqCb8nBpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-02T01:07:05.324647+00:00"
+  "scan": {
+    "id": 69,
+    "mint": "CpyMdaFjzP3oJfQnAnTAjXtcAwB85FppZwqCb8nBpump",
+    "ts": "2026-12-02T01:07:08.360940+00:00",
+    "liquidity_usd": 1488.87,
+    "top10_pct": 1.5324882791587378,
+    "h1_change_pct": -95.11,
+    "age_min": 52,
+    "verdict": "kill",
+    "reason": "liq $1.5K"
+  },
+  "updated_at": "2026-12-02T01:08:07.603525+00:00"
 }
