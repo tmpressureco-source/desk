@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4pYdJxnff6zUyhf68hafopAGqeVwBVMySZMzwaxhpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Buffett Vault",
+    "symbol": "BUFFVAULT",
+    "pool": "BZPvNSw8dJFP1fMthA9H6rr1ANQu5GDyTTJyQvzAxD2m",
     "chain": "solana",
     "creator": "7Ny9Jk5WHMJ9ai5QusvZL2SRo79nFe7cNYaYy9uRUEwx",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T01:12:20.632188+00:00",
     "first_seen_at": "2026-12-03T01:12:20.632452+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T01:12:30.571011+00:00",
+      "price_usd": 5.557e-06,
+      "volume_m5": 8.75
+    }
+  ],
   "link": "https://fomo.family/coin?address=4pYdJxnff6zUyhf68hafopAGqeVwBVMySZMzwaxhpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T01:12:28.053812+00:00"
+  "scan": {
+    "id": 101,
+    "mint": "4pYdJxnff6zUyhf68hafopAGqeVwBVMySZMzwaxhpump",
+    "ts": "2026-12-03T01:12:30.682713+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 53.25872319025878,
+    "h1_change_pct": -0.22,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 53%"
+  },
+  "updated_at": "2026-12-03T01:14:53.516984+00:00"
 }
