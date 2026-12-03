@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 147,
+      "ts": "2026-12-03T20:06:16.298476+00:00",
+      "kind": "scan_kill",
+      "mint": "AriPu756Zernce8z4HmjWtgnjXcQ15zaPtjze2xYpump",
+      "name": "Chaotic Rocket",
+      "agent": "scanner",
+      "title": "Chaotic Rocket",
+      "detail": "liq $8",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 146,
       "ts": "2026-12-03T19:13:05.030827+00:00",
       "kind": "scan_kill",
@@ -2045,5 +2059,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T20:06:13.635483+00:00"
+  "updated_at": "2026-12-03T20:07:16.063867+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "AriPu756Zernce8z4HmjWtgnjXcQ15zaPtjze2xYpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Chaotic Rocket",
+    "symbol": "CHAROC",
+    "pool": "C1yz23D5eJfnASTQSBG2f6ssbaMT4ToKZgq5zko5Zjem",
     "chain": "solana",
     "creator": "H3o9SvCUGkxxcqqQE1Sv586LRWfooGvuVuNbmGkZQFiE",
     "creator_balance_at_migration": 39.74690131690855,
     "migrated_at": "2026-12-03T19:14:15.457461+00:00",
     "first_seen_at": "2026-12-03T19:14:15.457598+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T20:06:16.168003+00:00",
+      "price_usd": 3.794e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=AriPu756Zernce8z4HmjWtgnjXcQ15zaPtjze2xYpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T20:06:13.638169+00:00"
+  "scan": {
+    "id": 133,
+    "mint": "AriPu756Zernce8z4HmjWtgnjXcQ15zaPtjze2xYpump",
+    "ts": "2026-12-03T20:06:16.298052+00:00",
+    "liquidity_usd": 8.47,
+    "top10_pct": 43.5264491518033,
+    "h1_change_pct": -96.56,
+    "age_min": 52,
+    "verdict": "kill",
+    "reason": "liq $8"
+  },
+  "updated_at": "2026-12-03T20:07:16.065925+00:00"
 }
