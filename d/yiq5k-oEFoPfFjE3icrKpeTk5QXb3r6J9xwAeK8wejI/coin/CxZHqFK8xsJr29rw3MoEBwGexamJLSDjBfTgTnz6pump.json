@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CxZHqFK8xsJr29rw3MoEBwGexamJLSDjBfTgTnz6pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "OTTERPRENEUR",
+    "symbol": "OTTER",
+    "pool": "CPEGQZY8Xcsc524nrxDsksYB3AFd1YpfbqNWNLCjWwvf",
     "chain": "solana",
     "creator": "BwzbrUAaZywYRsCYdZLb6SB2mkRpm1MniSeaXwt11J8i",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T10:06:50.224937+00:00",
     "first_seen_at": "2026-12-03T10:06:50.225200+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T11:07:23.037477+00:00",
+      "price_usd": 2.545e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=CxZHqFK8xsJr29rw3MoEBwGexamJLSDjBfTgTnz6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T11:07:18.171111+00:00"
+  "scan": {
+    "id": 112,
+    "mint": "CxZHqFK8xsJr29rw3MoEBwGexamJLSDjBfTgTnz6pump",
+    "ts": "2026-12-03T11:07:23.038008+00:00",
+    "liquidity_usd": 9.87,
+    "top10_pct": null,
+    "h1_change_pct": -79.28,
+    "age_min": 60,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-03T11:08:22.931151+00:00"
 }

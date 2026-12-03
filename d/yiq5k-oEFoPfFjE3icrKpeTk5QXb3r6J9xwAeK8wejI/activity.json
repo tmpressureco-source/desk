@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 126,
+      "ts": "2026-12-03T11:07:23.041671+00:00",
+      "kind": "scan_kill",
+      "mint": "GoWG4dtiCN19WuHhRc89s5cN7kVvwGsEcSxUm21bpump",
+      "name": "MrBeast",
+      "agent": "scanner",
+      "title": "MrBeast",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 125,
+      "ts": "2026-12-03T11:07:23.038697+00:00",
+      "kind": "scan_kill",
+      "mint": "CxZHqFK8xsJr29rw3MoEBwGexamJLSDjBfTgTnz6pump",
+      "name": "OTTERPRENEUR",
+      "agent": "scanner",
+      "title": "OTTERPRENEUR",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 124,
       "ts": "2026-12-03T10:05:14.552822+00:00",
       "kind": "audit_reject",
@@ -1737,5 +1765,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T11:07:18.155570+00:00"
+  "updated_at": "2026-12-03T11:08:22.929148+00:00"
 }
