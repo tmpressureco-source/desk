@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 134,
+      "ts": "2026-12-03T14:17:01.208006+00:00",
+      "kind": "scan_kill",
+      "mint": "BP21gtAsoM6j4iHpZDfRbLHfaC6ZRiTkoe9oGDnhpump",
+      "name": "Bloop Pocket",
+      "agent": "scanner",
+      "title": "Bloop Pocket",
+      "detail": "liq $11.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 133,
       "ts": "2026-12-03T14:09:55.427068+00:00",
       "kind": "scan_kill",
@@ -1863,5 +1877,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T14:16:54.228341+00:00"
+  "updated_at": "2026-12-03T15:12:05.670596+00:00"
 }
