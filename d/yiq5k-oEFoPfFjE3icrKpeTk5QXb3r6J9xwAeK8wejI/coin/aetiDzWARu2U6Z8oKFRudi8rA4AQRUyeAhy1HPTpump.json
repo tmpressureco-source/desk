@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "aetiDzWARu2U6Z8oKFRudi8rA4AQRUyeAhy1HPTpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "landwolf",
+    "symbol": "LANDWOLF",
+    "pool": "8gYRgKoQ4XH2pXaDeMQo4WTzHFaF1uzejvdB3V6cVbkB",
     "chain": "solana",
     "creator": "35mHZ9VcxVJQyVpd1KF3ojYv2DnEVZHtsxg5UzsZoCHk",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=aetiDzWARu2U6Z8oKFRudi8rA4AQRUyeAhy1HPTpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T18:09:59.190610+00:00"
+  "scan": {
+    "id": 129,
+    "mint": "aetiDzWARu2U6Z8oKFRudi8rA4AQRUyeAhy1HPTpump",
+    "ts": "2026-12-03T18:10:02.115867+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.00000000000001,
+    "h1_change_pct": null,
+    "age_min": 53,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-03T18:11:01.183783+00:00"
 }
