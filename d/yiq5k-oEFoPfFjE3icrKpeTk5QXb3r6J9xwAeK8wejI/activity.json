@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 152,
+      "ts": "2026-12-03T21:06:12.578801+00:00",
+      "kind": "scan_kill",
+      "mint": "EaXYv4SM1Ln1qjkEDSiL55GtV9m5kCLJMGe7D7etpump",
+      "name": "SOL",
+      "agent": "scanner",
+      "title": "SOL",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 151,
+      "ts": "2026-12-03T21:06:12.497974+00:00",
+      "kind": "scan_kill",
+      "mint": "6y2JbkgTZgcU46fwku5Yf1pudfZ6Zt6nZoES411Cpump",
+      "name": "X",
+      "agent": "scanner",
+      "title": "X",
+      "detail": "top 10 hold 50%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 150,
       "ts": "2026-12-03T20:14:34.017662+00:00",
       "kind": "scan_kill",
@@ -2101,5 +2129,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T21:06:09.841393+00:00"
+  "updated_at": "2026-12-03T21:07:52.687960+00:00"
 }

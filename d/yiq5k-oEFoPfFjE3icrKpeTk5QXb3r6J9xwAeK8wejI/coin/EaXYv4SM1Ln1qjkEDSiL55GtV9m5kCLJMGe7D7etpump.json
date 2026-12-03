@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "EaXYv4SM1Ln1qjkEDSiL55GtV9m5kCLJMGe7D7etpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SOL",
+    "symbol": "SOL",
+    "pool": "Vo4qF5x2rwscETFnqetfnDJEvinTvrjScit5Hwdsa5D",
     "chain": "solana",
     "creator": "EGCS6vSFe9wW8sVL64WLmccsQ79MTBMUCEEmomj92gLu",
     "creator_balance_at_migration": 3.5839115e-06,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=EaXYv4SM1Ln1qjkEDSiL55GtV9m5kCLJMGe7D7etpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T21:06:09.843265+00:00"
+  "scan": {
+    "id": 138,
+    "mint": "EaXYv4SM1Ln1qjkEDSiL55GtV9m5kCLJMGe7D7etpump",
+    "ts": "2026-12-03T21:06:12.572833+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-03T21:07:52.696774+00:00"
 }
