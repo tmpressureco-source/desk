@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 132,
+      "ts": "2026-12-03T13:18:24.526962+00:00",
+      "kind": "scan_kill",
+      "mint": "FEyoJeVHcSWnsctjSk1ARTDaSmeiKxxvkr9Ljya5pump",
+      "name": "DREIP Meme",
+      "agent": "scanner",
+      "title": "DREIP Meme",
+      "detail": "liq $9.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 131,
+      "ts": "2026-12-03T13:18:24.443253+00:00",
+      "kind": "scan_kill",
+      "mint": "9n4wD6W32n8mcKQRyeaYiLuwthZ954dQE6rUyXiopump",
+      "name": "Rockstar Games",
+      "agent": "scanner",
+      "title": "Rockstar Games",
+      "detail": "liq $10.3K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 130,
+      "ts": "2026-12-03T13:18:24.379667+00:00",
+      "kind": "scan_kill",
+      "mint": "EhZUAUZgZnPkytrfnPSUBXxdt5qSoRk3RGnVazaMpump",
+      "name": "Nigga It's Not Over",
+      "agent": "scanner",
+      "title": "Nigga It's Not Over",
+      "detail": "liq $13.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 129,
       "ts": "2026-12-03T13:17:22.428263+00:00",
       "kind": "scan_kill",
@@ -1807,5 +1849,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T13:18:22.084774+00:00"
+  "updated_at": "2026-12-03T13:19:24.091644+00:00"
 }

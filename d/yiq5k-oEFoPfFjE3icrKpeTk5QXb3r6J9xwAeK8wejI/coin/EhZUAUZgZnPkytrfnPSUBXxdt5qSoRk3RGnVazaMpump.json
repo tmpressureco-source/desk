@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EhZUAUZgZnPkytrfnPSUBXxdt5qSoRk3RGnVazaMpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Nigga It's Not Over",
+    "symbol": "NINO",
+    "pool": "2XvDLjd2KT8rCZHW4vW29zRenxUznNV12ZKRFWMbuV5N",
     "chain": "solana",
     "creator": "9Df6DrnkhEmdjkWNZSaHyvCzw8bidHTwfXsny7s6bbh",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T13:16:49.936669+00:00",
     "first_seen_at": "2026-12-03T13:16:49.936808+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T13:18:24.268305+00:00",
+      "price_usd": 4.108e-05,
+      "volume_m5": 28938.08
+    }
+  ],
   "link": "https://fomo.family/coin?address=EhZUAUZgZnPkytrfnPSUBXxdt5qSoRk3RGnVazaMpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T13:18:22.087026+00:00"
+  "scan": {
+    "id": 116,
+    "mint": "EhZUAUZgZnPkytrfnPSUBXxdt5qSoRk3RGnVazaMpump",
+    "ts": "2026-12-03T13:18:24.378038+00:00",
+    "liquidity_usd": 13552.71,
+    "top10_pct": 22.218622650462294,
+    "h1_change_pct": 53.48,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $13.6K"
+  },
+  "updated_at": "2026-12-03T13:19:24.096161+00:00"
 }

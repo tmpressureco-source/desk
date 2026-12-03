@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "FEyoJeVHcSWnsctjSk1ARTDaSmeiKxxvkr9Ljya5pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "DREIP Meme",
+    "symbol": "DIPF",
+    "pool": "B9oWkiBmxJ4wrWJAT2YTBUHM6AZUs4D3U4U9JG1Zrmab",
     "chain": "solana",
     "creator": "8kApp463nK5XfgKctext6iTZYsCDsjRYeVM5jErn1Cjd",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T13:17:46.352402+00:00",
     "first_seen_at": "2026-12-03T13:17:46.352528+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T13:18:24.443936+00:00",
+      "price_usd": 2.725e-05,
+      "volume_m5": 39.91
+    }
+  ],
   "link": "https://fomo.family/coin?address=FEyoJeVHcSWnsctjSk1ARTDaSmeiKxxvkr9Ljya5pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T13:18:22.086461+00:00"
+  "scan": {
+    "id": 118,
+    "mint": "FEyoJeVHcSWnsctjSk1ARTDaSmeiKxxvkr9Ljya5pump",
+    "ts": "2026-12-03T13:18:24.504901+00:00",
+    "liquidity_usd": 9948.47,
+    "top10_pct": 72.13875764230274,
+    "h1_change_pct": 4.78,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.9K"
+  },
+  "updated_at": "2026-12-03T13:19:24.094840+00:00"
 }

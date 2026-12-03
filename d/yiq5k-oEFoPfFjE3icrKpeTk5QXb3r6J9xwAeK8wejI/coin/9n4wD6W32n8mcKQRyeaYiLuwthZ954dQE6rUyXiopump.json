@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9n4wD6W32n8mcKQRyeaYiLuwthZ954dQE6rUyXiopump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Rockstar Games",
+    "symbol": "Rockstar",
+    "pool": "FF7i45HmyH1eXsp4wH3urdHP4PHyutETsZ8kNHRTRZEs",
     "chain": "solana",
     "creator": "AECCnYEPSwgnPj3dXbn9z9QPReFoPU4WWfSRrJrMkJfm",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T13:17:25.793768+00:00",
     "first_seen_at": "2026-12-03T13:17:25.793863+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T13:18:24.380561+00:00",
+      "price_usd": 2.921e-05,
+      "volume_m5": 582.42
+    }
+  ],
   "link": "https://fomo.family/coin?address=9n4wD6W32n8mcKQRyeaYiLuwthZ954dQE6rUyXiopump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T13:18:22.086670+00:00"
+  "scan": {
+    "id": 117,
+    "mint": "9n4wD6W32n8mcKQRyeaYiLuwthZ954dQE6rUyXiopump",
+    "ts": "2026-12-03T13:18:24.442653+00:00",
+    "liquidity_usd": 10341.89,
+    "top10_pct": 75.08541323250128,
+    "h1_change_pct": 10.68,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10.3K"
+  },
+  "updated_at": "2026-12-03T13:19:24.095304+00:00"
 }
