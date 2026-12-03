@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HZx5yihzkeJE1oX8vKWTUJP2Aj2zmmSStreubc3opump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "snake ",
+    "symbol": "coin ",
+    "pool": "96HsDsy4RB74grxQZgez4c6EettWUyvJQCfjT8th7ZK6",
     "chain": "solana",
     "creator": "552H8t1komz2z3i1mAqG3h5YUToNXr1TEnNzrrmKWJb8",
     "creator_balance_at_migration": 45.201481472294496,
     "migrated_at": "2026-12-03T22:06:47.567492+00:00",
     "first_seen_at": "2026-12-03T22:06:47.567674+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T22:07:01.652617+00:00",
+      "price_usd": 1.051e-07,
+      "volume_m5": 1760.86
+    }
+  ],
   "link": "https://fomo.family/coin?address=HZx5yihzkeJE1oX8vKWTUJP2Aj2zmmSStreubc3opump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T22:06:59.242237+00:00"
+  "scan": {
+    "id": 140,
+    "mint": "HZx5yihzkeJE1oX8vKWTUJP2Aj2zmmSStreubc3opump",
+    "ts": "2026-12-03T22:07:01.748816+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.9740869839831,
+    "h1_change_pct": -94.93,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-03T22:08:01.502110+00:00"
 }

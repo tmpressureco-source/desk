@@ -1,0 +1,18 @@
+{
+  "coin": {
+    "mint": "CLu344N2R24jwRqJoUzQ74gpzrqTd967h9HqGZv7pump",
+    "name": null,
+    "symbol": null,
+    "pool": null,
+    "chain": "solana",
+    "creator": "E9yzhH8UTPva2rCuhzsVdh4rs9XWRA8PJUW9d7FbcYNC",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-03T22:07:08.589493+00:00",
+    "first_seen_at": "2026-12-03T22:07:08.589619+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=CLu344N2R24jwRqJoUzQ74gpzrqTd967h9HqGZv7pump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": null,
+  "updated_at": "2026-12-03T22:08:01.501897+00:00"
+}
