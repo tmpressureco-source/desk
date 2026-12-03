@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "zPKd1Efc3koFDskVoFsZJ599rgc49exjsm2XsRypump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "NOF",
+    "symbol": "NOF",
+    "pool": "29uKLwe4Hj9PCKURnRZLTom3QhHuKnwX6NXDwrGsNwv2",
     "chain": "solana",
     "creator": "94X8hy6jnzngGKxtLrdDDhMi9Snitz42TSi8h97zSa6U",
     "creator_balance_at_migration": 79.31000530545224,
     "migrated_at": "2026-12-03T01:16:26.839579+00:00",
     "first_seen_at": "2026-12-03T01:16:26.839700+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T01:17:00.289114+00:00",
+      "price_usd": 2.914e-05,
+      "volume_m5": 6029.43
+    }
+  ],
   "link": "https://fomo.family/coin?address=zPKd1Efc3koFDskVoFsZJ599rgc49exjsm2XsRypump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T01:16:57.928197+00:00"
+  "scan": {
+    "id": 103,
+    "mint": "zPKd1Efc3koFDskVoFsZJ599rgc49exjsm2XsRypump",
+    "ts": "2026-12-03T01:17:00.431624+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-03T01:18:00.216401+00:00"
 }
