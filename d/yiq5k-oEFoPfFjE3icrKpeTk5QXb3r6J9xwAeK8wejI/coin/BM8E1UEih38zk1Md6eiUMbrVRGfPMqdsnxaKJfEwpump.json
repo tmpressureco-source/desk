@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BM8E1UEih38zk1Md6eiUMbrVRGfPMqdsnxaKJfEwpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BRAINROT COIN",
+    "symbol": "BRAINROT",
+    "pool": "E4bYFiZ4fa2kz6MyiTmA8JfCcTRGo7RaFzcbuq8cLxfd",
     "chain": "solana",
     "creator": "Gc7nhaindrN1mFzydvd2CBNbUZPA16fhNhp92pH2LpST",
     "creator_balance_at_migration": 15.00263564228125,
     "migrated_at": "2026-12-03T05:15:49.147586+00:00",
     "first_seen_at": "2026-12-03T05:15:49.147727+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T05:16:22.820573+00:00",
+      "price_usd": 3.833e-08,
+      "volume_m5": 321.67
+    }
+  ],
   "link": "https://fomo.family/coin?address=BM8E1UEih38zk1Md6eiUMbrVRGfPMqdsnxaKJfEwpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T05:15:56.989369+00:00"
+  "scan": {
+    "id": 108,
+    "mint": "BM8E1UEih38zk1Md6eiUMbrVRGfPMqdsnxaKJfEwpump",
+    "ts": "2026-12-03T05:16:22.941716+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 97.45673099164419,
+    "h1_change_pct": -98.06,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 97%"
+  },
+  "updated_at": "2026-12-03T06:05:33.262938+00:00"
 }

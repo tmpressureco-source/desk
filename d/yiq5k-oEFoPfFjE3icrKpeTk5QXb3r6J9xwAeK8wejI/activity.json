@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 120,
+      "ts": "2026-12-03T05:16:22.942867+00:00",
+      "kind": "scan_kill",
+      "mint": "BM8E1UEih38zk1Md6eiUMbrVRGfPMqdsnxaKJfEwpump",
+      "name": "BRAINROT COIN",
+      "agent": "scanner",
+      "title": "BRAINROT COIN",
+      "detail": "top 10 hold 97%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 119,
       "ts": "2026-12-03T04:09:17.909790+00:00",
       "kind": "scan_kill",
@@ -1667,5 +1681,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T05:15:56.988115+00:00"
+  "updated_at": "2026-12-03T06:05:33.260418+00:00"
 }
