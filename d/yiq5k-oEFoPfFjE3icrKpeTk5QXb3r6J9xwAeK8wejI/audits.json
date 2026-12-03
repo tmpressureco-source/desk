@@ -1,4 +1,82 @@
 {
-  "items": [],
-  "updated_at": "2026-12-03T10:05:10.574703+00:00"
+  "items": [
+    {
+      "id": 1,
+      "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+      "name": "Quantus",
+      "symbol": "QTC",
+      "ts": "2026-12-03T10:05:13.638009+00:00",
+      "passed": false,
+      "layersChecked": 1,
+      "reason": "mint not revoked",
+      "holders": null,
+      "layers": [
+        {
+          "n": 1,
+          "name": "Mint authority",
+          "pass": 0,
+          "value": "mint not revoked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 2,
+          "name": "Freeze authority",
+          "pass": null,
+          "value": "not checked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 3,
+          "name": "Dev wallet",
+          "pass": null,
+          "value": "not checked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 4,
+          "name": "Top 10 holders",
+          "pass": null,
+          "value": "not checked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 5,
+          "name": "Liquidity",
+          "pass": null,
+          "value": "not checked",
+          "source": "rugcheck",
+          "ms": 0
+        },
+        {
+          "n": 6,
+          "name": "Pool age",
+          "pass": null,
+          "value": "not checked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 7,
+          "name": "Bundled wallets",
+          "pass": null,
+          "value": "not checked",
+          "source": "rugcheck",
+          "ms": 0
+        },
+        {
+          "n": 8,
+          "name": "Delegations",
+          "pass": null,
+          "value": "not checked",
+          "source": "rpc",
+          "ms": 0
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-03T10:06:13.306262+00:00"
 }
