@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "368LVMp6WLd64YAozdcBXP7X2cGnNTDRh2keQ3papump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "monke",
+    "symbol": "niga",
+    "pool": "HsAmewt5vv99jHeMvTc4Re4ewVMKfmsQ9Kt9uyogC5VP",
     "chain": "solana",
     "creator": "3k7QUqWSD2pzGPJffzrVT7KzkNxTKJ1EtFSx5yxY9LGo",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T16:05:17.218762+00:00",
     "first_seen_at": "2026-12-03T16:05:17.218954+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T16:05:43.280267+00:00",
+      "price_usd": 2.926e-08,
+      "volume_m5": 555.81
+    }
+  ],
   "link": "https://fomo.family/coin?address=368LVMp6WLd64YAozdcBXP7X2cGnNTDRh2keQ3papump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T16:05:24.228450+00:00"
+  "scan": {
+    "id": 121,
+    "mint": "368LVMp6WLd64YAozdcBXP7X2cGnNTDRh2keQ3papump",
+    "ts": "2026-12-03T16:05:43.437101+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 91.32531070948751,
+    "h1_change_pct": -98.48,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 91%"
+  },
+  "updated_at": "2026-12-03T16:06:26.526465+00:00"
 }

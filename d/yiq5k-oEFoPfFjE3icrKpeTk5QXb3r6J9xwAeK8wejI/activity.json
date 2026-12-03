@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 135,
+      "ts": "2026-12-03T16:05:43.438487+00:00",
+      "kind": "scan_kill",
+      "mint": "368LVMp6WLd64YAozdcBXP7X2cGnNTDRh2keQ3papump",
+      "name": "monke",
+      "agent": "scanner",
+      "title": "monke",
+      "detail": "top 10 hold 91%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 134,
       "ts": "2026-12-03T14:17:01.208006+00:00",
       "kind": "scan_kill",
@@ -1877,5 +1891,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T16:05:24.226949+00:00"
+  "updated_at": "2026-12-03T16:06:26.524717+00:00"
 }
