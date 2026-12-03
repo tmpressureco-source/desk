@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DPRaQHfAWM6qQ582VF8LF4HZzEd2N7tP9JMXQE9hpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Seyong Coin",
+    "symbol": "SEYONG",
+    "pool": "PxuHgYb337wmQdBcji2RTvDGC7eHj96AoTvgaHPr7ku",
     "chain": "solana",
     "creator": "7MhHbwqwwVam2y7bCiKH3bEp6UHkbHgCuAjuYL17FTEG",
     "creator_balance_at_migration": 4.0740830794067,
     "migrated_at": "2026-12-03T20:14:18.531253+00:00",
     "first_seen_at": "2026-12-03T20:14:18.531458+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T20:14:33.913745+00:00",
+      "price_usd": 5.389e-06,
+      "volume_m5": 1142.4
+    }
+  ],
   "link": "https://fomo.family/coin?address=DPRaQHfAWM6qQ582VF8LF4HZzEd2N7tP9JMXQE9hpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T20:14:31.863917+00:00"
+  "scan": {
+    "id": 136,
+    "mint": "DPRaQHfAWM6qQ582VF8LF4HZzEd2N7tP9JMXQE9hpump",
+    "ts": "2026-12-03T20:14:34.017020+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 56.986188961405524,
+    "h1_change_pct": 130.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 57%"
+  },
+  "updated_at": "2026-12-03T20:16:41.175072+00:00"
 }

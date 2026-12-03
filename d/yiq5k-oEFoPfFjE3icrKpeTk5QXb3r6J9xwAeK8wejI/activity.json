@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 150,
+      "ts": "2026-12-03T20:14:34.017662+00:00",
+      "kind": "scan_kill",
+      "mint": "DPRaQHfAWM6qQ582VF8LF4HZzEd2N7tP9JMXQE9hpump",
+      "name": "Seyong Coin",
+      "agent": "scanner",
+      "title": "Seyong Coin",
+      "detail": "top 10 hold 57%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 149,
       "ts": "2026-12-03T20:11:14.098125+00:00",
       "kind": "scan_kill",
@@ -2087,5 +2101,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T20:14:31.862054+00:00"
+  "updated_at": "2026-12-03T20:16:41.169611+00:00"
 }
