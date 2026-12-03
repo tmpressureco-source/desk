@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3m5SYGf4GyDmcfTfA4mX12x71Xv2XpgXZUE5TwuRpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "makemerich",
+    "symbol": "mmrich",
+    "pool": "MsRUvVJwSHtAFqdJvrEVJxrnHjLDtosQ7xyDdc6KtAk",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "H3o9SvCUGkxxcqqQE1Sv586LRWfooGvuVuNbmGkZQFiE",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T20:11:11.157228+00:00",
     "first_seen_at": "2026-12-03T20:11:11.157285+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T20:11:13.985892+00:00",
+      "price_usd": 8.711e-09,
+      "volume_m5": 44.84
+    }
+  ],
   "link": "https://fomo.family/coin?address=3m5SYGf4GyDmcfTfA4mX12x71Xv2XpgXZUE5TwuRpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T20:11:11.175883+00:00"
+  "scan": {
+    "id": 135,
+    "mint": "3m5SYGf4GyDmcfTfA4mX12x71Xv2XpgXZUE5TwuRpump",
+    "ts": "2026-12-03T20:11:14.096941+00:00",
+    "liquidity_usd": 9.07,
+    "top10_pct": 87.07258372373741,
+    "h1_change_pct": -83.55,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9"
+  },
+  "updated_at": "2026-12-03T20:13:29.805017+00:00"
 }
