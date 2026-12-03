@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4SiCx7VTb3iJfErGEXyAK4XKYUpntxWYoxks7NDHpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Glider Goodboy",
+    "symbol": "GLIDEPUP",
+    "pool": "2VXrHBZjLpf7PoLaLi6h8xJiExRid4nVLAWLHhHMGxRj",
     "chain": "solana",
     "creator": "5fF63fycP94H6AjNmGuy7KJWUVQ4mTFhjsFWNzFmZkFx",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T03:13:14.315468+00:00",
     "first_seen_at": "2026-12-03T03:13:14.315767+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T04:09:17.627989+00:00",
+      "price_usd": 3.87e-05,
+      "volume_m5": 964.52
+    }
+  ],
   "link": "https://fomo.family/coin?address=4SiCx7VTb3iJfErGEXyAK4XKYUpntxWYoxks7NDHpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T04:09:14.891485+00:00"
+  "scan": {
+    "id": 106,
+    "mint": "4SiCx7VTb3iJfErGEXyAK4XKYUpntxWYoxks7NDHpump",
+    "ts": "2026-12-03T04:09:17.841904+00:00",
+    "liquidity_usd": 12708.3,
+    "top10_pct": 39.71890056824458,
+    "h1_change_pct": 31.23,
+    "age_min": 56,
+    "verdict": "kill",
+    "reason": "liq $12.7K"
+  },
+  "updated_at": "2026-12-03T04:10:16.850281+00:00"
 }

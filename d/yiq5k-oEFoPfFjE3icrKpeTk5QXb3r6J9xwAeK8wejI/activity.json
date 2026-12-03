@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 119,
+      "ts": "2026-12-03T04:09:17.909790+00:00",
+      "kind": "scan_kill",
+      "mint": "6gnRNBXX6nGgpQNv2BEh4eN2UVMxv8jEmFGpP1n7pump",
+      "name": "Thai Thai",
+      "agent": "scanner",
+      "title": "Thai Thai",
+      "detail": "liq $1",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 118,
+      "ts": "2026-12-03T04:09:17.843318+00:00",
+      "kind": "scan_kill",
+      "mint": "4SiCx7VTb3iJfErGEXyAK4XKYUpntxWYoxks7NDHpump",
+      "name": "Glider Goodboy",
+      "agent": "scanner",
+      "title": "Glider Goodboy",
+      "detail": "liq $12.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 117,
       "ts": "2026-12-03T02:08:20.690313+00:00",
       "kind": "scan_kill",
@@ -1639,5 +1667,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T04:09:14.888638+00:00"
+  "updated_at": "2026-12-03T04:10:16.848245+00:00"
 }

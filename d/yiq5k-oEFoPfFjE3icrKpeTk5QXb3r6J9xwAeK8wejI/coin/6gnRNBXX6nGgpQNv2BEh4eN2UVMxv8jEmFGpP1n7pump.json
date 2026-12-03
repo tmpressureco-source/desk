@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6gnRNBXX6nGgpQNv2BEh4eN2UVMxv8jEmFGpP1n7pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Thai Thai",
+    "symbol": "T",
+    "pool": "AbiLdCQfDYkJegFXE1fUfj2w7nY8QTvYo6S4Ru5ZFNZb",
     "chain": "solana",
     "creator": "EXYa8JJNnCJ5C7jmDoRVCTPamt9DvctoKs6ZGj7bxRjg",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T03:13:55.320526+00:00",
     "first_seen_at": "2026-12-03T03:13:55.320765+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T04:09:17.844088+00:00",
+      "price_usd": 4.187e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=6gnRNBXX6nGgpQNv2BEh4eN2UVMxv8jEmFGpP1n7pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T04:09:14.891003+00:00"
+  "scan": {
+    "id": 107,
+    "mint": "6gnRNBXX6nGgpQNv2BEh4eN2UVMxv8jEmFGpP1n7pump",
+    "ts": "2026-12-03T04:09:17.909301+00:00",
+    "liquidity_usd": 1.42,
+    "top10_pct": 11.3844962457699,
+    "h1_change_pct": -98.6,
+    "age_min": 55,
+    "verdict": "kill",
+    "reason": "liq $1"
+  },
+  "updated_at": "2026-12-03T04:10:16.849951+00:00"
 }
