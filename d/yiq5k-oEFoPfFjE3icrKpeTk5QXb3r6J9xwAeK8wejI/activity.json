@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 129,
+      "ts": "2026-12-03T13:17:22.428263+00:00",
+      "kind": "scan_kill",
+      "mint": "Zu6WAs9UFkApRHfJTbZSo37WvYBt5qrqcYeoiQ7pump",
+      "name": "Megan Fox",
+      "agent": "scanner",
+      "title": "Megan Fox",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 128,
+      "ts": "2026-12-03T13:17:22.318702+00:00",
+      "kind": "scan_kill",
+      "mint": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg",
+      "name": "It's Not Over",
+      "agent": "scanner",
+      "title": "It's Not Over",
+      "detail": "liq $11.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 127,
       "ts": "2026-12-03T13:14:13.438765+00:00",
       "kind": "system",
@@ -1779,5 +1807,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T13:17:19.796969+00:00"
+  "updated_at": "2026-12-03T13:18:22.084774+00:00"
 }

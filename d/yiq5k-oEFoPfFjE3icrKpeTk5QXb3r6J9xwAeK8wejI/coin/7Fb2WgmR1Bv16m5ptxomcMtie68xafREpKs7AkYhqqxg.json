@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "It's Not Over",
+    "symbol": "INO",
+    "pool": "6dXAMkXM7WEpafmoJfoEQ8T33Y8uw4MmNoUveneQwdBW",
     "chain": "solana",
     "creator": "72j5S96sPYK46ozbkcEJWEYW2SMiuhEGyRDuR13FR894",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T13:16:19.787345+00:00",
     "first_seen_at": "2026-12-03T13:16:19.787383+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T13:17:22.161098+00:00",
+      "price_usd": 3.457e-05,
+      "volume_m5": 13847.46
+    }
+  ],
   "link": "https://fomo.family/coin?address=7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T13:17:19.799142+00:00"
+  "scan": {
+    "id": 114,
+    "mint": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg",
+    "ts": "2026-12-03T13:17:22.317129+00:00",
+    "liquidity_usd": 11383.21,
+    "top10_pct": 18.690943144780167,
+    "h1_change_pct": 28.89,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $11.4K"
+  },
+  "updated_at": "2026-12-03T13:18:22.087209+00:00"
 }

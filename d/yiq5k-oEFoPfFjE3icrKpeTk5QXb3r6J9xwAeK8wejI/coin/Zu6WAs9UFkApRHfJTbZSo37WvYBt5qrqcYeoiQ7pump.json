@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Zu6WAs9UFkApRHfJTbZSo37WvYBt5qrqcYeoiQ7pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Megan Fox",
+    "symbol": "Fox",
+    "pool": "6aVbQxAedGPEGK7vXzBVx6MJ9BnJoCootcqEK6rA5eVQ",
     "chain": "solana",
     "creator": "Hiv4sVikUM2Qny9vsdhHrRwKJHaJYLuk9PPvKpHr6zo5",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T13:16:53.116232+00:00",
     "first_seen_at": "2026-12-03T13:16:53.116356+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T13:17:22.320160+00:00",
+      "price_usd": 5.412e-08,
+      "volume_m5": 1774.16
+    }
+  ],
   "link": "https://fomo.family/coin?address=Zu6WAs9UFkApRHfJTbZSo37WvYBt5qrqcYeoiQ7pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T13:17:19.798738+00:00"
+  "scan": {
+    "id": 115,
+    "mint": "Zu6WAs9UFkApRHfJTbZSo37WvYBt5qrqcYeoiQ7pump",
+    "ts": "2026-12-03T13:17:22.427517+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.8883149480418,
+    "h1_change_pct": -97.06,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-03T13:18:22.086835+00:00"
 }
