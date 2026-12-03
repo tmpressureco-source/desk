@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "CrqPFfmWU1SnZc1BV4PqJVNCmM87DfboXpdoEV23pump",
+    "name": "FAITH",
+    "symbol": "FAITH",
+    "pool": "8rYs9ma3C6QFaD2iDroUFiE8KZfKYduVQXz8JXGyqihK",
+    "chain": "solana",
+    "creator": "GFvS6jQ1XST1iKGeHcAHvMyKBYu1kaBPnQxBPnYwmsxk",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-03T23:08:22.949545+00:00",
+    "first_seen_at": "2026-12-03T23:08:22.949628+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-03T23:09:08.431862+00:00",
+      "price_usd": 3.613e-08,
+      "volume_m5": 2.44
+    }
+  ],
+  "link": "https://fomo.family/coin?address=CrqPFfmWU1SnZc1BV4PqJVNCmM87DfboXpdoEV23pump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 144,
+    "mint": "CrqPFfmWU1SnZc1BV4PqJVNCmM87DfboXpdoEV23pump",
+    "ts": "2026-12-03T23:09:08.495051+00:00",
+    "liquidity_usd": 10.2,
+    "top10_pct": 90.99038875841943,
+    "h1_change_pct": 102.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10"
+  },
+  "updated_at": "2026-12-03T23:09:25.404152+00:00"
+}

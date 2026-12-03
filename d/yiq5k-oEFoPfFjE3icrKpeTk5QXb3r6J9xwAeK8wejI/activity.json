@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 158,
+      "ts": "2026-12-03T23:09:08.496245+00:00",
+      "kind": "scan_kill",
+      "mint": "CrqPFfmWU1SnZc1BV4PqJVNCmM87DfboXpdoEV23pump",
+      "name": "FAITH",
+      "agent": "scanner",
+      "title": "FAITH",
+      "detail": "liq $10",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 157,
+      "ts": "2026-12-03T23:09:08.430568+00:00",
+      "kind": "scan_kill",
+      "mint": "9UXw3sXsMBjrwZXbNLaa76tqqCNfkFDTDkvATxuJpump",
+      "name": "Singularity Inu",
+      "agent": "scanner",
+      "title": "Singularity Inu",
+      "detail": "liq $12.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 156,
       "ts": "2026-12-03T22:08:04.267084+00:00",
       "kind": "scan_kill",
@@ -2185,5 +2213,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T23:08:20.722591+00:00"
+  "updated_at": "2026-12-03T23:09:25.401714+00:00"
 }
