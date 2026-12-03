@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 144,
+      "ts": "2026-12-03T18:11:03.559375+00:00",
+      "kind": "scan_kill",
+      "mint": "7vkgUkFvdQnCuJsvtAR3mCaoWbReLHm3PCH43Tbdpump",
+      "name": "\u805e\u3053\u3048\u3066\u307e\u3059\u3088\uff01",
+      "agent": "scanner",
+      "title": "\u805e\u3053\u3048\u3066\u307e\u3059\u3088\uff01",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 143,
       "ts": "2026-12-03T18:10:02.117378+00:00",
       "kind": "scan_kill",
@@ -2003,5 +2017,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T18:11:01.181851+00:00"
+  "updated_at": "2026-12-03T18:13:08.737725+00:00"
 }
