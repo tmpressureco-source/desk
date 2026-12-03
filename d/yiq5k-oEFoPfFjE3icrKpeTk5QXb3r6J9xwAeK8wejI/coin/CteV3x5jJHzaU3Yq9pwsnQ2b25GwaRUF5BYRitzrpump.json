@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CteV3x5jJHzaU3Yq9pwsnQ2b25GwaRUF5BYRitzrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Callout or he dies",
+    "symbol": "Jimmy",
+    "pool": "3CBTsBEcEARwhgbQNGhKT8G4GcjEVT9mPfsWYVy4CQQ3",
     "chain": "solana",
     "creator": "9uNoa4grFQ8GUKmuAoWA5eQpJxZoUVpYzkivN5AaZ7o",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T00:11:30.408975+00:00",
     "first_seen_at": "2026-12-03T00:11:30.409183+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T01:11:28.796008+00:00",
+      "price_usd": 1.492e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=CteV3x5jJHzaU3Yq9pwsnQ2b25GwaRUF5BYRitzrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T01:11:25.983677+00:00"
+  "scan": {
+    "id": 100,
+    "mint": "CteV3x5jJHzaU3Yq9pwsnQ2b25GwaRUF5BYRitzrpump",
+    "ts": "2026-12-03T01:11:28.935714+00:00",
+    "liquidity_usd": 1616.15,
+    "top10_pct": 1.1730187089614743,
+    "h1_change_pct": -94.96,
+    "age_min": 59,
+    "verdict": "kill",
+    "reason": "liq $1.6K"
+  },
+  "updated_at": "2026-12-03T01:12:28.054106+00:00"
 }

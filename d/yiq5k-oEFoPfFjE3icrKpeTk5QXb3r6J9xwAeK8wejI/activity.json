@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 112,
+      "ts": "2026-12-03T01:11:28.936227+00:00",
+      "kind": "scan_kill",
+      "mint": "CteV3x5jJHzaU3Yq9pwsnQ2b25GwaRUF5BYRitzrpump",
+      "name": "Callout or he dies",
+      "agent": "scanner",
+      "title": "Callout or he dies",
+      "detail": "liq $1.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 111,
+      "ts": "2026-12-03T01:11:28.795554+00:00",
+      "kind": "scan_kill",
+      "mint": "43TUEhc7tCwLrm1aK7JBshgpgbqeBH1fRDU1pobwpump",
+      "name": "Grokia",
+      "agent": "scanner",
+      "title": "Grokia",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 110,
       "ts": "2026-12-02T22:13:29.581401+00:00",
       "kind": "scan_kill",
@@ -1541,5 +1569,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T01:11:25.980537+00:00"
+  "updated_at": "2026-12-03T01:12:28.052151+00:00"
 }

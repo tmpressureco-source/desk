@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "43TUEhc7tCwLrm1aK7JBshgpgbqeBH1fRDU1pobwpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Grokia",
+    "symbol": "GROKIA",
+    "pool": "G8cpYe2Z3i9oYMdmmaHmSR4KJ9iqDmdq71PWwZdk718Y",
     "chain": "solana",
     "creator": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
     "creator_balance_at_migration": 0.03535343039775352,
     "migrated_at": "2026-12-03T00:11:18.924512+00:00",
     "first_seen_at": "2026-12-03T00:11:18.924782+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T01:11:28.794783+00:00",
+      "price_usd": 1.39e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=43TUEhc7tCwLrm1aK7JBshgpgbqeBH1fRDU1pobwpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T01:11:25.984514+00:00"
+  "scan": {
+    "id": 99,
+    "mint": "43TUEhc7tCwLrm1aK7JBshgpgbqeBH1fRDU1pobwpump",
+    "ts": "2026-12-03T01:11:28.795143+00:00",
+    "liquidity_usd": 1400.14,
+    "top10_pct": null,
+    "h1_change_pct": -96.24,
+    "age_min": 60,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-03T01:12:28.054338+00:00"
 }
