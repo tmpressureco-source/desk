@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 122,
+      "ts": "2026-12-03T09:14:01.435302+00:00",
+      "kind": "scan_kill",
+      "mint": "HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump",
+      "name": "Post Quantum Bitcoin",
+      "agent": "scanner",
+      "title": "Post Quantum Bitcoin",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 121,
       "ts": "2026-12-03T08:11:19.582266+00:00",
       "kind": "scan_kill",
@@ -1695,5 +1709,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T09:13:58.346842+00:00"
+  "updated_at": "2026-12-03T09:15:00.732363+00:00"
 }
