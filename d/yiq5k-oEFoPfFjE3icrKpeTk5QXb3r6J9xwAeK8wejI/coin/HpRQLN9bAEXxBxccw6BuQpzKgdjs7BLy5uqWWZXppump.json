@@ -1,18 +1,24 @@
 {
   "coin": {
     "mint": "HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Post Quantum Bitcoin",
+    "symbol": "PQB",
+    "pool": "CEMT1ZF9wuyk14nhqCtFrKZkcbUoGFL1uKcRnpySRrDL",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "3kcnAJ2Jr7Z4VYEhLYUBtxMdhKT7YW2LQQgXFrD46Eoo",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T08:12:39.372581+00:00",
     "first_seen_at": "2026-12-03T08:12:39.372801+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T08:12:41.839707+00:00",
+      "price_usd": 3.527e-05,
+      "volume_m5": 776.65
+    }
+  ],
   "link": "https://fomo.family/coin?address=HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
   "scan": null,
-  "updated_at": "2026-12-03T08:12:39.385210+00:00"
+  "updated_at": "2026-12-03T09:13:58.349234+00:00"
 }
