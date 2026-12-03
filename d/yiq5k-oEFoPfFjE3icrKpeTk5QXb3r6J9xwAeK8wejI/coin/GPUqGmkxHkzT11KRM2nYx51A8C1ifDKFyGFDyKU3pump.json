@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GPUqGmkxHkzT11KRM2nYx51A8C1ifDKFyGFDyKU3pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "trench life",
+    "symbol": "trench",
+    "pool": "AfHDyG1ySBZvCh8Dy6MCTSuGwQzDpjmWsUZUn1yK2TWF",
     "chain": "solana",
     "creator": "HZ7L8jTVjrEiidRJPpM6zUveGNH3AwALE3qBJgoJsPTy",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T01:17:53.314197+00:00",
     "first_seen_at": "2026-12-03T01:17:53.314694+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T02:07:20.198814+00:00",
+      "price_usd": 1.47e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=GPUqGmkxHkzT11KRM2nYx51A8C1ifDKFyGFDyKU3pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T01:18:00.216156+00:00"
+  "scan": {
+    "id": 104,
+    "mint": "GPUqGmkxHkzT11KRM2nYx51A8C1ifDKFyGFDyKU3pump",
+    "ts": "2026-12-03T02:07:20.393881+00:00",
+    "liquidity_usd": 5.46,
+    "top10_pct": 7.26984284469525,
+    "h1_change_pct": -98.77,
+    "age_min": 49,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-03T02:07:27.676908+00:00"
 }
