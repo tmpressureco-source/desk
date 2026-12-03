@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Quantum Meow",
+    "symbol": "QMEOW",
+    "pool": "GjvWM2qfHjgkUUkgQUnYxMz7NzJ4oTpEXfqvvvmiuscb",
     "chain": "solana",
     "creator": "B2h5ej1emD1uvjAsyjXUC4bC6R1RfhdM7UrUbCnchHrx",
     "creator_balance_at_migration": 0.17635691215229746,
     "migrated_at": "2026-12-03T16:07:19.700815+00:00",
     "first_seen_at": "2026-12-03T16:07:19.700890+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T16:08:43.756177+00:00",
+      "price_usd": 0.0002448,
+      "volume_m5": 11376.36
+    }
+  ],
   "link": "https://fomo.family/coin?address=qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T16:08:31.127137+00:00"
+  "scan": {
+    "id": 123,
+    "mint": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
+    "ts": "2026-12-03T16:08:43.894598+00:00",
+    "liquidity_usd": 33297.44,
+    "top10_pct": 59.080573014563,
+    "h1_change_pct": 612.0,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $33.3K"
+  },
+  "updated_at": "2026-12-03T16:09:33.500963+00:00"
 }
