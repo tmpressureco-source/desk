@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5FDjHWiguXuLTDLMXkik3DKg1DcmNFzscG54cpnypump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Actually Indian",
+    "symbol": "AI",
+    "pool": "HKYgwVS6Y78a2pdpLipo2PyHL2nbwARPFmhUERz5sJLo",
     "chain": "solana",
     "creator": "Bc8C93PoSsV3kP4HLEUi3r7yETcYNipC6wqYyfYiGHnP",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T18:13:11.911112+00:00",
     "first_seen_at": "2026-12-03T18:13:11.911167+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T19:13:04.839721+00:00",
+      "price_usd": 1.5e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=5FDjHWiguXuLTDLMXkik3DKg1DcmNFzscG54cpnypump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T19:13:01.914420+00:00"
+  "scan": {
+    "id": 132,
+    "mint": "5FDjHWiguXuLTDLMXkik3DKg1DcmNFzscG54cpnypump",
+    "ts": "2026-12-03T19:13:05.029936+00:00",
+    "liquidity_usd": 1490.95,
+    "top10_pct": 0.05542466352791908,
+    "h1_change_pct": -95.34,
+    "age_min": 59,
+    "verdict": "kill",
+    "reason": "liq $1.5K"
+  },
+  "updated_at": "2026-12-03T19:14:04.245391+00:00"
 }
