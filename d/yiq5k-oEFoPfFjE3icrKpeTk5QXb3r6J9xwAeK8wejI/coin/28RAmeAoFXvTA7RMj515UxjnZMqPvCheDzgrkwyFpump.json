@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "28RAmeAoFXvTA7RMj515UxjnZMqPvCheDzgrkwyFpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Smuggling Inu",
+    "symbol": "SI",
+    "pool": "9HcX52ctEqVCZKbFnF4ggfX5RUp7F53Lk1ACFHwAuZd",
     "chain": "solana",
     "creator": "GKvQ8Nucvucs6f6JNSEjfUFuxiByJM3EkTSHeMZ6mQfL",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T16:09:01.918730+00:00",
     "first_seen_at": "2026-12-03T16:09:01.918869+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T16:09:43.942271+00:00",
+      "price_usd": 9.076e-09,
+      "volume_m5": 1221.8
+    }
+  ],
   "link": "https://fomo.family/coin?address=28RAmeAoFXvTA7RMj515UxjnZMqPvCheDzgrkwyFpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T16:09:33.500630+00:00"
+  "scan": {
+    "id": 124,
+    "mint": "28RAmeAoFXvTA7RMj515UxjnZMqPvCheDzgrkwyFpump",
+    "ts": "2026-12-03T16:09:46.616390+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.2690820489454,
+    "h1_change_pct": -99.53,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 98%"
+  },
+  "updated_at": "2026-12-03T16:10:35.515960+00:00"
 }
