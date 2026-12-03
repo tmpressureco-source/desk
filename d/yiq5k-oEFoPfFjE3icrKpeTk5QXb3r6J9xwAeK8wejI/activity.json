@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 145,
+      "ts": "2026-12-03T18:13:12.146057+00:00",
+      "kind": "scan_kill",
+      "mint": "Gc1bAGE8zRneBjwNL2E6jMadV2oG6CVG39VCwwewpump",
+      "name": "Quantum Cat",
+      "agent": "scanner",
+      "title": "Quantum Cat",
+      "detail": "liq $3",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 144,
       "ts": "2026-12-03T18:11:03.559375+00:00",
       "kind": "scan_kill",
@@ -2017,5 +2031,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T18:13:08.737725+00:00"
+  "updated_at": "2026-12-03T19:13:01.911158+00:00"
 }
