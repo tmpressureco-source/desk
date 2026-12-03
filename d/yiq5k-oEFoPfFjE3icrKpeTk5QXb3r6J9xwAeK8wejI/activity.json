@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 142,
+      "ts": "2026-12-03T17:16:57.985922+00:00",
+      "kind": "scan_kill",
+      "mint": "6Z1GnLVjHD2t3YfH1DhKUYUvfZjq4SQ8Npw5rzy6pump",
+      "name": "Quantum Resistant Ledger",
+      "agent": "scanner",
+      "title": "Quantum Resistant Ledger",
+      "detail": "liq $4.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 141,
       "ts": "2026-12-03T17:12:15.484620+00:00",
       "kind": "scan_kill",
@@ -1975,5 +1989,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T17:16:55.430025+00:00"
+  "updated_at": "2026-12-03T18:09:59.187828+00:00"
 }
