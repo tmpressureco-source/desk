@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 156,
+      "ts": "2026-12-03T22:08:04.267084+00:00",
+      "kind": "scan_kill",
+      "mint": "23TD9AQSZfjGwwQgoCjF6tqUouDDEYGqCTMgao2npump",
+      "name": "THE BITCOIN BULL",
+      "agent": "scanner",
+      "title": "THE BITCOIN BULL",
+      "detail": "liq $11.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 155,
+      "ts": "2026-12-03T22:08:04.181588+00:00",
+      "kind": "scan_kill",
+      "mint": "CLu344N2R24jwRqJoUzQ74gpzrqTd967h9HqGZv7pump",
+      "name": "Solar Energy ",
+      "agent": "scanner",
+      "title": "Solar Energy ",
+      "detail": "liq $17",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 154,
       "ts": "2026-12-03T22:07:01.750196+00:00",
       "kind": "scan_kill",
@@ -2157,5 +2185,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T22:08:01.499468+00:00"
+  "updated_at": "2026-12-03T23:07:18.344035+00:00"
 }

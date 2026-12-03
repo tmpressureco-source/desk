@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CLu344N2R24jwRqJoUzQ74gpzrqTd967h9HqGZv7pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Solar Energy ",
+    "symbol": "Solarnet.",
+    "pool": "2Zshz3owa9b4rCtnBUzShtd8YvEp7s2EHPVxoEGn9Fkt",
     "chain": "solana",
     "creator": "E9yzhH8UTPva2rCuhzsVdh4rs9XWRA8PJUW9d7FbcYNC",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T22:07:08.589493+00:00",
     "first_seen_at": "2026-12-03T22:07:08.589619+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T22:08:04.032476+00:00",
+      "price_usd": 1.076e-08,
+      "volume_m5": 195.18
+    }
+  ],
   "link": "https://fomo.family/coin?address=CLu344N2R24jwRqJoUzQ74gpzrqTd967h9HqGZv7pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T22:08:01.501897+00:00"
+  "scan": {
+    "id": 141,
+    "mint": "CLu344N2R24jwRqJoUzQ74gpzrqTd967h9HqGZv7pump",
+    "ts": "2026-12-03T22:08:04.180623+00:00",
+    "liquidity_usd": 17.21,
+    "top10_pct": 39.21583705825385,
+    "h1_change_pct": -89.35,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $17"
+  },
+  "updated_at": "2026-12-03T23:07:18.348288+00:00"
 }
