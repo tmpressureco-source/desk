@@ -5,8 +5,8 @@
     "symbol": null,
     "pool": null,
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "Aq3e9PFXEU598tPU3fnC4HajKBMJJiwc2Vo1MSzq3nm3",
+    "creator_balance_at_migration": 79.3100319783749,
     "migrated_at": "2026-12-03T17:11:43.644372+00:00",
     "first_seen_at": "2026-12-03T17:11:43.644675+00:00"
   },
@@ -14,5 +14,5 @@
   "link": "https://fomo.family/coin?address=6Z1GnLVjHD2t3YfH1DhKUYUvfZjq4SQ8Npw5rzy6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
   "scan": null,
-  "updated_at": "2026-12-03T17:11:44.499235+00:00"
+  "updated_at": "2026-12-03T17:16:55.435089+00:00"
 }

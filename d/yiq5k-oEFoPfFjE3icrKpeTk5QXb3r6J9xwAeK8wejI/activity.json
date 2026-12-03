@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 141,
+      "ts": "2026-12-03T17:12:15.484620+00:00",
+      "kind": "scan_kill",
+      "mint": "ChGSP4UTjbuqGPE6PHqMS7Fqn7LqAz6MRrnsKsV6pump",
+      "name": "DOOBIE",
+      "agent": "scanner",
+      "title": "DOOBIE",
+      "detail": "liq $5",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 140,
+      "ts": "2026-12-03T17:12:15.357082+00:00",
+      "kind": "scan_kill",
+      "mint": "6B3s3KzM5zHoaNyTUDjNzmcRhH78qg3JnQhcjzwkpump",
+      "name": "Claude Omnix",
+      "agent": "scanner",
+      "title": "Claude Omnix",
+      "detail": "liq $11.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 139,
       "ts": "2026-12-03T16:10:46.823989+00:00",
       "kind": "scan_kill",
@@ -1947,5 +1975,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T17:11:44.496540+00:00"
+  "updated_at": "2026-12-03T17:16:55.430025+00:00"
 }

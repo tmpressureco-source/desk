@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6B3s3KzM5zHoaNyTUDjNzmcRhH78qg3JnQhcjzwkpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Claude Omnix",
+    "symbol": "Omnix",
+    "pool": "HKhNr8LpXqsVW5gW56TDcmXDHd4Hg5zfNpPHww8j9ZM5",
     "chain": "solana",
     "creator": "AGuxa5rvDSVFgy3NXo9pwcWaZQqWvfDXB9gYHdgmgwy3",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T17:11:17.984679+00:00",
     "first_seen_at": "2026-12-03T17:11:17.984839+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T17:12:15.167131+00:00",
+      "price_usd": 3.356e-05,
+      "volume_m5": 6480.44
+    }
+  ],
   "link": "https://fomo.family/coin?address=6B3s3KzM5zHoaNyTUDjNzmcRhH78qg3JnQhcjzwkpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T17:11:44.499867+00:00"
+  "scan": {
+    "id": 126,
+    "mint": "6B3s3KzM5zHoaNyTUDjNzmcRhH78qg3JnQhcjzwkpump",
+    "ts": "2026-12-03T17:12:15.355445+00:00",
+    "liquidity_usd": 11521.36,
+    "top10_pct": 35.634504958213356,
+    "h1_change_pct": 15.85,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $11.5K"
+  },
+  "updated_at": "2026-12-03T17:16:55.436367+00:00"
 }

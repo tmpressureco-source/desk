@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "ChGSP4UTjbuqGPE6PHqMS7Fqn7LqAz6MRrnsKsV6pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "DOOBIE",
+    "symbol": "DOOB",
+    "pool": "67MyPKLcJzPs9ijAurxDj9eNx3zq3Qvfk61MAJWAdDGU",
     "chain": "solana",
     "creator": "AaZvkVSGSzrfJ6zpUq58QfwFHTpEBWUa1nou7vA9Qjs1",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-03T17:11:21.402304+00:00",
     "first_seen_at": "2026-12-03T17:11:21.402397+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-03T17:12:15.359620+00:00",
+      "price_usd": 1.391e-09,
+      "volume_m5": 86.65
+    }
+  ],
   "link": "https://fomo.family/coin?address=ChGSP4UTjbuqGPE6PHqMS7Fqn7LqAz6MRrnsKsV6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-03T17:11:44.499613+00:00"
+  "scan": {
+    "id": 127,
+    "mint": "ChGSP4UTjbuqGPE6PHqMS7Fqn7LqAz6MRrnsKsV6pump",
+    "ts": "2026-12-03T17:12:15.483036+00:00",
+    "liquidity_usd": 4.78,
+    "top10_pct": 9.2419671694947,
+    "h1_change_pct": -98.27,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-03T17:16:55.435819+00:00"
 }
