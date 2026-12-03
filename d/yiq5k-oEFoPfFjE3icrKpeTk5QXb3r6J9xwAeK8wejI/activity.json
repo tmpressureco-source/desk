@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 139,
+      "ts": "2026-12-03T16:10:46.823989+00:00",
+      "kind": "scan_kill",
+      "mint": "MExdcmZzFgJ2RZyzd1j43vhmMpVmx3kdt93nZfKpump",
+      "name": "Quantum Resistant Ledger",
+      "agent": "scanner",
+      "title": "Quantum Resistant Ledger",
+      "detail": "top 10 hold 98%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 138,
       "ts": "2026-12-03T16:09:46.616932+00:00",
       "kind": "scan_kill",
@@ -1933,5 +1947,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-03T16:10:35.513278+00:00"
+  "updated_at": "2026-12-03T16:24:02.393590+00:00"
 }
