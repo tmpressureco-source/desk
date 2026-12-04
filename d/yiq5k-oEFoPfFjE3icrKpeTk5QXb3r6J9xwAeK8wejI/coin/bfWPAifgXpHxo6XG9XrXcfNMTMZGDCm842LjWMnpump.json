@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "bfWPAifgXpHxo6XG9XrXcfNMTMZGDCm842LjWMnpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "midwit",
+    "symbol": "MIDWIT",
+    "pool": "HvEuUzFqLCJGPXmMVRW1czysk3c5bTgWa6P36pc6w7LH",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "BWEY5Qe4aijmn2A6ku572SQmug7e6KEW7Zx8mBKE4Bnn",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-04T17:14:49.380134+00:00",
     "first_seen_at": "2026-12-04T17:14:49.380672+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T17:14:51.844966+00:00",
+      "price_usd": 3.493e-05,
+      "volume_m5": 11028.04
+    }
+  ],
   "link": "https://fomo.family/coin?address=bfWPAifgXpHxo6XG9XrXcfNMTMZGDCm842LjWMnpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T17:14:49.439345+00:00"
+  "scan": {
+    "id": 155,
+    "mint": "bfWPAifgXpHxo6XG9XrXcfNMTMZGDCm842LjWMnpump",
+    "ts": "2026-12-04T17:14:52.033031+00:00",
+    "liquidity_usd": 11472.43,
+    "top10_pct": 16.82997986789016,
+    "h1_change_pct": 31.64,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $11.5K"
+  },
+  "updated_at": "2026-12-04T18:13:58.285198+00:00"
 }
