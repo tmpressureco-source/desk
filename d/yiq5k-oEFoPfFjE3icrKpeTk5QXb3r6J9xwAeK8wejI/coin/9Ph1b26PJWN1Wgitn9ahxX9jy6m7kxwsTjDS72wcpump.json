@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "9Ph1b26PJWN1Wgitn9ahxX9jy6m7kxwsTjDS72wcpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TEST",
+    "symbol": "TEST",
+    "pool": "3ZmAEUqv1p2VY7zFaRBgy9qyrMHfJUE9mghdtVvS58td",
     "chain": "solana",
     "creator": "EBUk36ywDbXcGasXauPKL5Wix89HoWeeXN2iwAdYfyEk",
     "creator_balance_at_migration": 52.3689852868614,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=9Ph1b26PJWN1Wgitn9ahxX9jy6m7kxwsTjDS72wcpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T22:06:06.538743+00:00"
+  "scan": {
+    "id": 160,
+    "mint": "9Ph1b26PJWN1Wgitn9ahxX9jy6m7kxwsTjDS72wcpump",
+    "ts": "2026-12-04T22:06:09.125683+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-04T22:09:39.963425+00:00"
 }
