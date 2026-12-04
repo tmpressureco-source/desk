@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "NeBTXKdFKxbVq8Tjam7yt8eSxrWKGQSiV83CQH5pump",
+    "name": "SUPER MEME FROG",
+    "symbol": "MEMEFROG",
+    "pool": "5E2PYpNx1gWTWeFM6d2fkZYdh1eZ8uzD8i3TMCYMNky1",
+    "chain": "solana",
+    "creator": "7cCAboetKLeCqJ8hqr9N9wEEVRg6tYkyZu6g65RuizhA",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-04T16:12:56.218852+00:00",
+    "first_seen_at": "2026-12-04T16:12:56.218952+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-04T16:12:56.261749+00:00",
+      "price_usd": 2.282e-09,
+      "volume_m5": null
+    }
+  ],
+  "link": "https://fomo.family/coin?address=NeBTXKdFKxbVq8Tjam7yt8eSxrWKGQSiV83CQH5pump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 153,
+    "mint": "NeBTXKdFKxbVq8Tjam7yt8eSxrWKGQSiV83CQH5pump",
+    "ts": "2026-12-04T16:12:56.414630+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.99524992384222,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-04T16:13:56.228148+00:00"
+}
