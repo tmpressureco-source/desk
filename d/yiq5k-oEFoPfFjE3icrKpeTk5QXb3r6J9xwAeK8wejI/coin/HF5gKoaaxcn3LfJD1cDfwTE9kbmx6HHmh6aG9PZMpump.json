@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "catwifmask",
+    "symbol": "catmask",
+    "pool": "DJShxv91omztqNPHceZ65gPBf2LLXZAc8MWe9zNrKs1J",
     "chain": "solana",
     "creator": "2VGmLjrSmAV5iMhdKwQqoJCVDGqy8mw1WpAew4h3XrDQ",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-04T05:14:36.720053+00:00",
     "first_seen_at": "2026-12-04T05:14:36.720212+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T06:07:35.560857+00:00",
+      "price_usd": 9.549e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T06:07:31.048110+00:00"
+  "scan": {
+    "id": 151,
+    "mint": "HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump",
+    "ts": "2026-12-04T06:07:35.728992+00:00",
+    "liquidity_usd": 3.42,
+    "top10_pct": 10.02174897711485,
+    "h1_change_pct": -98.69,
+    "age_min": 52,
+    "verdict": "kill",
+    "reason": "liq $3"
+  },
+  "updated_at": "2026-12-04T06:08:35.437550+00:00"
 }

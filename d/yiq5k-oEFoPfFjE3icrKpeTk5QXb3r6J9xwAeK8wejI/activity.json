@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 165,
+      "ts": "2026-12-04T06:07:35.731519+00:00",
+      "kind": "scan_kill",
+      "mint": "HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump",
+      "name": "catwifmask",
+      "agent": "scanner",
+      "title": "catwifmask",
+      "detail": "liq $3",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 164,
       "ts": "2026-12-04T04:06:22.763404+00:00",
       "kind": "scan_kill",
@@ -2297,5 +2311,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-04T06:07:31.044884+00:00"
+  "updated_at": "2026-12-04T06:08:35.436084+00:00"
 }
