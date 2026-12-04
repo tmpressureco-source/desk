@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 159,
+      "ts": "2026-12-04T00:09:21.263430+00:00",
+      "kind": "scan_kill",
+      "mint": "CMdDuTRwynVakfFRekHS5Ecu1X6UCnUhqX9MuHh5pump",
+      "name": "Magic Cat",
+      "agent": "scanner",
+      "title": "Magic Cat",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 158,
       "ts": "2026-12-03T23:09:08.496245+00:00",
       "kind": "scan_kill",
@@ -2213,5 +2227,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-04T00:08:53.729497+00:00"
+  "updated_at": "2026-12-04T00:13:08.560776+00:00"
 }
