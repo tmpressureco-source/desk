@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "P=BQP",
+    "symbol": "P=BQP",
+    "pool": "2yF2U4vkURA7tz8Fr9QJ7b733n4z35bSCrxuDo44QSu4",
     "chain": "solana",
     "creator": "8HGqRV759E1Pr6BmxSs2hCBg2sjvLsNkCpsEf3FvT9VK",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-04T20:06:33.920329+00:00",
     "first_seen_at": "2026-12-04T20:06:33.920461+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T20:06:57.633561+00:00",
+      "price_usd": 2.076e-05,
+      "volume_m5": 20140.82
+    }
+  ],
   "link": "https://fomo.family/coin?address=CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T20:06:54.977912+00:00"
+  "scan": {
+    "id": 158,
+    "mint": "CZDmgpdCRmCBFP3hmKoqZfxY2xCh1KNWGc1BJHSfpump",
+    "ts": "2026-12-04T20:06:57.750157+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 43.40856856601347,
+    "h1_change_pct": 689.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 43%"
+  },
+  "updated_at": "2026-12-04T21:10:03.268964+00:00"
 }

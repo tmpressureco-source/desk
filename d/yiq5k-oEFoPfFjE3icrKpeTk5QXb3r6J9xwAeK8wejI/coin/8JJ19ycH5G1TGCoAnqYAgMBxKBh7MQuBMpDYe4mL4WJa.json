@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "8JJ19ycH5G1TGCoAnqYAgMBxKBh7MQuBMpDYe4mL4WJa",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "P=BQP",
+    "symbol": "P=BQP",
+    "pool": "2nbHEN3nnC9k3Fycz6ux1GkfvjvYrTPXp7sNTaDdfukk",
     "chain": "solana",
     "creator": "2ozie3U14h9PErf4JzmPPWAX72CHsjFTch8WFjpaxrSu",
     "creator_balance_at_migration": 0.0,
@@ -14,5 +14,5 @@
   "link": "https://fomo.family/coin?address=8JJ19ycH5G1TGCoAnqYAgMBxKBh7MQuBMpDYe4mL4WJa&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
   "scan": null,
-  "updated_at": "2026-12-04T20:06:54.978309+00:00"
+  "updated_at": "2026-12-04T21:10:03.270085+00:00"
 }
