@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 161,
+      "ts": "2026-12-04T01:14:30.495609+00:00",
+      "kind": "scan_kill",
+      "mint": "6gxuBmPDf98P9xarm6kaDBVf1S2sDU6vvEp3Ufjnpump",
+      "name": "STENKS",
+      "agent": "scanner",
+      "title": "STENKS",
+      "detail": "liq $3",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 160,
       "ts": "2026-12-04T01:11:56.157720+00:00",
       "kind": "scan_kill",
@@ -2241,5 +2255,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-04T01:14:27.962359+00:00"
+  "updated_at": "2026-12-04T02:13:06.118803+00:00"
 }
