@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5vockRXYTZZ2UamaTQzq3LgqptC7tLHzMy87vhnrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Quantum Resistant Ledger",
+    "symbol": "QRL",
+    "pool": "Bv9Cr5BnTBudhsemYWfbCSdNayTbZQPRnmsN9CTLa8QD",
     "chain": "solana",
     "creator": "6TkPGmQ5VoVXJCyvx2saGY6AJo4nRdWmBLq5UDJufah8",
     "creator_balance_at_migration": 99.65021304720814,
     "migrated_at": "2026-12-04T19:08:55.377770+00:00",
     "first_seen_at": "2026-12-04T19:08:55.377935+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T20:05:55.350569+00:00",
+      "price_usd": 0.09056,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=5vockRXYTZZ2UamaTQzq3LgqptC7tLHzMy87vhnrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T20:05:52.409678+00:00"
+  "scan": {
+    "id": 156,
+    "mint": "5vockRXYTZZ2UamaTQzq3LgqptC7tLHzMy87vhnrpump",
+    "ts": "2026-12-04T20:05:56.283886+00:00",
+    "liquidity_usd": 631005.55,
+    "top10_pct": 99.65151242222167,
+    "h1_change_pct": 348085.0,
+    "age_min": 56,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-04T20:06:54.978505+00:00"
 }
