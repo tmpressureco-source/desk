@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3N1trEqsc4WbCasqqWgUXtQkNRfGaEKazv83KYaUpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "spider",
+    "symbol": "1",
+    "pool": "EtkJMe43oWtLCWUH7mQtpF5U6Wbiq2dppNjBfjbSxzPi",
     "chain": "solana",
     "creator": "53TohGvAAic6HQrLtSrYVxvy41TmA5BuS1FRbGK9qMGs",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-04T01:11:13.780351+00:00",
     "first_seen_at": "2026-12-04T01:11:13.780466+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T01:11:55.978690+00:00",
+      "price_usd": 4.986e-07,
+      "volume_m5": 30.85
+    }
+  ],
   "link": "https://fomo.family/coin?address=3N1trEqsc4WbCasqqWgUXtQkNRfGaEKazv83KYaUpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T01:11:53.491587+00:00"
+  "scan": {
+    "id": 146,
+    "mint": "3N1trEqsc4WbCasqqWgUXtQkNRfGaEKazv83KYaUpump",
+    "ts": "2026-12-04T01:11:56.155843+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.97006474190574,
+    "h1_change_pct": 149.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-04T01:14:27.966371+00:00"
 }
