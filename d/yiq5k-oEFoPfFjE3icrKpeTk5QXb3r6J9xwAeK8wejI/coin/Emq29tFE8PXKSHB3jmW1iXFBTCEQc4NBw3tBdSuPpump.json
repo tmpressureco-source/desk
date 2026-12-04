@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Emq29tFE8PXKSHB3jmW1iXFBTCEQc4NBw3tBdSuPpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "goat coin",
+    "symbol": "$GOAT",
+    "pool": "7eXEawcxHgCKoRqDKWyD9b74u4bz3gvXp3eCqatSjhHP",
     "chain": "solana",
     "creator": "7TXPfyiJ4YHvvdB4wLT1AvsHhmQxdPC2bQWzbkLPdKp9",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-04T17:11:54.503782+00:00",
     "first_seen_at": "2026-12-04T17:11:54.503897+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T17:12:38.585610+00:00",
+      "price_usd": 2.663e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=Emq29tFE8PXKSHB3jmW1iXFBTCEQc4NBw3tBdSuPpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T17:12:36.515635+00:00"
+  "scan": {
+    "id": 154,
+    "mint": "Emq29tFE8PXKSHB3jmW1iXFBTCEQc4NBw3tBdSuPpump",
+    "ts": "2026-12-04T17:12:38.853330+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.99267159628981,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-04T17:14:49.439723+00:00"
 }
