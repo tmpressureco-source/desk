@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 164,
+      "ts": "2026-12-04T04:06:22.763404+00:00",
+      "kind": "scan_kill",
+      "mint": "56nzjA7M5jSpJpoh7jhc2GCrEFAHJxMWZYMbfKezpump",
+      "name": "bluebox",
+      "agent": "scanner",
+      "title": "bluebox",
+      "detail": "liq $17",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 163,
       "ts": "2026-12-04T02:14:10.225163+00:00",
       "kind": "scan_kill",
@@ -2283,5 +2297,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-04T03:10:07.042436+00:00"
+  "updated_at": "2026-12-04T04:06:52.913943+00:00"
 }

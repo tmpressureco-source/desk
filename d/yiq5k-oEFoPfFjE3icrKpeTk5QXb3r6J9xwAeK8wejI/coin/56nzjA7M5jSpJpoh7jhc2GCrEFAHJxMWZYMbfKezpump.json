@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "56nzjA7M5jSpJpoh7jhc2GCrEFAHJxMWZYMbfKezpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "bluebox",
+    "symbol": "bluebox",
+    "pool": "E21mac3swda34q4hnrgw27YsfPBPRpaqvXvcDKZLknL4",
     "chain": "solana",
     "creator": "6YcdvYUV8Ej8U2WSj938HpKbe6EVzkp8qte2NdwduXDv",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-04T03:09:50.258602+00:00",
     "first_seen_at": "2026-12-04T03:09:50.258783+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T04:06:22.658395+00:00",
+      "price_usd": 7.949e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=56nzjA7M5jSpJpoh7jhc2GCrEFAHJxMWZYMbfKezpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T03:10:07.048462+00:00"
+  "scan": {
+    "id": 150,
+    "mint": "56nzjA7M5jSpJpoh7jhc2GCrEFAHJxMWZYMbfKezpump",
+    "ts": "2026-12-04T04:06:22.762256+00:00",
+    "liquidity_usd": 16.99,
+    "top10_pct": 46.29676286747885,
+    "h1_change_pct": -96.31,
+    "age_min": 56,
+    "verdict": "kill",
+    "reason": "liq $17"
+  },
+  "updated_at": "2026-12-04T04:06:52.916479+00:00"
 }
