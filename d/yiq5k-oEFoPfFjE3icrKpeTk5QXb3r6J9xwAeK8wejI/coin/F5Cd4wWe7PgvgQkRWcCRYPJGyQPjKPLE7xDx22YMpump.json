@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Fifi",
+    "symbol": "FIFI",
+    "pool": "CVJkDSB4S6ocHFST55Scibyag4uoKX2TxE4C1Bjbo4SL",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "3pErH8PQBKoUUMvJ2HDCadtQjKovE1oix6mBRtqM1Xag",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-04T22:09:39.935893+00:00",
     "first_seen_at": "2026-12-04T22:09:39.936259+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T22:09:42.359011+00:00",
+      "price_usd": 1.103e-05,
+      "volume_m5": 25787.51
+    }
+  ],
   "link": "https://fomo.family/coin?address=F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T22:09:39.962910+00:00"
+  "scan": {
+    "id": 161,
+    "mint": "F5Cd4wWe7PgvgQkRWcCRYPJGyQPjKPLE7xDx22YMpump",
+    "ts": "2026-12-04T22:09:42.514246+00:00",
+    "liquidity_usd": 5966.07,
+    "top10_pct": 17.2448832383017,
+    "h1_change_pct": -55.07,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6.0K"
+  },
+  "updated_at": "2026-12-04T23:10:38.538731+00:00"
 }
