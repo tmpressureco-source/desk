@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BrpibPbxsxWR5BddoDGXfJajQwNm8wos63yAjijKpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "mona the badie",
+    "symbol": "monalisa",
+    "pool": "Ha2hAVW4GajB3RC3FTkYwtMDTVfC5emhCVsbVk665Fwp",
     "chain": "solana",
     "creator": "6FsgzKMVZ2BeGgJrMtjhzV5gxhE9iUvfATrmnMmbPcMV",
     "creator_balance_at_migration": 31.4856303303138,
     "migrated_at": "2026-12-04T02:13:28.395105+00:00",
     "first_seen_at": "2026-12-04T02:13:28.395221+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-04T02:14:10.079377+00:00",
+      "price_usd": 8.401e-08,
+      "volume_m5": 749.46
+    }
+  ],
   "link": "https://fomo.family/coin?address=BrpibPbxsxWR5BddoDGXfJajQwNm8wos63yAjijKpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-04T02:14:08.112403+00:00"
+  "scan": {
+    "id": 149,
+    "mint": "BrpibPbxsxWR5BddoDGXfJajQwNm8wos63yAjijKpump",
+    "ts": "2026-12-04T02:14:10.224736+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.71286949698995,
+    "h1_change_pct": -95.63,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-04T02:15:12.545843+00:00"
 }

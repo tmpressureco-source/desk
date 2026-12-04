@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 163,
+      "ts": "2026-12-04T02:14:10.225163+00:00",
+      "kind": "scan_kill",
+      "mint": "BrpibPbxsxWR5BddoDGXfJajQwNm8wos63yAjijKpump",
+      "name": "mona the badie",
+      "agent": "scanner",
+      "title": "mona the badie",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 162,
       "ts": "2026-12-04T02:13:08.977760+00:00",
       "kind": "scan_kill",
@@ -2269,5 +2283,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-04T02:14:08.110750+00:00"
+  "updated_at": "2026-12-04T02:15:12.543950+00:00"
 }
