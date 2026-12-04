@@ -7,7 +7,7 @@
     "chain": "solana",
     "creator": "FvULawNPGBbuwYus74ECaQoV1oH9Tk6XPN7VPN51NYds",
     "creator_balance_at_migration": 0.0,
-    "migrated_at": "2026-12-03T09:14:25.809821+00:00",
+    "migrated_at": "2026-12-04T16:16:11.290512+00:00",
     "first_seen_at": "2026-12-03T09:14:25.810009+00:00"
   },
   "prices": [
@@ -109,5 +109,5 @@
     "verdict": "pass",
     "reason": null
   },
-  "updated_at": "2026-12-04T16:16:00.627456+00:00"
+  "updated_at": "2026-12-04T16:20:21.220995+00:00"
 }
