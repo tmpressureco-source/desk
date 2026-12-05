@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+    "name": "quanTerm",
+    "symbol": "QTERM",
+    "pool": "36y7YZ4bt4faBZXzAX9UQtpjifmsZAKf22TjPytMCmUm",
+    "chain": "solana",
+    "creator": "2zzyNZMvsa12oGEVci2DbyorMJd2zH5MkqtCoy3PB4o8",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-05T05:11:36.955039+00:00",
+    "first_seen_at": "2026-12-05T05:11:36.955140+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-05T05:11:37.035275+00:00",
+      "price_usd": 2e-05,
+      "volume_m5": 45179.77
+    }
+  ],
+  "link": "https://fomo.family/coin?address=SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 168,
+    "mint": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
+    "ts": "2026-12-05T05:11:37.169388+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 38.25993344896456,
+    "h1_change_pct": 1115.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 38%"
+  },
+  "updated_at": "2026-12-05T06:13:09.783289+00:00"
+}
