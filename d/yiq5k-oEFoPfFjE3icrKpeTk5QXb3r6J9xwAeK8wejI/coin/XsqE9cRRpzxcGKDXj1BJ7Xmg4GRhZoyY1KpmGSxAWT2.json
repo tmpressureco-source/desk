@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "McDonald's xStock",
+    "symbol": "MCDx",
+    "pool": "5MGvNj9RNKNmzwp1LtZuQkZonEYtKJ3JuiyNQEUU2DsF",
     "chain": "solana",
     "creator": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-05T16:08:23.272824+00:00",
     "first_seen_at": "2026-12-05T16:08:23.272929+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-05T16:09:15.203618+00:00",
+      "price_usd": 290.87,
+      "volume_m5": 40388.83
+    }
+  ],
   "link": "https://fomo.family/coin?address=XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T16:09:10.192044+00:00"
+  "scan": {
+    "id": 171,
+    "mint": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
+    "ts": "2026-12-05T16:09:15.417195+00:00",
+    "liquidity_usd": 659036.47,
+    "top10_pct": 95.35311391819282,
+    "h1_change_pct": 0.13,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 95%"
+  },
+  "updated_at": "2026-12-05T16:10:12.739064+00:00"
 }
