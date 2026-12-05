@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "434tNTr9XrobFbZuj2FJZ3Eap9qYossmReqFxSxRpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Operation Meat Stick",
+    "symbol": "MEAT",
+    "pool": "4mz54kUo7WN1WjFa5hswXCneravo9Y8LorYXfH8ZfN9J",
     "chain": "solana",
     "creator": "H56B6K96jnFqYRmevAFNzPUtoowmCpXeaqvw7yJLPKdk",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-05T22:09:12.151109+00:00",
     "first_seen_at": "2026-12-05T22:09:12.151266+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-05T22:09:35.273394+00:00",
+      "price_usd": 1.118e-05,
+      "volume_m5": 3856.5
+    }
+  ],
   "link": "https://fomo.family/coin?address=434tNTr9XrobFbZuj2FJZ3Eap9qYossmReqFxSxRpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T22:09:32.608366+00:00"
+  "scan": {
+    "id": 178,
+    "mint": "434tNTr9XrobFbZuj2FJZ3Eap9qYossmReqFxSxRpump",
+    "ts": "2026-12-05T22:09:35.345600+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 54.350873471004654,
+    "h1_change_pct": 128.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 54%"
+  },
+  "updated_at": "2026-12-05T22:10:35.243089+00:00"
 }
