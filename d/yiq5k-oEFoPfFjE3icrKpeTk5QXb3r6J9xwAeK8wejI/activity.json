@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 176,
+      "ts": "2026-12-05T00:14:38.577436+00:00",
+      "kind": "scan_kill",
+      "mint": "DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump",
+      "name": "Homeless",
+      "agent": "scanner",
+      "title": "Homeless",
+      "detail": "liq $8.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 175,
       "ts": "2026-12-04T22:09:42.515339+00:00",
       "kind": "scan_kill",
@@ -2451,5 +2465,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-05T00:14:35.889608+00:00"
+  "updated_at": "2026-12-05T00:18:10.603761+00:00"
 }
