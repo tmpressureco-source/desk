@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+    "name": "USDT",
+    "symbol": "USDT",
+    "pool": "22HUWiJaTNph96KQTKZVy2wg8KzfCems5nyW7E5H5J6w",
+    "chain": "solana",
+    "creator": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
+    "creator_balance_at_migration": 1.9079403512786135,
+    "migrated_at": "2026-12-05T20:07:58.307420+00:00",
+    "first_seen_at": "2026-12-05T20:07:58.307526+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-05T21:08:34.771528+00:00",
+      "price_usd": 1.0048,
+      "volume_m5": 74.12
+    }
+  ],
+  "link": "https://fomo.family/coin?address=Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 175,
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+    "ts": "2026-12-05T21:08:34.772894+00:00",
+    "liquidity_usd": 119188.79,
+    "top10_pct": null,
+    "h1_change_pct": 1.03,
+    "age_min": 60,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-05T21:08:40.773782+00:00"
+}
