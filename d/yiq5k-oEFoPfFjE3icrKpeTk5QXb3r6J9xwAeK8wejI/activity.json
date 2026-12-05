@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 180,
+      "ts": "2026-12-05T04:12:23.375666+00:00",
+      "kind": "scan_kill",
+      "mint": "BQix8Be7NfAGb4bPnKBtXTTBqcCfyeJi31L5oDvepump",
+      "name": "DOG100X",
+      "agent": "scanner",
+      "title": "DOG100X",
+      "detail": "liq $15",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 179,
+      "ts": "2026-12-05T04:11:52.988140+00:00",
+      "kind": "scan_kill",
+      "mint": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
+      "name": "Doomo The Bear",
+      "agent": "scanner",
+      "title": "Doomo The Bear",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 178,
       "ts": "2026-12-05T01:16:42.848763+00:00",
       "kind": "scan_kill",
@@ -2493,5 +2521,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-05T04:11:48.149913+00:00"
+  "updated_at": "2026-12-05T04:12:52.881578+00:00"
 }
