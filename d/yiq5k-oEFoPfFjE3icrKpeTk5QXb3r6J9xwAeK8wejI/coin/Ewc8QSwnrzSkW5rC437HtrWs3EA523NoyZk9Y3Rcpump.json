@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Rentcoin",
+    "symbol": "RENT",
+    "pool": "F6WEyPinVfUgN5Z43nCAuvRwPBS4GwbwEFcVaWmArgEP",
     "chain": "solana",
     "creator": "69GXCfuHv8muiS2gNMSTCZTJ2acm8Mdqb5qcPg1VEPya",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-05T08:08:00.396412+00:00",
     "first_seen_at": "2026-12-05T08:08:00.396683+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-05T08:08:34.721797+00:00",
+      "price_usd": 2.068e-05,
+      "volume_m5": 15657.28
+    }
+  ],
   "link": "https://fomo.family/coin?address=Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T08:08:32.364457+00:00"
+  "scan": {
+    "id": 169,
+    "mint": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump",
+    "ts": "2026-12-05T08:08:34.892353+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 45.99165879668472,
+    "h1_change_pct": 412.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 46%"
+  },
+  "updated_at": "2026-12-05T08:09:41.147664+00:00"
 }
