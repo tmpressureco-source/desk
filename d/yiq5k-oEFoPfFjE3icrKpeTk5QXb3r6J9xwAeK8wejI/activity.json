@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 181,
+      "ts": "2026-12-05T04:15:53.597289+00:00",
+      "kind": "scan_kill",
+      "mint": "BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z",
+      "name": "BITCOIN2",
+      "agent": "scanner",
+      "title": "BITCOIN2",
+      "detail": "liq $10.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 180,
       "ts": "2026-12-05T04:12:23.375666+00:00",
       "kind": "scan_kill",
@@ -2521,5 +2535,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-05T04:15:50.724934+00:00"
+  "updated_at": "2026-12-05T05:10:32.109847+00:00"
 }

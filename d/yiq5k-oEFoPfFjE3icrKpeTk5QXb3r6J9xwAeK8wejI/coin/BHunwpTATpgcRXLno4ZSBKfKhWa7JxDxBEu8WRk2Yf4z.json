@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BITCOIN2",
+    "symbol": "BTC2",
+    "pool": "4ggEhZRsQ9iTxsVhYqjQrj32ofnAcTZZiGG1kXwR24Fg",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "ARmEVt4sgzYnUwMRF55Sg8BHvvN5QKCG45zmP5q983Y",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-05T04:15:50.699192+00:00",
     "first_seen_at": "2026-12-05T04:15:50.709887+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-05T04:15:53.445010+00:00",
+      "price_usd": 3.13e-05,
+      "volume_m5": 23122.39
+    }
+  ],
   "link": "https://fomo.family/coin?address=BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T04:15:50.727893+00:00"
+  "scan": {
+    "id": 167,
+    "mint": "BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z",
+    "ts": "2026-12-05T04:15:53.596444+00:00",
+    "liquidity_usd": 10389.0,
+    "top10_pct": 24.304194449753705,
+    "h1_change_pct": 36.97,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10.4K"
+  },
+  "updated_at": "2026-12-05T05:10:32.112988+00:00"
 }
