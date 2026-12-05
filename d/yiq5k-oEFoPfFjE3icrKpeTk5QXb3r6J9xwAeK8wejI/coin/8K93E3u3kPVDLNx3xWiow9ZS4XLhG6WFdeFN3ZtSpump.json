@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8K93E3u3kPVDLNx3xWiow9ZS4XLhG6WFdeFN3ZtSpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "green cat",
+    "symbol": "GrenCAT",
+    "pool": "BYb3fua9AxhNN1kukqWa9DVqUQw2TWTp8FSqEeopf1NL",
     "chain": "solana",
     "creator": "7ETWxhrz4cKDHDHzPK3fSisVRWCrnbBWgJtnQ8wVbyvi",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-05T19:14:33.707630+00:00",
     "first_seen_at": "2026-12-05T19:14:33.707742+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-05T20:07:48.897224+00:00",
+      "price_usd": 1.281e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=8K93E3u3kPVDLNx3xWiow9ZS4XLhG6WFdeFN3ZtSpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T20:06:50.166276+00:00"
+  "scan": {
+    "id": 174,
+    "mint": "8K93E3u3kPVDLNx3xWiow9ZS4XLhG6WFdeFN3ZtSpump",
+    "ts": "2026-12-05T20:07:49.029773+00:00",
+    "liquidity_usd": 4.75,
+    "top10_pct": 7.80108205586025,
+    "h1_change_pct": -98.77,
+    "age_min": 53,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-05T20:07:52.691019+00:00"
 }
