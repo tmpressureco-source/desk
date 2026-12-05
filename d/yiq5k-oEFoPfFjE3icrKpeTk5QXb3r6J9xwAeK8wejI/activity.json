@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 178,
+      "ts": "2026-12-05T01:16:42.848763+00:00",
+      "kind": "scan_kill",
+      "mint": "Gn3uwCwpxWzYZEFm7UMGfHJMzXo2mZQpf73EP6Vopump",
+      "name": "\u798f",
+      "agent": "scanner",
+      "title": "\u798f",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 177,
+      "ts": "2026-12-05T01:16:42.787464+00:00",
+      "kind": "scan_kill",
+      "mint": "EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump",
+      "name": "Quantum Panic",
+      "agent": "scanner",
+      "title": "Quantum Panic",
+      "detail": "liq $35.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 176,
       "ts": "2026-12-05T00:14:38.577436+00:00",
       "kind": "scan_kill",
@@ -2465,5 +2493,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-05T01:16:40.594149+00:00"
+  "updated_at": "2026-12-05T02:12:13.480874+00:00"
 }
