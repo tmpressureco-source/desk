@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Wrapped BTC (Wormhole)",
+    "symbol": "WBTC",
+    "pool": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-05T15:09:28.825508+00:00",
     "first_seen_at": "2026-12-05T15:09:28.825693+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-05T15:10:15.389485+00:00",
+      "price_usd": 43487.41,
+      "volume_m5": 40127.92
+    }
+  ],
   "link": "https://fomo.family/coin?address=3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T15:10:13.179901+00:00"
+  "scan": {
+    "id": 170,
+    "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "ts": "2026-12-05T15:10:16.893837+00:00",
+    "liquidity_usd": 1112363.02,
+    "top10_pct": 63.67991090598199,
+    "h1_change_pct": -1.73,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 64%"
+  },
+  "updated_at": "2026-12-05T16:05:01.787765+00:00"
 }
