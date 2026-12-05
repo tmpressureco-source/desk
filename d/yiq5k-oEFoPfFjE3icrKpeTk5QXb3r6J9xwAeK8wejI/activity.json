@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 187,
+      "ts": "2026-12-05T17:12:57.412670+00:00",
+      "kind": "scan_kill",
+      "mint": "62fj7C74n3QV29kZwPLa2rgGmGYMDsnyVTsJSFiTJGK3",
+      "name": "ark",
+      "agent": "scanner",
+      "title": "ark",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 186,
+      "ts": "2026-12-05T17:12:57.411000+00:00",
+      "kind": "scan_kill",
+      "mint": "BzJMvHjS3t2JGLYQdGvWx7ucQLwbPnvwHyb2jj5Jrjvh",
+      "name": "zion",
+      "agent": "scanner",
+      "title": "zion",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 185,
       "ts": "2026-12-05T16:09:15.417691+00:00",
       "kind": "scan_kill",
@@ -2591,5 +2619,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-05T17:12:54.207402+00:00"
+  "updated_at": "2026-12-05T17:13:56.727663+00:00"
 }

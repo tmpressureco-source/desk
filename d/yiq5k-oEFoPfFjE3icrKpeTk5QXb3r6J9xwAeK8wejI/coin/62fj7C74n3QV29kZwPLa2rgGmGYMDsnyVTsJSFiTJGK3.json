@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "62fj7C74n3QV29kZwPLa2rgGmGYMDsnyVTsJSFiTJGK3",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ark",
+    "symbol": "ARK",
+    "pool": "DF87GwQFPXyty29tmeJtkgDQtq7GnyAxfhzyWL2cASKb",
     "chain": "solana",
     "creator": "FNsmctcqKv8WKwjbSVAamzFiDGksar4kSWa1P8F4XgVn",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=62fj7C74n3QV29kZwPLa2rgGmGYMDsnyVTsJSFiTJGK3&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T17:12:54.211391+00:00"
+  "scan": {
+    "id": 173,
+    "mint": "62fj7C74n3QV29kZwPLa2rgGmGYMDsnyVTsJSFiTJGK3",
+    "ts": "2026-12-05T17:12:57.412322+00:00",
+    "liquidity_usd": null,
+    "top10_pct": null,
+    "h1_change_pct": null,
+    "age_min": 61,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-05T17:13:56.730072+00:00"
 }

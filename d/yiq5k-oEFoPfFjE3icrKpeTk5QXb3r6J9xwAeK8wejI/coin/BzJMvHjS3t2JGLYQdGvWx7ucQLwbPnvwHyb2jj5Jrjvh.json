@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "BzJMvHjS3t2JGLYQdGvWx7ucQLwbPnvwHyb2jj5Jrjvh",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "zion",
+    "symbol": "ZION",
+    "pool": "71dyDkGxs8n6mn7VkENyvjjhQSgMdPKHcieCgtJVKcsB",
     "chain": "solana",
     "creator": "FNsmctcqKv8WKwjbSVAamzFiDGksar4kSWa1P8F4XgVn",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=BzJMvHjS3t2JGLYQdGvWx7ucQLwbPnvwHyb2jj5Jrjvh&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T17:12:54.211782+00:00"
+  "scan": {
+    "id": 172,
+    "mint": "BzJMvHjS3t2JGLYQdGvWx7ucQLwbPnvwHyb2jj5Jrjvh",
+    "ts": "2026-12-05T17:12:57.409956+00:00",
+    "liquidity_usd": null,
+    "top10_pct": null,
+    "h1_change_pct": null,
+    "age_min": 61,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-05T17:13:56.730332+00:00"
 }
