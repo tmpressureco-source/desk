@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 191,
+      "ts": "2026-12-05T22:08:33.604740+00:00",
+      "kind": "scan_kill",
+      "mint": "691uZNBeBx8bx4TnyXPXQvcCjnKjFMzodjgmvvgapump",
+      "name": "Polybear",
+      "agent": "scanner",
+      "title": "Polybear",
+      "detail": "liq $3.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 190,
+      "ts": "2026-12-05T22:08:33.508547+00:00",
+      "kind": "scan_kill",
+      "mint": "XtgxvLKMYcL7BGHf8FzpZeZrNSjQiBrrPMs4jyQpump",
+      "name": "Two Idiots Trading Solana",
+      "agent": "scanner",
+      "title": "Two Idiots Trading Solana",
+      "detail": "liq $0",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 189,
       "ts": "2026-12-05T21:08:34.773523+00:00",
       "kind": "scan_kill",
@@ -2647,5 +2675,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-05T22:08:30.329658+00:00"
+  "updated_at": "2026-12-05T22:09:32.605588+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "XtgxvLKMYcL7BGHf8FzpZeZrNSjQiBrrPMs4jyQpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Two Idiots Trading Solana",
+    "symbol": "TITS",
+    "pool": "YgKVf2cL1JMjyXdbZuxJY6YF7uTsmoUi32Ta65Zu66T",
     "chain": "solana",
     "creator": "Aq9jk6L7mD285yue3o9QYdzKaTvktezFuL9Q8XuSCU2y",
     "creator_balance_at_migration": 31.009583192962648,
     "migrated_at": "2026-12-05T21:10:10.365420+00:00",
     "first_seen_at": "2026-12-05T21:10:10.365517+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-05T22:08:33.347184+00:00",
+      "price_usd": 1.173e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=XtgxvLKMYcL7BGHf8FzpZeZrNSjQiBrrPMs4jyQpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T22:08:30.333681+00:00"
+  "scan": {
+    "id": 176,
+    "mint": "XtgxvLKMYcL7BGHf8FzpZeZrNSjQiBrrPMs4jyQpump",
+    "ts": "2026-12-05T22:08:33.507733+00:00",
+    "liquidity_usd": 0.3,
+    "top10_pct": 32.54676311116785,
+    "h1_change_pct": -98.01,
+    "age_min": 58,
+    "verdict": "kill",
+    "reason": "liq $0"
+  },
+  "updated_at": "2026-12-05T22:09:32.609018+00:00"
 }

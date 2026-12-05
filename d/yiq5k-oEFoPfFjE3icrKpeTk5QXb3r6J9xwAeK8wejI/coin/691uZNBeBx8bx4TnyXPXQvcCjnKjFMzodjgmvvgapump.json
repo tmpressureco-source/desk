@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "691uZNBeBx8bx4TnyXPXQvcCjnKjFMzodjgmvvgapump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Polybear",
+    "symbol": "POLYBEAR",
+    "pool": "C9tTEXTM3L61E7bXQTpPUzYC5A9kGk54k9f5woJrgNHh",
     "chain": "solana",
     "creator": "3CcoEDt5tuJNqR5HubnTxtvVtWXhH3fWkg7791sQjTuv",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-05T21:10:21.334123+00:00",
     "first_seen_at": "2026-12-05T21:10:21.334239+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-05T22:08:33.509807+00:00",
+      "price_usd": 5.3e-06,
+      "volume_m5": 488.62
+    }
+  ],
   "link": "https://fomo.family/coin?address=691uZNBeBx8bx4TnyXPXQvcCjnKjFMzodjgmvvgapump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-05T22:08:30.333316+00:00"
+  "scan": {
+    "id": 177,
+    "mint": "691uZNBeBx8bx4TnyXPXQvcCjnKjFMzodjgmvvgapump",
+    "ts": "2026-12-05T22:08:33.603981+00:00",
+    "liquidity_usd": 3625.53,
+    "top10_pct": 26.990756161965937,
+    "h1_change_pct": -79.15,
+    "age_min": 58,
+    "verdict": "kill",
+    "reason": "liq $3.6K"
+  },
+  "updated_at": "2026-12-05T22:09:32.608674+00:00"
 }
