@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4jMVmdZqDCBZ6oK3AqgdS1cG8WEtFQzWrggmEbzSpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TARGET INC.",
+    "symbol": "BULLSEYE",
+    "pool": "2uWZUreK3QCBUTGV2TKr5cPfND2sbo5BiKpvBmu5dedV",
     "chain": "solana",
     "creator": "8iw78jRhhMpTMwFn3wDdVMQL7aypSi6z3eDBkhe3vqsc",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-06T15:11:46.986913+00:00",
     "first_seen_at": "2026-12-06T15:11:46.987046+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-06T16:03:18.795997+00:00",
+      "price_usd": 1.084e-08,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=4jMVmdZqDCBZ6oK3AqgdS1cG8WEtFQzWrggmEbzSpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T16:03:15.839521+00:00"
+  "scan": {
+    "id": 185,
+    "mint": "4jMVmdZqDCBZ6oK3AqgdS1cG8WEtFQzWrggmEbzSpump",
+    "ts": "2026-12-06T16:03:18.932148+00:00",
+    "liquidity_usd": 29.79,
+    "top10_pct": 29.960377730904447,
+    "h1_change_pct": -97.74,
+    "age_min": 51,
+    "verdict": "kill",
+    "reason": "liq $30"
+  },
+  "updated_at": "2026-12-06T16:04:18.211742+00:00"
 }
