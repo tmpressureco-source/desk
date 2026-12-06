@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2nKWtQ18Jm7puFbk3jCwJz2s9zT5osAw8dvMBnARpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "nana",
+    "symbol": "nana",
+    "pool": "AitnZeWmuhyq4zSHgV9VfiooPxzVL8bCupdaL9hxNtDf",
     "chain": "solana",
     "creator": "BunrFtEHHTHQyqkWGWQTatUws15HuJBQ4LFEaxyQUFbt",
     "creator_balance_at_migration": 0.76957394481845,
     "migrated_at": "2026-12-06T18:09:30.627780+00:00",
     "first_seen_at": "2026-12-06T18:09:30.627985+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-06T18:09:55.386237+00:00",
+      "price_usd": 4.335e-09,
+      "volume_m5": 859.1
+    }
+  ],
   "link": "https://fomo.family/coin?address=2nKWtQ18Jm7puFbk3jCwJz2s9zT5osAw8dvMBnARpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T18:09:52.741272+00:00"
+  "scan": {
+    "id": 190,
+    "mint": "2nKWtQ18Jm7puFbk3jCwJz2s9zT5osAw8dvMBnARpump",
+    "ts": "2026-12-06T18:09:55.443395+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.32327763335205,
+    "h1_change_pct": -99.75,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 98%"
+  },
+  "updated_at": "2026-12-06T18:14:38.217502+00:00"
 }

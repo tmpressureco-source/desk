@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "ALKAHucZwo2Yp8nVDzKa4CvS4s99CCFEAQ393yg4pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "CHARLOT",
+    "symbol": "CHARLOT",
+    "pool": "HQ5Qfm3ZRDYQ7RR3krMvhAaEhSbbrrV7SJpMauvYZy4m",
     "chain": "solana",
     "creator": "BunrFtEHHTHQyqkWGWQTatUws15HuJBQ4LFEaxyQUFbt",
     "creator_balance_at_migration": 0.1173607605224,
     "migrated_at": "2026-12-06T18:08:53.854712+00:00",
     "first_seen_at": "2026-12-06T18:08:53.854840+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-06T18:09:55.309195+00:00",
+      "price_usd": 7.915e-09,
+      "volume_m5": 149.07
+    }
+  ],
   "link": "https://fomo.family/coin?address=ALKAHucZwo2Yp8nVDzKa4CvS4s99CCFEAQ393yg4pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T18:09:52.741548+00:00"
+  "scan": {
+    "id": 189,
+    "mint": "ALKAHucZwo2Yp8nVDzKa4CvS4s99CCFEAQ393yg4pump",
+    "ts": "2026-12-06T18:09:55.384595+00:00",
+    "liquidity_usd": 16.92,
+    "top10_pct": 12.50296048632635,
+    "h1_change_pct": -95.39,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $17"
+  },
+  "updated_at": "2026-12-06T18:14:38.217849+00:00"
 }
