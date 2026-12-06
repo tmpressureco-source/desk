@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "3WQxCp7p8Rr9T7SugT8P5qNr5mSWkM2cN8PxUuQcpump",
+    "name": "MrBeast",
+    "symbol": "MrBeast",
+    "pool": "HKMqRzSupa8RXLgTUmEc8okSw2yvZtLi4HzufUGYoMVv",
+    "chain": "solana",
+    "creator": "8PpTNGAh3hC3cdvwQG6PRkXdHGzDD7z6te9z2U3up9A9",
+    "creator_balance_at_migration": 0.00035100565,
+    "migrated_at": "2026-12-06T12:08:05.594047+00:00",
+    "first_seen_at": "2026-12-06T12:08:05.596160+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=3WQxCp7p8Rr9T7SugT8P5qNr5mSWkM2cN8PxUuQcpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 184,
+    "mint": "3WQxCp7p8Rr9T7SugT8P5qNr5mSWkM2cN8PxUuQcpump",
+    "ts": "2026-12-06T13:13:36.860571+00:00",
+    "liquidity_usd": null,
+    "top10_pct": null,
+    "h1_change_pct": null,
+    "age_min": 65,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-06T13:13:46.729632+00:00"
+}
