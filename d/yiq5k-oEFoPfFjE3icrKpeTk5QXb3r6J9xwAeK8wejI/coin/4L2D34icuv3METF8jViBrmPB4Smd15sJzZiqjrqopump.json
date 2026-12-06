@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Simbacoin",
+    "symbol": "SIMBA",
+    "pool": "FBQttaawBwB9iMoyysCc5bbcMYHGhfGptCSLyApEpJK5",
     "chain": "solana",
     "creator": "FpmYdXVu8XSMYQm7r6BRHsh4dabYXSmrfhR8rqHY2iVt",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-06T16:06:42.841961+00:00",
     "first_seen_at": "2026-12-06T16:06:42.842228+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-06T16:07:28.169426+00:00",
+      "price_usd": 2.202e-05,
+      "volume_m5": 1000.82
+    }
+  ],
   "link": "https://fomo.family/coin?address=4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T16:07:25.912057+00:00"
+  "scan": {
+    "id": 186,
+    "mint": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump",
+    "ts": "2026-12-06T16:07:28.267794+00:00",
+    "liquidity_usd": 8695.75,
+    "top10_pct": 22.086692989936708,
+    "h1_change_pct": -12.32,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $8.7K"
+  },
+  "updated_at": "2026-12-06T16:08:28.103340+00:00"
 }
