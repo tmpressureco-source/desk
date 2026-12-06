@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 201,
+      "ts": "2026-12-06T16:09:33.530704+00:00",
+      "kind": "scan_kill",
+      "mint": "J8QCWs68gJkSzUtbJtTJbqvXRtHMTafbnofrTEVNpump",
+      "name": "So Did Jesus",
+      "agent": "scanner",
+      "title": "So Did Jesus",
+      "detail": "top 10 hold 64%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 200,
       "ts": "2026-12-06T16:07:28.269251+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 1,
-      "ts": "2026-11-30T08:43:55.183190+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-06T16:09:30.707805+00:00"
+  "updated_at": "2026-12-06T16:11:44.225240+00:00"
 }

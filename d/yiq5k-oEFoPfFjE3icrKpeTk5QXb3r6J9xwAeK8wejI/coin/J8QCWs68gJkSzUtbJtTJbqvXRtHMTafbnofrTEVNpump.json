@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "J8QCWs68gJkSzUtbJtTJbqvXRtHMTafbnofrTEVNpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "So Did Jesus",
+    "symbol": "Jesus",
+    "pool": "HtL6w3oVDGNRHQCBAcC9uyRLTxJsbNefCB3aoYjQXvzw",
     "chain": "solana",
     "creator": "8nRV2kE3mimTNdWfLxDWVWDxwTszV7mJ8GpUTkALC1BN",
     "creator_balance_at_migration": 9.60377018080026,
     "migrated_at": "2026-12-06T16:08:33.581524+00:00",
     "first_seen_at": "2026-12-06T16:08:33.581627+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-06T16:09:33.366584+00:00",
+      "price_usd": 2.552e-05,
+      "volume_m5": 7957.12
+    }
+  ],
   "link": "https://fomo.family/coin?address=J8QCWs68gJkSzUtbJtTJbqvXRtHMTafbnofrTEVNpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T16:09:30.710126+00:00"
+  "scan": {
+    "id": 187,
+    "mint": "J8QCWs68gJkSzUtbJtTJbqvXRtHMTafbnofrTEVNpump",
+    "ts": "2026-12-06T16:09:33.529871+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 64.3444758731882,
+    "h1_change_pct": 1091.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 64%"
+  },
+  "updated_at": "2026-12-06T16:11:44.227898+00:00"
 }
