@@ -1,0 +1,24 @@
+{
+  "coin": {
+    "mint": "8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump",
+    "name": "one life, its worth an attempt",
+    "symbol": "worth",
+    "pool": "8kqftMVoHctyB917DXmrXX9q2wqjXyVKSbPFK6zH1wz4",
+    "chain": "solana",
+    "creator": "5waeZdqnaSqCz5VcTsvV5sUazFg8KMC3wfjrCoaSHSmM",
+    "creator_balance_at_migration": 0.9421491640497938,
+    "migrated_at": "2026-12-05T23:14:27.802007+00:00",
+    "first_seen_at": "2026-12-05T23:14:27.802505+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-06T00:10:24.430160+00:00",
+      "price_usd": 7.467e-05,
+      "volume_m5": 10643.69
+    }
+  ],
+  "link": "https://fomo.family/coin?address=8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": null,
+  "updated_at": "2026-12-06T00:10:45.626515+00:00"
+}
