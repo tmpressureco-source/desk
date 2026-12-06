@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CPQkNrbvh2GY3aXMHNXf1BLkPYHQsNVyQBtx8ZEhpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "FIGHT!",
+    "symbol": "FIGHT!",
+    "pool": "38LFgw9sEJ9cm7hv66zRzMxt42Gr4ecg7Yomd5QFtWuF",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "BbGgf9z77oiiLEyWE9uxLveF3iu8urNiY6uqNXpekgu3",
+    "creator_balance_at_migration": 54.58266970439835,
     "migrated_at": "2026-12-06T16:11:44.208538+00:00",
     "first_seen_at": "2026-12-06T16:11:44.209049+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-06T16:11:46.603307+00:00",
+      "price_usd": 3.178e-08,
+      "volume_m5": 166.81
+    }
+  ],
   "link": "https://fomo.family/coin?address=CPQkNrbvh2GY3aXMHNXf1BLkPYHQsNVyQBtx8ZEhpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T16:11:44.227602+00:00"
+  "scan": {
+    "id": 188,
+    "mint": "CPQkNrbvh2GY3aXMHNXf1BLkPYHQsNVyQBtx8ZEhpump",
+    "ts": "2026-12-06T16:11:46.727263+00:00",
+    "liquidity_usd": 17.44,
+    "top10_pct": 86.4962365281532,
+    "h1_change_pct": -7.05,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $17"
+  },
+  "updated_at": "2026-12-06T16:12:46.544650+00:00"
 }

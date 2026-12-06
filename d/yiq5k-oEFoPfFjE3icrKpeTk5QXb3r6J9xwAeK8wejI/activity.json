@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 202,
+      "ts": "2026-12-06T16:11:46.728113+00:00",
+      "kind": "scan_kill",
+      "mint": "CPQkNrbvh2GY3aXMHNXf1BLkPYHQsNVyQBtx8ZEhpump",
+      "name": "FIGHT!",
+      "agent": "scanner",
+      "title": "FIGHT!",
+      "detail": "liq $17",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 201,
       "ts": "2026-12-06T16:09:33.530704+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 2,
-      "ts": "2026-11-30T08:44:15.064287+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-06T16:11:44.225240+00:00"
+  "updated_at": "2026-12-06T16:12:46.541195+00:00"
 }
