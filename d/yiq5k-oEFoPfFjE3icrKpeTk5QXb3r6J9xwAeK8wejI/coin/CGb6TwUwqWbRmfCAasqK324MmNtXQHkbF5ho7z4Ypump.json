@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "CGb6TwUwqWbRmfCAasqK324MmNtXQHkbF5ho7z4Ypump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "USDC",
+    "symbol": "USDC",
+    "pool": "8B99VZWeyzwdSHwG8bnMqvphAopYhtyYfynBLGGWC8S8",
     "chain": "solana",
     "creator": "6z8ruxQPJLu1kVbeQQ21FQaie1oGTWgkLuGYpoVkYGoS",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=CGb6TwUwqWbRmfCAasqK324MmNtXQHkbF5ho7z4Ypump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T19:14:32.972139+00:00"
+  "scan": {
+    "id": 191,
+    "mint": "CGb6TwUwqWbRmfCAasqK324MmNtXQHkbF5ho7z4Ypump",
+    "ts": "2026-12-06T19:14:35.560134+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-06T19:20:25.189876+00:00"
 }
