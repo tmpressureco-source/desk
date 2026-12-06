@@ -19,6 +19,16 @@
   ],
   "link": "https://fomo.family/coin?address=8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T00:10:45.626515+00:00"
+  "scan": {
+    "id": 179,
+    "mint": "8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump",
+    "ts": "2026-12-06T00:10:54.786246+00:00",
+    "liquidity_usd": 16600.93,
+    "top10_pct": null,
+    "h1_change_pct": 160.0,
+    "age_min": 55,
+    "verdict": "kill",
+    "reason": "liq $16.6K"
+  },
+  "updated_at": "2026-12-06T00:11:48.362155+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BXKYYj2WDDxJNt6GaNuSqDUGRGzVfepLN3SemTeUpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "NATURE",
+    "symbol": "WALKS",
+    "pool": "3fCitDWwPR2TraMqvgnmRnzPimsNzRC8sYDjjsV8naCM",
     "chain": "solana",
     "creator": "7accwxcEjgearrQ1rPxMDphHJz11CWLHvPCqRDvRDoSt",
     "creator_balance_at_migration": 3.8150315401767,
     "migrated_at": "2026-12-05T23:14:33.918954+00:00",
     "first_seen_at": "2026-12-05T23:14:33.919052+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-06T00:10:54.788113+00:00",
+      "price_usd": 7.275e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=BXKYYj2WDDxJNt6GaNuSqDUGRGzVfepLN3SemTeUpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-06T00:10:45.626256+00:00"
+  "scan": {
+    "id": 180,
+    "mint": "BXKYYj2WDDxJNt6GaNuSqDUGRGzVfepLN3SemTeUpump",
+    "ts": "2026-12-06T00:10:54.952271+00:00",
+    "liquidity_usd": 2.64,
+    "top10_pct": 9.1011202287563,
+    "h1_change_pct": -98.68,
+    "age_min": 56,
+    "verdict": "kill",
+    "reason": "liq $3"
+  },
+  "updated_at": "2026-12-06T00:11:48.361816+00:00"
 }

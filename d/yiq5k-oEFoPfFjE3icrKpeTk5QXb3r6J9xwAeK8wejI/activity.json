@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 195,
+      "ts": "2026-12-06T00:10:55.010307+00:00",
+      "kind": "scan_kill",
+      "mint": "E8XYTGWb15zSvTZRDeG6HdnwousRXQGFyoJgq1p7pump",
+      "name": "FIGHT",
+      "agent": "scanner",
+      "title": "FIGHT",
+      "detail": "liq $1.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 194,
+      "ts": "2026-12-06T00:10:54.952762+00:00",
+      "kind": "scan_kill",
+      "mint": "BXKYYj2WDDxJNt6GaNuSqDUGRGzVfepLN3SemTeUpump",
+      "name": "NATURE",
+      "agent": "scanner",
+      "title": "NATURE",
+      "detail": "liq $3",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 193,
+      "ts": "2026-12-06T00:10:54.787487+00:00",
+      "kind": "scan_kill",
+      "mint": "8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump",
+      "name": "one life, its worth an attempt",
+      "agent": "scanner",
+      "title": "one life, its worth an attempt",
+      "detail": "liq $16.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 192,
       "ts": "2026-12-05T22:09:35.347149+00:00",
       "kind": "scan_kill",
@@ -2689,5 +2731,5 @@
       "read_at": null
     }
   ],
-  "updated_at": "2026-12-06T00:10:45.622318+00:00"
+  "updated_at": "2026-12-06T00:11:48.358506+00:00"
 }
