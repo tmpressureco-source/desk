@@ -1,18 +1,24 @@
 {
   "coin": {
     "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Bonk",
+    "symbol": "Bonk",
+    "pool": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
     "chain": "solana",
     "creator": "9AhKqLR67hwapvG8SA2JFXaCshXc9nALJjpKaHZrsbkw",
     "creator_balance_at_migration": 1.660131256055992e-07,
     "migrated_at": "2026-12-07T16:10:27.533555+00:00",
     "first_seen_at": "2026-12-07T16:10:27.533639+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T16:11:21.385915+00:00",
+      "price_usd": 1.953e-06,
+      "volume_m5": 7989.75
+    }
+  ],
   "link": "https://fomo.family/coin?address=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
   "scan": null,
-  "updated_at": "2026-12-07T16:10:55.519211+00:00"
+  "updated_at": "2026-12-07T16:11:58.007124+00:00"
 }
