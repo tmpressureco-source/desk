@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4jHMLFdGAbDtGYdfFtYoYDBQ9qaFJKD4szd91sQGpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Santa Season",
+    "symbol": "SANSZN",
+    "pool": "9t9vptTpLGk5HbZPE6FbsqATkzT7JaF879VJfQcGgth2",
     "chain": "solana",
     "creator": "Dcs9nvcSU6UaqmiH48mKrwRv8Jz3nZE428Uodk9L8hpq",
     "creator_balance_at_migration": 89.26517575804911,
     "migrated_at": "2026-12-07T23:06:44.767831+00:00",
     "first_seen_at": "2026-12-07T23:06:44.767978+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T23:07:40.410610+00:00",
+      "price_usd": 1.628e-07,
+      "volume_m5": 7.81
+    }
+  ],
   "link": "https://fomo.family/coin?address=4jHMLFdGAbDtGYdfFtYoYDBQ9qaFJKD4szd91sQGpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T23:07:37.932568+00:00"
+  "scan": {
+    "id": 231,
+    "mint": "4jHMLFdGAbDtGYdfFtYoYDBQ9qaFJKD4szd91sQGpump",
+    "ts": "2026-12-07T23:07:40.617096+00:00",
+    "liquidity_usd": 46.01,
+    "top10_pct": 92.91004441448706,
+    "h1_change_pct": 114.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $46"
+  },
+  "updated_at": "2026-12-07T23:08:40.294349+00:00"
 }
