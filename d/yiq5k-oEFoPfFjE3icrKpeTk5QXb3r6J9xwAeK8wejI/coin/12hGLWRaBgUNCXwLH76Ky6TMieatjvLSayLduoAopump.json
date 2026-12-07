@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump",
+    "name": "Vice City Estates",
+    "symbol": "VCITY",
+    "pool": "5dZCMrMDixFfeWub2eBGzBxLQMAJcWwGDyARXu37py1P",
+    "chain": "solana",
+    "creator": "HjTsAaNjCZvdvjhe1n6bYkPdaJvAvy8wLSJPg2skxTie",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-07T16:15:17.508032+00:00",
+    "first_seen_at": "2026-12-07T16:15:17.508155+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-07T16:15:28.958194+00:00",
+      "price_usd": 2.378e-05,
+      "volume_m5": 1926.04
+    }
+  ],
+  "link": "https://fomo.family/coin?address=12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 219,
+    "mint": "12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump",
+    "ts": "2026-12-07T16:15:29.063085+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 55.646969986448504,
+    "h1_change_pct": 1282.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 56%"
+  },
+  "updated_at": "2026-12-07T16:16:09.318498+00:00"
+}
