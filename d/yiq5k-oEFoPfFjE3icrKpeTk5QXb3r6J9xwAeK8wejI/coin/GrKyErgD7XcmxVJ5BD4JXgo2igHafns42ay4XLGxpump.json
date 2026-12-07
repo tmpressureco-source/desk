@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GrKyErgD7XcmxVJ5BD4JXgo2igHafns42ay4XLGxpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Pika",
+    "symbol": "PIKA",
+    "pool": "4q6e338WZXifcgm3JMvKxSqkgaDdRYCAkgwh8XyJpMRg",
     "chain": "solana",
     "creator": "9QoinhnnPMiX77P9zgDoqUPhCt4C4povK3Uwo8iPY4TR",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T00:12:12.867975+00:00",
     "first_seen_at": "2026-12-07T00:12:12.868186+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T00:13:01.196647+00:00",
+      "price_usd": 3.425e-09,
+      "volume_m5": 73.04
+    }
+  ],
   "link": "https://fomo.family/coin?address=GrKyErgD7XcmxVJ5BD4JXgo2igHafns42ay4XLGxpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T00:12:58.734097+00:00"
+  "scan": {
+    "id": 193,
+    "mint": "GrKyErgD7XcmxVJ5BD4JXgo2igHafns42ay4XLGxpump",
+    "ts": "2026-12-07T00:13:01.312099+00:00",
+    "liquidity_usd": 10.19,
+    "top10_pct": 21.758654033715,
+    "h1_change_pct": -97.85,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10"
+  },
+  "updated_at": "2026-12-07T00:23:08.122458+00:00"
 }

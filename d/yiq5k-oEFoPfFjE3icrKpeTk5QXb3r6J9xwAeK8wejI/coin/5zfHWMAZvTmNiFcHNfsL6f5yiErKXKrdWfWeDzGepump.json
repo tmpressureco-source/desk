@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "5zfHWMAZvTmNiFcHNfsL6f5yiErKXKrdWfWeDzGepump",
+    "name": "The Black Swinger",
+    "symbol": "Ansem",
+    "pool": "GdpC2hUD4ZVEkc61puirzfV316Ee5XAHL1Y44PkFZPs9",
+    "chain": "solana",
+    "creator": "FbPcUwCDPSKFo1dBsesumkvu6wXr8etUGzBHuEPc4y6n",
+    "creator_balance_at_migration": 0.06030019133642311,
+    "migrated_at": "2026-12-07T00:13:01.151612+00:00",
+    "first_seen_at": "2026-12-07T00:13:01.151701+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=5zfHWMAZvTmNiFcHNfsL6f5yiErKXKrdWfWeDzGepump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 195,
+    "mint": "5zfHWMAZvTmNiFcHNfsL6f5yiErKXKrdWfWeDzGepump",
+    "ts": "2026-12-07T00:13:01.477291+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 54.24621989918917,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 54%"
+  },
+  "updated_at": "2026-12-07T00:23:08.121848+00:00"
+}

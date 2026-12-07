@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HHAgweV7rjMZJ8HzPkbM3kCYPAzVqKs2F33qDnUvpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Bitflower\ud83c\udf3b",
+    "symbol": "BTF",
+    "pool": "3skvtC4ecoRkrjrDn43j2xbi6cK7kpd7k8uj4gW3w1aR",
     "chain": "solana",
     "creator": "94twvAVVd8hqBzwuTXWUxwSp3crh6gjEAgyPEUyov9Ho",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T00:12:30.253276+00:00",
     "first_seen_at": "2026-12-07T00:12:30.253477+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T00:13:01.314068+00:00",
+      "price_usd": 2.13e-07,
+      "volume_m5": 619.87
+    }
+  ],
   "link": "https://fomo.family/coin?address=HHAgweV7rjMZJ8HzPkbM3kCYPAzVqKs2F33qDnUvpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T00:12:58.733816+00:00"
+  "scan": {
+    "id": 194,
+    "mint": "HHAgweV7rjMZJ8HzPkbM3kCYPAzVqKs2F33qDnUvpump",
+    "ts": "2026-12-07T00:13:01.412284+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.33307009912659,
+    "h1_change_pct": -87.66,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-07T00:23:08.122136+00:00"
 }
