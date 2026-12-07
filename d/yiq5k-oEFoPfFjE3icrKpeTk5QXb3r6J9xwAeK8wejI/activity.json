@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 223,
+      "ts": "2026-12-07T13:09:53.133648+00:00",
+      "kind": "scan_kill",
+      "mint": "EZzTkrHpFZr89TkqQFno5QBwXJFU3JFbmnL22zuEpump",
+      "name": ".",
+      "agent": "scanner",
+      "title": ".",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 222,
       "ts": "2026-12-07T12:10:12.565964+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 23,
-      "ts": "2026-11-30T14:12:41.392749+00:00",
-      "kind": "scan_kill",
-      "mint": "FfCDwTGoGHBS5tPUziGdotUy6CBiE4fG8LYkrrpWpump",
-      "name": "IShowSpeed",
-      "agent": "scanner",
-      "title": "IShowSpeed",
-      "detail": "top 10 hold 59%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T13:09:41.047675+00:00"
+  "updated_at": "2026-12-07T13:10:44.340965+00:00"
 }
