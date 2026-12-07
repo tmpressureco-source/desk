@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2fmhYZg2dqngj8DCBjykwqiPjVHfnaWW9EsWxAahpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Ghost Money",
+    "symbol": "GhostMoney",
+    "pool": "4XxjsWKToQzhpVDCrTm4EFuGUkJeLPQeFodZ9xfWKJs1",
     "chain": "solana",
     "creator": "97JC4FrRGyM1qUcLBaxM4ute3gSaBxbX7d8XuXEP9fFR",
     "creator_balance_at_migration": 11.87653497518245,
     "migrated_at": "2026-12-07T01:58:04.853904+00:00",
     "first_seen_at": "2026-12-07T01:58:04.854055+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T01:58:12.398094+00:00",
+      "price_usd": 8.415e-09,
+      "volume_m5": 120.89
+    }
+  ],
   "link": "https://fomo.family/coin?address=2fmhYZg2dqngj8DCBjykwqiPjVHfnaWW9EsWxAahpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T01:58:09.549646+00:00"
+  "scan": {
+    "id": 198,
+    "mint": "2fmhYZg2dqngj8DCBjykwqiPjVHfnaWW9EsWxAahpump",
+    "ts": "2026-12-07T01:58:12.502205+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.36033964598636,
+    "h1_change_pct": -99.51,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-07T02:01:19.450527+00:00"
 }
