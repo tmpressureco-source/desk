@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 231,
+      "ts": "2026-12-07T16:09:21.061645+00:00",
+      "kind": "scan_kill",
+      "mint": "9igtKG6xreb1oKmxTyhE29EFiKsznXzJHiTUiwJmpump",
+      "name": "DICE",
+      "agent": "scanner",
+      "title": "DICE",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 230,
+      "ts": "2026-12-07T16:09:21.012148+00:00",
+      "kind": "scan_kill",
+      "mint": "7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump",
+      "name": "Talking John Dog",
+      "agent": "scanner",
+      "title": "Talking John Dog",
+      "detail": "top 10 hold 29%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 229,
       "ts": "2026-12-07T16:08:20.898551+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 31,
-      "ts": "2026-11-30T15:10:29.368057+00:00",
-      "kind": "scan_kill",
-      "mint": "3ZLBQyUYfnaxdqcbs5JPb4A3QoLkZQoct6V1pXarpump",
-      "name": "MOON CAT ",
-      "agent": "scanner",
-      "title": "MOON CAT ",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 30,
-      "ts": "2026-11-30T15:07:28.200978+00:00",
-      "kind": "scan_kill",
-      "mint": "3jkjqTaQN8WsqaJMbi2L44dgSy1kyLmbXfscBE3Npump",
-      "name": "satoshi",
-      "agent": "scanner",
-      "title": "satoshi",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T16:08:50.707929+00:00"
+  "updated_at": "2026-12-07T16:09:53.130865+00:00"
 }
