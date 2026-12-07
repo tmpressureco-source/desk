@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Next DEX",
+    "symbol": "Next",
+    "pool": "Wq64H4VQGoo2bpcbGsuWUbMKNqkjjioBUr99PqRjNDj",
     "chain": "solana",
     "creator": "GpquDMgedLhvPu2peW2cBr25gzbiDgSJWdtpV7Xofged",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T05:11:59.107644+00:00",
     "first_seen_at": "2026-12-07T05:11:59.107855+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T05:12:50.335213+00:00",
+      "price_usd": 4.741e-05,
+      "volume_m5": 4306.22
+    }
+  ],
   "link": "https://fomo.family/coin?address=8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T05:12:48.013268+00:00"
+  "scan": {
+    "id": 203,
+    "mint": "8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump",
+    "ts": "2026-12-07T05:12:50.468725+00:00",
+    "liquidity_usd": 16669.56,
+    "top10_pct": 25.6332176281315,
+    "h1_change_pct": 9.12,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $16.7K"
+  },
+  "updated_at": "2026-12-07T06:13:29.985329+00:00"
 }
