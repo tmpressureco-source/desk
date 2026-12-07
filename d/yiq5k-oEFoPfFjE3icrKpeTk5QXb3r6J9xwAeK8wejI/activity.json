@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 226,
+      "ts": "2026-12-07T13:10:53.521316+00:00",
+      "kind": "scan_kill",
+      "mint": "CyFsQLqhjhKkFBCV8o6mbrFdg2kWCwmd6wv5rWcupump",
+      "name": "green cat",
+      "agent": "scanner",
+      "title": "green cat",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 225,
+      "ts": "2026-12-07T13:10:53.411229+00:00",
+      "kind": "scan_kill",
+      "mint": "3JQ7Em2jd7pb4i9wB2Hdftc3B9SqMAekcqRRL5Qupump",
+      "name": "Payday",
+      "agent": "scanner",
+      "title": "Payday",
+      "detail": "top 10 hold 42%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 224,
+      "ts": "2026-12-07T13:10:53.310703+00:00",
+      "kind": "scan_kill",
+      "mint": "GdvbMLgLYdYYYtpq37jnpkAGPvPmDKmLCS7wbxMXpump",
+      "name": "BOOBS",
+      "agent": "scanner",
+      "title": "BOOBS",
+      "detail": "top 10 hold 97%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 223,
       "ts": "2026-12-07T13:09:53.133648+00:00",
       "kind": "scan_kill",
@@ -2757,49 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 26,
-      "ts": "2026-11-30T14:13:41.906501+00:00",
-      "kind": "scan_kill",
-      "mint": "k98j7gUNRDkaN5ui8qe4vhbpWLiLAY7XMekaZCZpump",
-      "name": "TomPearlTheReal",
-      "agent": "scanner",
-      "title": "TomPearlTheReal",
-      "detail": "top 10 hold 96%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 25,
-      "ts": "2026-11-30T14:13:41.790128+00:00",
-      "kind": "scan_kill",
-      "mint": "GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump",
-      "name": "FORTNITE INFINITE",
-      "agent": "scanner",
-      "title": "FORTNITE INFINITE",
-      "detail": "liq $20.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 24,
-      "ts": "2026-11-30T14:13:41.675005+00:00",
-      "kind": "scan_kill",
-      "mint": "GKJFjz1UxB83fXtj4riooFY3vedtJqJbAegggCuXGSwM",
-      "name": "Jimmy Rustles",
-      "agent": "scanner",
-      "title": "Jimmy Rustles",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T13:10:44.340965+00:00"
+  "updated_at": "2026-12-07T14:18:59.374542+00:00"
 }
