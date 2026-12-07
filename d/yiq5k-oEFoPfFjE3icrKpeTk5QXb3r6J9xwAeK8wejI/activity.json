@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 228,
+      "ts": "2026-12-07T16:07:20.696197+00:00",
+      "kind": "scan_kill",
+      "mint": "2Ur3YwmnWzYiYkXk7SoeN4Ajhno6q8wQU5Qz5ZbNpump",
+      "name": "HASHCASH",
+      "agent": "scanner",
+      "title": "HASHCASH",
+      "detail": "liq $1.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 227,
       "ts": "2026-12-07T14:20:05.287106+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 28,
-      "ts": "2026-11-30T14:15:42.356679+00:00",
-      "kind": "scan_kill",
-      "mint": "wHGvE1yt2j4H633JKHYram51KhMtQNnbeSL5qDnpump",
-      "name": "MEOW DAY",
-      "agent": "scanner",
-      "title": "MEOW DAY",
-      "detail": "top 10 hold 95%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T15:16:30.582157+00:00"
+  "updated_at": "2026-12-07T16:07:47.927272+00:00"
 }
