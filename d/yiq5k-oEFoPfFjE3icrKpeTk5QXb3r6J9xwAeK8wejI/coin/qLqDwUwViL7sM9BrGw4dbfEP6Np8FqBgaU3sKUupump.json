@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "VIDA",
+    "symbol": "VIDA",
+    "pool": "BX46tros75c1U3yJTWMbiMA5PhxmC2W9wwycCPaJ89oR",
     "chain": "solana",
     "creator": "Fx2d4Ggkrr2hs6q7psxx7fxQWLADCnxS4hYwsotV9RJh",
     "creator_balance_at_migration": 1.0000017647729804e-10,
     "migrated_at": "2026-12-07T17:06:43.941455+00:00",
     "first_seen_at": "2026-12-07T17:06:43.941564+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T18:10:06.296306+00:00",
+      "price_usd": 1.532e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T18:10:02.309083+00:00"
+  "scan": {
+    "id": 223,
+    "mint": "qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump",
+    "ts": "2026-12-07T18:10:06.296866+00:00",
+    "liquidity_usd": 1517.67,
+    "top10_pct": null,
+    "h1_change_pct": -5.87,
+    "age_min": 63,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-07T18:11:05.627461+00:00"
 }

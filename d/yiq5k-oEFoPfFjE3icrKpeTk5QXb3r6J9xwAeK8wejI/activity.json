@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 238,
+      "ts": "2026-12-07T18:10:06.298309+00:00",
+      "kind": "scan_kill",
+      "mint": "qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump",
+      "name": "VIDA",
+      "agent": "scanner",
+      "title": "VIDA",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 237,
       "ts": "2026-12-07T16:20:30.043167+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 38,
-      "ts": "2026-11-30T16:12:10.702567+00:00",
-      "kind": "scan_kill",
-      "mint": "FW7txUzKcHm54ZekhkNRUv7d78Uw9bBu2omY6Dxzpump",
-      "name": "how would you though",
-      "agent": "scanner",
-      "title": "how would you though",
-      "detail": "top 10 hold 95%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T18:10:02.306081+00:00"
+  "updated_at": "2026-12-07T18:11:05.624835+00:00"
 }
