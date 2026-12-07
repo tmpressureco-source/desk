@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "sats",
+    "symbol": "SATS",
+    "pool": "2tUdX36xs36grMVtJFS7m9KwmK3SDpqfZaPTDmbnwg4Q",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "3Xj55orFdt5TxcFWbKiTks1RAjj1r8npHt9uzQ3ZXCiN",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T21:17:24.641806+00:00",
     "first_seen_at": "2026-12-07T21:17:24.642269+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T21:17:27.284040+00:00",
+      "price_usd": 4.139e-05,
+      "volume_m5": 13454.7
+    }
+  ],
   "link": "https://fomo.family/coin?address=DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T21:17:24.661767+00:00"
+  "scan": {
+    "id": 229,
+    "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
+    "ts": "2026-12-07T21:17:27.446651+00:00",
+    "liquidity_usd": 15244.52,
+    "top10_pct": 25.197939582169013,
+    "h1_change_pct": -1.16,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $15.2K"
+  },
+  "updated_at": "2026-12-07T22:10:16.750936+00:00"
 }
