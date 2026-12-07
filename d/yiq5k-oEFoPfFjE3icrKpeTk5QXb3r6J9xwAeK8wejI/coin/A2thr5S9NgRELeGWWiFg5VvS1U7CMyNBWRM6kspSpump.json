@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "A2thr5S9NgRELeGWWiFg5VvS1U7CMyNBWRM6kspSpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Ponzi",
+    "symbol": "Ponzi",
+    "pool": "9uoAsPApQQK5Vfk2eYcjyqbsFmrzVRnm8Nau6QzUyF31",
     "chain": "solana",
     "creator": "FYGUw3HecM6BT2uEtYVmymJDMus7nsTVQ2jeuHWR3m4H",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T16:07:39.800911+00:00",
     "first_seen_at": "2026-12-07T16:07:39.801182+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T16:08:20.781839+00:00",
+      "price_usd": 1.32e-07,
+      "volume_m5": 1655.76
+    }
+  ],
   "link": "https://fomo.family/coin?address=A2thr5S9NgRELeGWWiFg5VvS1U7CMyNBWRM6kspSpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T16:07:47.929846+00:00"
+  "scan": {
+    "id": 214,
+    "mint": "A2thr5S9NgRELeGWWiFg5VvS1U7CMyNBWRM6kspSpump",
+    "ts": "2026-12-07T16:08:20.897901+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.3623571380609,
+    "h1_change_pct": -92.8,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-07T16:08:50.709934+00:00"
 }
