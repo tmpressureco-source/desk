@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 213,
+      "ts": "2026-12-07T04:05:03.403943+00:00",
+      "kind": "scan_kill",
+      "mint": "DqRAKKSUdKnmUHqCLA9Du973RcHQZdFZdwgQ4Pfkpump",
+      "name": "Gatos Bodrios",
+      "agent": "scanner",
+      "title": "Gatos Bodrios",
+      "detail": "liq $1.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 212,
       "ts": "2026-12-07T01:58:12.502805+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 13,
-      "ts": "2026-11-30T09:21:13.202511+00:00",
-      "kind": "scan_kill",
-      "mint": "AGEoidYpWXwdz1LpkkeoEJ1716LgtnL5DXLBBxeJpump",
-      "name": "Tesla",
-      "agent": "scanner",
-      "title": "Tesla",
-      "detail": "top 10 hold 71%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T04:05:00.276693+00:00"
+  "updated_at": "2026-12-07T04:06:02.709524+00:00"
 }
