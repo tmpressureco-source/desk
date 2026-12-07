@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9pyRghaYjeS4qbKC5TxQmK8jf5oMcW2FXpPdpQfepkHY",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "the boy who saved crypto",
+    "symbol": "sminem",
+    "pool": "7YACKWM5294PqGznV4EaM5UtEaJdzuxNWGcDuQLDoR8v",
     "chain": "solana",
     "creator": "8FaGJC1eCyJkHjAPeWGTaVyTSpupGLb6g5zp8xG8dKSQ",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T00:13:40.237141+00:00",
     "first_seen_at": "2026-12-07T00:13:40.237298+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T01:13:33.056936+00:00",
+      "price_usd": 2.223e-06,
+      "volume_m5": 1.38
+    }
+  ],
   "link": "https://fomo.family/coin?address=9pyRghaYjeS4qbKC5TxQmK8jf5oMcW2FXpPdpQfepkHY&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T01:13:30.012405+00:00"
+  "scan": {
+    "id": 196,
+    "mint": "9pyRghaYjeS4qbKC5TxQmK8jf5oMcW2FXpPdpQfepkHY",
+    "ts": "2026-12-07T01:13:33.211825+00:00",
+    "liquidity_usd": 2213.71,
+    "top10_pct": 7.600760541249005,
+    "h1_change_pct": -94.37,
+    "age_min": 59,
+    "verdict": "kill",
+    "reason": "liq $2.2K"
+  },
+  "updated_at": "2026-12-07T01:14:32.615276+00:00"
 }
