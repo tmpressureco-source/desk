@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 214,
+      "ts": "2026-12-07T04:06:05.407738+00:00",
+      "kind": "scan_kill",
+      "mint": "5QZXqGxV5F8MHpvRF6Yy8256qf7chLYJtsQBHPovpump",
+      "name": "Jensen Is Back",
+      "agent": "scanner",
+      "title": "Jensen Is Back",
+      "detail": "top 10 hold 74%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 213,
       "ts": "2026-12-07T04:05:03.403943+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 14,
-      "ts": "2026-11-30T09:22:14.329324+00:00",
-      "kind": "scan_kill",
-      "mint": "FVjRd1hGm6brQ5hPia7ZhoVzBNrGg3CRGoAHTANdpump",
-      "name": "Grok AI",
-      "agent": "scanner",
-      "title": "Grok AI",
-      "detail": "top 10 hold 64%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T04:06:02.709524+00:00"
+  "updated_at": "2026-12-07T04:09:38.399374+00:00"
 }

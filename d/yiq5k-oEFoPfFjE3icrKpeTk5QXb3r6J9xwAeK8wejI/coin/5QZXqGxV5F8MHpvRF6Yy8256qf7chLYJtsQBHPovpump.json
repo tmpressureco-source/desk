@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5QZXqGxV5F8MHpvRF6Yy8256qf7chLYJtsQBHPovpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Jensen Is Back",
+    "symbol": "JENSEN",
+    "pool": "4q6Qy24An1XzZ565tDGfzyHVEGhCL3KrW8eoZ7vqvTCy",
     "chain": "solana",
     "creator": "BQemcwSPg6cKJQndNuc13cZRJUbxz1NDUzY8DFuQwSBv",
     "creator_balance_at_migration": 11.102458454238016,
     "migrated_at": "2026-12-07T04:05:43.880494+00:00",
     "first_seen_at": "2026-12-07T04:05:43.880657+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T04:06:05.321811+00:00",
+      "price_usd": 1.913e-05,
+      "volume_m5": 6632.63
+    }
+  ],
   "link": "https://fomo.family/coin?address=5QZXqGxV5F8MHpvRF6Yy8256qf7chLYJtsQBHPovpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T04:06:02.712819+00:00"
+  "scan": {
+    "id": 200,
+    "mint": "5QZXqGxV5F8MHpvRF6Yy8256qf7chLYJtsQBHPovpump",
+    "ts": "2026-12-07T04:06:05.406641+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 73.95071233542036,
+    "h1_change_pct": 796.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 74%"
+  },
+  "updated_at": "2026-12-07T04:09:38.403465+00:00"
 }
