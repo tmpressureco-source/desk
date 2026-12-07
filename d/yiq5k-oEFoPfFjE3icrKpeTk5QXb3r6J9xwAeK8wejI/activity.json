@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 240,
+      "ts": "2026-12-07T19:08:03.007258+00:00",
+      "kind": "scan_kill",
+      "mint": "En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump",
+      "name": "Big Titty Coin",
+      "agent": "scanner",
+      "title": "Big Titty Coin",
+      "detail": "top 10 hold 59%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 239,
       "ts": "2026-12-07T19:07:01.066848+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 40,
-      "ts": "2026-11-30T16:17:11.367118+00:00",
-      "kind": "scan_kill",
-      "mint": "CjYdPFbKhKQS8n6MRX9qgCzCvwgbYcuvAicfE8Mgpump",
-      "name": "bull + fish = bullish",
-      "agent": "scanner",
-      "title": "bull + fish = bullish",
-      "detail": "top 10 hold 99%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T19:08:00.269690+00:00"
+  "updated_at": "2026-12-07T20:06:25.797834+00:00"
 }
