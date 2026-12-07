@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EeEJ5ATqt1fmnx4fepJN29GtfXhARmFGZxf4LVFopump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Not Employed Interested Trading",
+    "symbol": "NEIT",
+    "pool": "J8WRwNjcvMca4RqeJ3Ne7Yx427QL6Qm5P5vBGsWfRm8g",
     "chain": "solana",
     "creator": "7RTmVqsHjdbTBb1UyP4KuQDGCjg9SBNVF2jhyLnoi2fs",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T19:08:06.727522+00:00",
     "first_seen_at": "2026-12-07T19:08:06.727714+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T20:06:28.633651+00:00",
+      "price_usd": 1.588e-06,
+      "volume_m5": 0.09
+    }
+  ],
   "link": "https://fomo.family/coin?address=EeEJ5ATqt1fmnx4fepJN29GtfXhARmFGZxf4LVFopump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T20:06:25.800584+00:00"
+  "scan": {
+    "id": 227,
+    "mint": "EeEJ5ATqt1fmnx4fepJN29GtfXhARmFGZxf4LVFopump",
+    "ts": "2026-12-07T20:06:28.712966+00:00",
+    "liquidity_usd": 1549.71,
+    "top10_pct": 6.478161357264796,
+    "h1_change_pct": -93.69,
+    "age_min": 58,
+    "verdict": "kill",
+    "reason": "liq $1.5K"
+  },
+  "updated_at": "2026-12-07T20:07:28.396245+00:00"
 }

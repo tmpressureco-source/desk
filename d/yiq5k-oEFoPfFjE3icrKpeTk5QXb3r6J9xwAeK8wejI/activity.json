@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 243,
+      "ts": "2026-12-07T20:06:28.822616+00:00",
+      "kind": "scan_kill",
+      "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump",
+      "name": "QKey",
+      "agent": "scanner",
+      "title": "QKey",
+      "detail": "liq $9.3K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 242,
+      "ts": "2026-12-07T20:06:28.713450+00:00",
+      "kind": "scan_kill",
+      "mint": "EeEJ5ATqt1fmnx4fepJN29GtfXhARmFGZxf4LVFopump",
+      "name": "Not Employed Interested Trading",
+      "agent": "scanner",
+      "title": "Not Employed Interested Trading",
+      "detail": "liq $1.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 241,
+      "ts": "2026-12-07T20:06:28.632967+00:00",
+      "kind": "scan_kill",
+      "mint": "DSiV2X9fcbC2MPvM1JVEBXPYxW4eHxuwmkBY8DUGpump",
+      "name": "Just One Dollar",
+      "agent": "scanner",
+      "title": "Just One Dollar",
+      "detail": "liq $1.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 240,
       "ts": "2026-12-07T19:08:03.007258+00:00",
       "kind": "scan_kill",
@@ -2757,49 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 43,
-      "ts": "2026-11-30T17:21:38.349826+00:00",
-      "kind": "scan_kill",
-      "mint": "7izyfyHKFsbzUafhfkTc5x1ScQMFMcNVU5P9r3yUFuvn",
-      "name": "OHSHIT Coin",
-      "agent": "scanner",
-      "title": "OHSHIT Coin",
-      "detail": "liq $2.9K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 42,
-      "ts": "2026-11-30T17:13:26.871946+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 41,
-      "ts": "2026-11-30T16:17:11.488033+00:00",
-      "kind": "scan_kill",
-      "mint": "CJL4YRwSXTcrLvmLizpdhbmormmqVAiHnXUZNQgnpump",
-      "name": "11",
-      "agent": "scanner",
-      "title": "11",
-      "detail": "top 10 hold 87%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T20:06:25.797834+00:00"
+  "updated_at": "2026-12-07T20:07:28.394275+00:00"
 }

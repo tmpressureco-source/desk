@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "QKey",
+    "symbol": "QKey",
+    "pool": "CyDWciCq9r3PMcixvLWWG3F8W8xg1DRtip9bqYDxf6SX",
     "chain": "solana",
     "creator": "4b9eNunmdJCdbtYTPqMwU3wCVopEYaM8Dm5xBPK3G5Gb",
     "creator_balance_at_migration": 0.6044909969446043,
     "migrated_at": "2026-12-07T19:08:23.528928+00:00",
     "first_seen_at": "2026-12-07T19:08:23.529471+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T20:06:28.713871+00:00",
+      "price_usd": 2.242e-05,
+      "volume_m5": 5414.47
+    }
+  ],
   "link": "https://fomo.family/coin?address=DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T20:06:25.800232+00:00"
+  "scan": {
+    "id": 228,
+    "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump",
+    "ts": "2026-12-07T20:06:28.821869+00:00",
+    "liquidity_usd": 9274.74,
+    "top10_pct": 26.96007296151826,
+    "h1_change_pct": -17.68,
+    "age_min": 58,
+    "verdict": "kill",
+    "reason": "liq $9.3K"
+  },
+  "updated_at": "2026-12-07T20:07:28.395967+00:00"
 }
