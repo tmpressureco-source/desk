@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6qqhayyf4Z29KBT3aU9V9wqqniQub1r1jz3uNY5Npump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "dogbaton",
+    "symbol": "dogbaton",
+    "pool": "2byrJsHoxdbHyLTS8ShUwKsQ3HroY1iX3EXkJ8Swx67E",
     "chain": "solana",
     "creator": "GsxeEnwiz8HhoSYf1napt7yxXff97b46dBuHPvzHGHxJ",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T04:06:29.973318+00:00",
     "first_seen_at": "2026-12-07T04:06:29.973528+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T05:10:24.775503+00:00",
+      "price_usd": 1.241e-09,
+      "volume_m5": 0.09
+    }
+  ],
   "link": "https://fomo.family/coin?address=6qqhayyf4Z29KBT3aU9V9wqqniQub1r1jz3uNY5Npump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T05:10:21.589634+00:00"
+  "scan": {
+    "id": 201,
+    "mint": "6qqhayyf4Z29KBT3aU9V9wqqniQub1r1jz3uNY5Npump",
+    "ts": "2026-12-07T05:10:24.776178+00:00",
+    "liquidity_usd": 4.65,
+    "top10_pct": null,
+    "h1_change_pct": -32.26,
+    "age_min": 63,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-07T05:11:24.156514+00:00"
 }

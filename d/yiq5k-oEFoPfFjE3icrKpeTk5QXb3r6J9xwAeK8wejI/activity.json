@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 216,
+      "ts": "2026-12-07T05:10:24.777594+00:00",
+      "kind": "scan_kill",
+      "mint": "5KSSvTVCoCuxStR8bmeUJqsNyDzkVKMixLPTAadkpump",
+      "name": "Baroz The Criminal",
+      "agent": "scanner",
+      "title": "Baroz The Criminal",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 215,
+      "ts": "2026-12-07T05:10:24.776936+00:00",
+      "kind": "scan_kill",
+      "mint": "6qqhayyf4Z29KBT3aU9V9wqqniQub1r1jz3uNY5Npump",
+      "name": "dogbaton",
+      "agent": "scanner",
+      "title": "dogbaton",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 214,
       "ts": "2026-12-07T04:06:05.407738+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 16,
-      "ts": "2026-11-30T09:26:59.909659+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 15,
-      "ts": "2026-11-30T09:26:19.190372+00:00",
-      "kind": "scan_kill",
-      "mint": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
-      "name": "\u308a\u304f\u304f\u3093",
-      "agent": "scanner",
-      "title": "\u308a\u304f\u304f\u3093",
-      "detail": "liq $10.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T05:10:21.585721+00:00"
+  "updated_at": "2026-12-07T05:11:24.153409+00:00"
 }
