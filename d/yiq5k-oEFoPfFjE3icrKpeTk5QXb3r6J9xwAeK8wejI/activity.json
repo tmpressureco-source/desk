@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 236,
+      "ts": "2026-12-07T16:19:29.835872+00:00",
+      "kind": "scan_kill",
+      "mint": "GNs8AUoQRyAr2kGk1E9v2T6Bbe83QMqRZd8qMN8rpump",
+      "name": "TITCOIN",
+      "agent": "scanner",
+      "title": "TITCOIN",
+      "detail": "liq $211",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 235,
+      "ts": "2026-12-07T16:19:29.744368+00:00",
+      "kind": "scan_kill",
+      "mint": "GjSYxA4g19MNEDXqzcW8Lw5DthgDwcTJ9NRL6Zz1pump",
+      "name": "HDG",
+      "agent": "scanner",
+      "title": "HDG",
+      "detail": "liq $1",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 234,
       "ts": "2026-12-07T16:15:29.063870+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 36,
-      "ts": "2026-11-30T16:10:10.156668+00:00",
-      "kind": "scan_kill",
-      "mint": "Hyokoz2YqtCz9bhg8XNrJucfUhZjZqCSzVfw3fz2pump",
-      "name": "Papadacity",
-      "agent": "scanner",
-      "title": "Papadacity",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 35,
-      "ts": "2026-11-30T16:09:09.860644+00:00",
-      "kind": "scan_kill",
-      "mint": "GTTQsfubw3aSZZPJWvHFvp1JyptFcVmG2yUvTV2Vpump",
-      "name": "re",
-      "agent": "scanner",
-      "title": "re",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-07T16:19:18.089723+00:00"
+  "updated_at": "2026-12-07T16:20:20.448658+00:00"
 }

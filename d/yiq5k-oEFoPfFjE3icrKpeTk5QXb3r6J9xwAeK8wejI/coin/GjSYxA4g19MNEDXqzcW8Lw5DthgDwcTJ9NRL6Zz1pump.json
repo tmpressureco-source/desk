@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GjSYxA4g19MNEDXqzcW8Lw5DthgDwcTJ9NRL6Zz1pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "HDG",
+    "symbol": "HDG",
+    "pool": "F1gBsKvVt9HVGmC5QWeh1eHsGoN2gCfrcWKtnSUFvNGD",
     "chain": "solana",
     "creator": "4PBowBcee7qdMv2xvK3LpWsvSdRvF5VRxo7mmTMPnmvR",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T16:18:44.321351+00:00",
     "first_seen_at": "2026-12-07T16:18:44.321478+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T16:19:29.640737+00:00",
+      "price_usd": 1.197e-09,
+      "volume_m5": 20.62
+    }
+  ],
   "link": "https://fomo.family/coin?address=GjSYxA4g19MNEDXqzcW8Lw5DthgDwcTJ9NRL6Zz1pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T16:19:18.093114+00:00"
+  "scan": {
+    "id": 220,
+    "mint": "GjSYxA4g19MNEDXqzcW8Lw5DthgDwcTJ9NRL6Zz1pump",
+    "ts": "2026-12-07T16:19:29.742778+00:00",
+    "liquidity_usd": 1.41,
+    "top10_pct": 77.1693348994998,
+    "h1_change_pct": -86.78,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $1"
+  },
+  "updated_at": "2026-12-07T16:20:20.451071+00:00"
 }

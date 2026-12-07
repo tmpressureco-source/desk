@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GNs8AUoQRyAr2kGk1E9v2T6Bbe83QMqRZd8qMN8rpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TITCOIN",
+    "symbol": "TIT",
+    "pool": "BozmQeLd9RoM8pPoHfbBZ9wgjtuUhdVBf4RVgmcawYcX",
     "chain": "solana",
     "creator": "61C4F2zazBWwjB947otVhkYQu79cjK1oW82MVMdSWdsT",
     "creator_balance_at_migration": 18.28676435415555,
     "migrated_at": "2026-12-07T16:18:57.890167+00:00",
     "first_seen_at": "2026-12-07T16:18:57.890283+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T16:19:29.745266+00:00",
+      "price_usd": 1.591e-07,
+      "volume_m5": 106.61
+    }
+  ],
   "link": "https://fomo.family/coin?address=GNs8AUoQRyAr2kGk1E9v2T6Bbe83QMqRZd8qMN8rpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T16:19:18.092746+00:00"
+  "scan": {
+    "id": 221,
+    "mint": "GNs8AUoQRyAr2kGk1E9v2T6Bbe83QMqRZd8qMN8rpump",
+    "ts": "2026-12-07T16:19:29.835254+00:00",
+    "liquidity_usd": 211.19,
+    "top10_pct": 54.52709043962245,
+    "h1_change_pct": -29.13,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $211"
+  },
+  "updated_at": "2026-12-07T16:20:20.450830+00:00"
 }
