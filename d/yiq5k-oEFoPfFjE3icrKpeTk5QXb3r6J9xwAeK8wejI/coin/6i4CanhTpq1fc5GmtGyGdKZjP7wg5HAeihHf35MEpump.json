@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6i4CanhTpq1fc5GmtGyGdKZjP7wg5HAeihHf35MEpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "AURACOIN",
+    "symbol": "$AURA",
+    "pool": "9qyfE4s8ATNe5Xwm6ESyRmquiqhQEUMs7TGGH2B3BDTN",
     "chain": "solana",
     "creator": "4FXjhrKUPBqiNdXKsE9CyzUjFVZMW9CQypsz1pe8zjyo",
     "creator_balance_at_migration": 19.83478510930255,
     "migrated_at": "2026-12-07T16:20:02.176939+00:00",
     "first_seen_at": "2026-12-07T16:20:02.177052+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T16:20:29.923222+00:00",
+      "price_usd": 1.192e-07,
+      "volume_m5": 1753.6
+    }
+  ],
   "link": "https://fomo.family/coin?address=6i4CanhTpq1fc5GmtGyGdKZjP7wg5HAeihHf35MEpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T16:20:20.450442+00:00"
+  "scan": {
+    "id": 222,
+    "mint": "6i4CanhTpq1fc5GmtGyGdKZjP7wg5HAeihHf35MEpump",
+    "ts": "2026-12-07T16:20:30.042560+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.83868541777505,
+    "h1_change_pct": -93.05,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-07T16:38:36.047641+00:00"
 }
