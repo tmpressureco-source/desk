@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9y45gPT4cyCKCeg5kCDevvdMq9KrBNu8XrP1sdbvpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Ice Bitcoin ",
+    "symbol": "ICEBTC",
+    "pool": "FfpcDQNCvkRYVpcGjho1spdcGkV8DJ8sbvPBQxepmoYB",
     "chain": "solana",
     "creator": "4eCJ4UGRQdCHMgD7dnqM4GPBbNmrCoyoiNSooSGEhWSL",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T01:14:47.598086+00:00",
     "first_seen_at": "2026-12-07T01:14:47.598220+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T01:57:10.216266+00:00",
+      "price_usd": 2.801e-08,
+      "volume_m5": 1.33
+    }
+  ],
   "link": "https://fomo.family/coin?address=9y45gPT4cyCKCeg5kCDevvdMq9KrBNu8XrP1sdbvpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T01:57:06.583567+00:00"
+  "scan": {
+    "id": 197,
+    "mint": "9y45gPT4cyCKCeg5kCDevvdMq9KrBNu8XrP1sdbvpump",
+    "ts": "2026-12-07T01:57:10.297248+00:00",
+    "liquidity_usd": 26.46,
+    "top10_pct": 71.45302831582231,
+    "h1_change_pct": -80.98,
+    "age_min": 42,
+    "verdict": "kill",
+    "reason": "liq $26"
+  },
+  "updated_at": "2026-12-07T01:58:09.552644+00:00"
 }
