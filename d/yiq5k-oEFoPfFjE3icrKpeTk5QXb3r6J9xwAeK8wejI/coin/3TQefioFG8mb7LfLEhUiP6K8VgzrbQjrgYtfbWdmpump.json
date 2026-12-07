@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3TQefioFG8mb7LfLEhUiP6K8VgzrbQjrgYtfbWdmpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Jensen Hearing Live",
+    "symbol": "JH-Hearing",
+    "pool": "64oEzDtBooCQnmJ9dMVpcgXCrcdxr2NoQnVyzQPnm79o",
     "chain": "solana",
     "creator": "4vfSz4DEjDwJvDYjW6mEjPZ3DXTtFJQz7XXTxbryiDyH",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-07T16:09:21.869779+00:00",
     "first_seen_at": "2026-12-07T16:09:21.869872+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-07T16:10:21.150099+00:00",
+      "price_usd": 2.85e-05,
+      "volume_m5": 529.17
+    }
+  ],
   "link": "https://fomo.family/coin?address=3TQefioFG8mb7LfLEhUiP6K8VgzrbQjrgYtfbWdmpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-07T16:09:53.132627+00:00"
+  "scan": {
+    "id": 217,
+    "mint": "3TQefioFG8mb7LfLEhUiP6K8VgzrbQjrgYtfbWdmpump",
+    "ts": "2026-12-07T16:10:21.297694+00:00",
+    "liquidity_usd": 10037.41,
+    "top10_pct": 66.49866045230436,
+    "h1_change_pct": 11.92,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10.0K"
+  },
+  "updated_at": "2026-12-07T16:10:55.519469+00:00"
 }
