@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9uXAzcPu28BiLGTtm8GW8gso3HRnyioKV1LJWcPcpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ACR",
+    "symbol": "ACR",
+    "pool": "3xugyqWyLEjAgU6LBiNZURm51ZZvjNj2J5s5yVXhSRJu",
     "chain": "solana",
     "creator": "HQ3MEY7zaxt3c3Shw6cVceaKj1Tgq6FfmKjTHmCNfYJi",
     "creator_balance_at_migration": 98.7154808629618,
     "migrated_at": "2026-12-08T04:07:23.805305+00:00",
     "first_seen_at": "2026-12-08T04:07:23.805577+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T05:14:47.713057+00:00",
+      "price_usd": 0.006551,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=9uXAzcPu28BiLGTtm8GW8gso3HRnyioKV1LJWcPcpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T05:13:53.580926+00:00"
+  "scan": {
+    "id": 236,
+    "mint": "9uXAzcPu28BiLGTtm8GW8gso3HRnyioKV1LJWcPcpump",
+    "ts": "2026-12-08T05:14:47.714261+00:00",
+    "liquidity_usd": 165226.46,
+    "top10_pct": null,
+    "h1_change_pct": 0.82,
+    "age_min": 67,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-08T05:14:55.973546+00:00"
 }
