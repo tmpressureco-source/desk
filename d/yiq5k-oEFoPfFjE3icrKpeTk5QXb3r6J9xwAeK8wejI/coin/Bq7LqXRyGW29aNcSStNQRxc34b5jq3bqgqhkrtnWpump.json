@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Bq7LqXRyGW29aNcSStNQRxc34b5jq3bqgqhkrtnWpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Shitcoin",
+    "symbol": "Shitcoin",
+    "pool": "GrWv6F4byYb4RqESyLt3XjASAw6bCiJBx1PsVnEbpc28",
     "chain": "solana",
     "creator": "Hu8tAdVvhkcmzxzagbjDraBbfby12h4Tg1YvpkLFRcuK",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-08T14:14:40.208937+00:00",
     "first_seen_at": "2026-12-08T14:14:40.209045+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T15:07:57.410752+00:00",
+      "price_usd": 6.026e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=Bq7LqXRyGW29aNcSStNQRxc34b5jq3bqgqhkrtnWpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T15:07:54.132461+00:00"
+  "scan": {
+    "id": 242,
+    "mint": "Bq7LqXRyGW29aNcSStNQRxc34b5jq3bqgqhkrtnWpump",
+    "ts": "2026-12-08T15:07:58.015739+00:00",
+    "liquidity_usd": 2.06,
+    "top10_pct": 15.66663031223535,
+    "h1_change_pct": -98.54,
+    "age_min": 53,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-08T15:08:56.728985+00:00"
 }
