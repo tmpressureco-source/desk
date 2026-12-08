@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "EYLPihDZJD1P5nWGQexbhkTvNfJfVmr1qdgpcp1vpump",
+    "name": "Satoshi Inu",
+    "symbol": "SATINU",
+    "pool": "8v3wt9i36kJHHgtG9zq7Caj6X4a3pZA2aBw7B2Hn8P1q",
+    "chain": "solana",
+    "creator": "ByLx6UCPNiB1zteb3njg6t1fSv54RjPqyRneocfjj68h",
+    "creator_balance_at_migration": 11.0866585249076,
+    "migrated_at": "2026-12-08T17:11:09.616015+00:00",
+    "first_seen_at": "2026-12-08T17:11:09.616188+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-08T17:11:14.853297+00:00",
+      "price_usd": 1.767e-05,
+      "volume_m5": 5543.03
+    }
+  ],
+  "link": "https://fomo.family/coin?address=EYLPihDZJD1P5nWGQexbhkTvNfJfVmr1qdgpcp1vpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 249,
+    "mint": "EYLPihDZJD1P5nWGQexbhkTvNfJfVmr1qdgpcp1vpump",
+    "ts": "2026-12-08T17:11:15.237721+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 66.52263174393289,
+    "h1_change_pct": 765.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 67%"
+  },
+  "updated_at": "2026-12-08T18:13:32.681668+00:00"
+}

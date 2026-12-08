@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 266,
+      "ts": "2026-12-08T17:11:15.238320+00:00",
+      "kind": "scan_kill",
+      "mint": "EYLPihDZJD1P5nWGQexbhkTvNfJfVmr1qdgpcp1vpump",
+      "name": "Satoshi Inu",
+      "agent": "scanner",
+      "title": "Satoshi Inu",
+      "detail": "top 10 hold 67%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 265,
+      "ts": "2026-12-08T17:11:14.852750+00:00",
+      "kind": "scan_kill",
+      "mint": "AefCmTJjNNxC5vABu3H3Q8NttRNMFNRuTMDeb9bCWKGE",
+      "name": "Olive",
+      "agent": "scanner",
+      "title": "Olive",
+      "detail": "liq $9.8K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 264,
+      "ts": "2026-12-08T17:11:14.470101+00:00",
+      "kind": "scan_kill",
+      "mint": "Fjct8XBLwHQESCfNNKv1xiTeemqt28LuBWtexzGopump",
+      "name": "FreakHouse",
+      "agent": "scanner",
+      "title": "FreakHouse",
+      "detail": "liq $279",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 263,
       "ts": "2026-12-08T17:03:14.914700+00:00",
       "kind": "scan_kill",
@@ -2757,49 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 66,
-      "ts": "2026-11-30T22:08:13.361798+00:00",
-      "kind": "scan_kill",
-      "mint": "7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump",
-      "name": "jewsen huang",
-      "agent": "scanner",
-      "title": "jewsen huang",
-      "detail": "top 10 hold 69%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 65,
-      "ts": "2026-11-30T22:07:11.911644+00:00",
-      "kind": "scan_kill",
-      "mint": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
-      "name": "YEET",
-      "agent": "scanner",
-      "title": "YEET",
-      "detail": "liq $1.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 64,
-      "ts": "2026-11-30T21:11:04.299362+00:00",
-      "kind": "scan_kill",
-      "mint": "F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump",
-      "name": "Maxcoin",
-      "agent": "scanner",
-      "title": "Maxcoin",
-      "detail": "liq $11.9K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T17:10:49.566135+00:00"
+  "updated_at": "2026-12-08T18:13:32.678715+00:00"
 }

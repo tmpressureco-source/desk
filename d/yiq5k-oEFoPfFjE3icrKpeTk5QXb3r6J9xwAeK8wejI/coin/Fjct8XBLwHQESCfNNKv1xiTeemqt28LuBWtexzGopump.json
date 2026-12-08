@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Fjct8XBLwHQESCfNNKv1xiTeemqt28LuBWtexzGopump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "FreakHouse",
+    "symbol": "FHC",
+    "pool": "88NtKUzYNW1WXg2U9f2Vp7UWPKxgmbdDkmanDsiPbVMo",
     "chain": "solana",
     "creator": "5Q5HX3GNv1SULKgkUHhgnmjCjqmiA3CGv5tLBwKiJHvr",
     "creator_balance_at_migration": 30.3987109102447,
     "migrated_at": "2026-12-08T17:10:33.281711+00:00",
     "first_seen_at": "2026-12-08T17:10:33.281871+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T17:11:14.080909+00:00",
+      "price_usd": 2.527e-07,
+      "volume_m5": 2113.32
+    }
+  ],
   "link": "https://fomo.family/coin?address=Fjct8XBLwHQESCfNNKv1xiTeemqt28LuBWtexzGopump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T17:10:49.568909+00:00"
+  "scan": {
+    "id": 247,
+    "mint": "Fjct8XBLwHQESCfNNKv1xiTeemqt28LuBWtexzGopump",
+    "ts": "2026-12-08T17:11:14.469444+00:00",
+    "liquidity_usd": 279.24,
+    "top10_pct": 9.69376005728175,
+    "h1_change_pct": -82.04,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $279"
+  },
+  "updated_at": "2026-12-08T18:13:32.682431+00:00"
 }
