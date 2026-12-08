@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 257,
+      "ts": "2026-12-08T09:14:56.585251+00:00",
+      "kind": "scan_kill",
+      "mint": "esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump",
+      "name": "Delta 8",
+      "agent": "scanner",
+      "title": "Delta 8",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 256,
       "ts": "2026-12-08T07:10:14.813272+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 57,
-      "ts": "2026-11-30T19:52:01.628525+00:00",
-      "kind": "scan_kill",
-      "mint": "HAdjyZWnL6B1v9JtrUngfZQZ6xWygwVKWrH6Rzi6pump",
-      "name": "lin",
-      "agent": "scanner",
-      "title": "lin",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T09:14:45.050060+00:00"
+  "updated_at": "2026-12-08T10:08:53.087659+00:00"
 }

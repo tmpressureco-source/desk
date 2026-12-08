@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Delta 8",
+    "symbol": "D8",
+    "pool": "7RqbW7xcsPX9CczzB258QRMLfFD9RZpdx1aBsPpBoKur",
     "chain": "solana",
     "creator": "3AJn1rCqeCnscfMkfMy2RYhMSFnR3jGNBUD1JbtPGoyF",
     "creator_balance_at_migration": 63.247655776696,
     "migrated_at": "2026-12-08T09:14:25.490095+00:00",
     "first_seen_at": "2026-12-08T09:14:25.490235+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T09:14:56.046602+00:00",
+      "price_usd": 1.305e-09,
+      "volume_m5": 604.66
+    }
+  ],
   "link": "https://fomo.family/coin?address=esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T09:14:45.051896+00:00"
+  "scan": {
+    "id": 240,
+    "mint": "esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump",
+    "ts": "2026-12-08T09:14:56.584098+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.63258095305666,
+    "h1_change_pct": -99.92,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-08T10:08:53.090042+00:00"
 }
