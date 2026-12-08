@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Infinite Callout Glitch",
+    "symbol": "ICG",
+    "pool": "64K7SG5HxCsJUsiKWPN5SpECunRmPCBU9TG9hd2Ju269",
     "chain": "solana",
     "creator": "7jjnhm2amftv6bxrQFHPTVUWMT1Mh7VMKP6FeoJ2UdDP",
     "creator_balance_at_migration": 0.00012030583020064989,
     "migrated_at": "2026-12-08T16:07:34.792608+00:00",
     "first_seen_at": "2026-12-08T16:07:34.792703+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T16:08:16.491426+00:00",
+      "price_usd": 2.203e-05,
+      "volume_m5": 7427.78
+    }
+  ],
   "link": "https://fomo.family/coin?address=Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T16:08:13.518551+00:00"
+  "scan": {
+    "id": 245,
+    "mint": "Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG",
+    "ts": "2026-12-08T16:08:17.093328+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 48.78341408145566,
+    "h1_change_pct": 589.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 49%"
+  },
+  "updated_at": "2026-12-08T16:22:28.396579+00:00"
 }
