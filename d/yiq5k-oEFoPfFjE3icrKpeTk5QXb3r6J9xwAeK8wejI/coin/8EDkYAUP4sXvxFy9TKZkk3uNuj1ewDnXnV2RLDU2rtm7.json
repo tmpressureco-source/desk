@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8EDkYAUP4sXvxFy9TKZkk3uNuj1ewDnXnV2RLDU2rtm7",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Aegis",
+    "symbol": "Aegis",
+    "pool": "Bc3cHcW9r4Ev1ia1EguFr56ZzdCqx7oSfPToSekpSKhM",
     "chain": "solana",
     "creator": "54imzhGoWFPiXLw1P2cFPZmmLZMoGLY76jbD1WiUftZv",
     "creator_balance_at_migration": 5.0476479364118,
     "migrated_at": "2026-12-08T19:09:09.355754+00:00",
     "first_seen_at": "2026-12-08T19:09:09.355920+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T19:10:35.862874+00:00",
+      "price_usd": 1.943e-05,
+      "volume_m5": 17010.66
+    }
+  ],
   "link": "https://fomo.family/coin?address=8EDkYAUP4sXvxFy9TKZkk3uNuj1ewDnXnV2RLDU2rtm7&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T19:10:32.979802+00:00"
+  "scan": {
+    "id": 250,
+    "mint": "8EDkYAUP4sXvxFy9TKZkk3uNuj1ewDnXnV2RLDU2rtm7",
+    "ts": "2026-12-08T19:10:36.463888+00:00",
+    "liquidity_usd": 9310.99,
+    "top10_pct": 52.2159569117241,
+    "h1_change_pct": -23.82,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $9.3K"
+  },
+  "updated_at": "2026-12-08T20:06:50.605707+00:00"
 }

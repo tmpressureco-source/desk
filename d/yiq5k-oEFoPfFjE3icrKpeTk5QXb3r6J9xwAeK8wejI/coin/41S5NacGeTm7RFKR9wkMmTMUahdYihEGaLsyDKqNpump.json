@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "41S5NacGeTm7RFKR9wkMmTMUahdYihEGaLsyDKqNpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "WIFI",
+    "symbol": "WIFI",
+    "pool": "5kNC1DWEMXJz3oN56V5VA4jPEAgL7d2wASRYR9fvv7zB",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "AvmxM2DYpWPuhYtqbM1tduLqevsgSAkGgT4do3HsV2zt",
+    "creator_balance_at_migration": 3.9931724690211,
     "migrated_at": "2026-12-08T19:10:32.964701+00:00",
     "first_seen_at": "2026-12-08T19:10:32.965264+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T19:10:36.466473+00:00",
+      "price_usd": 3.757e-09,
+      "volume_m5": 15.77
+    }
+  ],
   "link": "https://fomo.family/coin?address=41S5NacGeTm7RFKR9wkMmTMUahdYihEGaLsyDKqNpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T19:10:32.979436+00:00"
+  "scan": {
+    "id": 251,
+    "mint": "41S5NacGeTm7RFKR9wkMmTMUahdYihEGaLsyDKqNpump",
+    "ts": "2026-12-08T19:10:36.856988+00:00",
+    "liquidity_usd": 2.92,
+    "top10_pct": 35.568159703547,
+    "h1_change_pct": -71.06,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $3"
+  },
+  "updated_at": "2026-12-08T20:06:50.605294+00:00"
 }

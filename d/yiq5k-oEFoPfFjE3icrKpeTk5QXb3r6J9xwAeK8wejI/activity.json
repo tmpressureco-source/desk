@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 268,
+      "ts": "2026-12-08T19:10:36.857862+00:00",
+      "kind": "scan_kill",
+      "mint": "41S5NacGeTm7RFKR9wkMmTMUahdYihEGaLsyDKqNpump",
+      "name": "WIFI",
+      "agent": "scanner",
+      "title": "WIFI",
+      "detail": "liq $3",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 267,
+      "ts": "2026-12-08T19:10:36.464682+00:00",
+      "kind": "scan_kill",
+      "mint": "8EDkYAUP4sXvxFy9TKZkk3uNuj1ewDnXnV2RLDU2rtm7",
+      "name": "Aegis",
+      "agent": "scanner",
+      "title": "Aegis",
+      "detail": "liq $9.3K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 266,
       "ts": "2026-12-08T17:11:15.238320+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 68,
-      "ts": "2026-11-30T22:08:13.535671+00:00",
-      "kind": "scan_kill",
-      "mint": "4JzZGQNiY9aVDEhq5LNY3Yzqj3NJejP6tAf8AFNKpump",
-      "name": "Energy Coin",
-      "agent": "scanner",
-      "title": "Energy Coin",
-      "detail": "top 10 hold 45%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 67,
-      "ts": "2026-11-30T22:08:13.443765+00:00",
-      "kind": "scan_kill",
-      "mint": "ASEiKgQtBCrDEFK1U1yAGUGTjNZMv8b2GxUEfzddpump",
-      "name": "PatrickTheRabbit",
-      "agent": "scanner",
-      "title": "PatrickTheRabbit",
-      "detail": "top 10 hold 99%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T19:10:32.977242+00:00"
+  "updated_at": "2026-12-08T20:06:50.602353+00:00"
 }
