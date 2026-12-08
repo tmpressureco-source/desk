@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 255,
+      "ts": "2026-12-08T06:14:29.714054+00:00",
+      "kind": "scan_kill",
+      "mint": "874BqQaJtRceMYKsSpdwBdDwWkhExLo2LW5m1G24pump",
+      "name": "Megan Fox",
+      "agent": "scanner",
+      "title": "Megan Fox",
+      "detail": "top 10 hold 92%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 254,
       "ts": "2026-12-08T06:13:27.224891+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 55,
-      "ts": "2026-11-30T19:13:01.803109+00:00",
-      "kind": "scan_kill",
-      "mint": "EKL7RH8k8pXAWLUAozvKFtMrju7cMsGmsKtK8biBcMx3",
-      "name": "Google | Official Team",
-      "agent": "scanner",
-      "title": "Google | Official Team",
-      "detail": "liq $11.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T06:14:26.553458+00:00"
+  "updated_at": "2026-12-08T06:15:29.095413+00:00"
 }
