@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 248,
+      "ts": "2026-12-08T02:13:30.830350+00:00",
+      "kind": "audit_reject",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK",
+      "agent": "auditor",
+      "title": "Rejected STONK",
+      "detail": "Auditor \u00b7 dev sold / Skipped",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 247,
+      "ts": "2026-12-08T02:13:29.431851+00:00",
+      "kind": "scan_pass",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK",
+      "agent": "scanner",
+      "title": "STONK \u00b7 liq $563.3K \u00b7 \u2192 auditor",
+      "detail": "passed",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 246,
       "ts": "2026-12-07T23:07:40.621330+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 48,
-      "ts": "2026-11-30T18:18:48.692717+00:00",
-      "kind": "scan_kill",
-      "mint": "D9fdwNa9CKdkB66qM5DdCNaHpHWoSDErELzW3oRTpump",
-      "name": "...",
-      "agent": "scanner",
-      "title": "...",
-      "detail": "top 10 hold 87%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 47,
-      "ts": "2026-11-30T18:16:46.074544+00:00",
-      "kind": "scan_kill",
-      "mint": "6oNyWZ2t3vb7yeHyiGVPMJZboH6qSBmiPYc6tNPqpump",
-      "name": "The Big Short",
-      "agent": "scanner",
-      "title": "The Big Short",
-      "detail": "top 10 hold 38%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T02:13:25.441413+00:00"
+  "updated_at": "2026-12-08T02:14:28.006898+00:00"
 }

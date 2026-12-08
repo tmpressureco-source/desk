@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "id": 2,
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "name": "STONK",
+      "symbol": "STONK",
+      "ts": "2026-12-08T02:13:29.434091+00:00",
+      "passed": false,
+      "layersChecked": 3,
+      "reason": "dev sold",
+      "holders": null,
+      "layers": [
+        {
+          "n": 1,
+          "name": "Mint authority",
+          "pass": 1,
+          "value": "Revoked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 2,
+          "name": "Freeze authority",
+          "pass": 1,
+          "value": "Revoked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 3,
+          "name": "Dev wallet",
+          "pass": 0,
+          "value": "dev sold",
+          "source": "rpc",
+          "ms": 114
+        },
+        {
+          "n": 4,
+          "name": "Top 10 holders",
+          "pass": null,
+          "value": "not checked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 5,
+          "name": "Liquidity",
+          "pass": null,
+          "value": "not checked",
+          "source": "rugcheck",
+          "ms": 0
+        },
+        {
+          "n": 6,
+          "name": "Pool age",
+          "pass": null,
+          "value": "not checked",
+          "source": "rpc",
+          "ms": 0
+        },
+        {
+          "n": 7,
+          "name": "Bundled wallets",
+          "pass": null,
+          "value": "not checked",
+          "source": "rugcheck",
+          "ms": 0
+        },
+        {
+          "n": 8,
+          "name": "Delegations",
+          "pass": null,
+          "value": "not checked",
+          "source": "rpc",
+          "ms": 0
+        }
+      ]
+    },
+    {
       "id": 1,
       "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
       "name": "Quantus",
@@ -78,5 +155,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-08T02:13:25.443206+00:00"
+  "updated_at": "2026-12-08T02:14:28.007853+00:00"
 }

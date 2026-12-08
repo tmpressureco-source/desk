@@ -15,10 +15,99 @@
       "ts": "2026-12-08T01:14:45.720614+00:00",
       "price_usd": 0.04924,
       "volume_m5": 11516.82
+    },
+    {
+      "ts": "2026-12-08T02:13:28.533637+00:00",
+      "price_usd": 0.05091,
+      "volume_m5": 11305.92
     }
   ],
   "link": "https://fomo.family/coin?address=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&chainId=1399811149&r=savipww&source=share_link",
-  "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T02:13:25.444987+00:00"
+  "audit": {
+    "id": 2,
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "ts": "2026-12-08T02:13:29.434091+00:00",
+    "passed": 0,
+    "layers_checked": 3,
+    "reason": "dev sold",
+    "holders": null,
+    "layers": [
+      {
+        "n": 1,
+        "name": "Mint authority",
+        "pass": 1,
+        "value": "Revoked",
+        "source": "rpc",
+        "ms": 0
+      },
+      {
+        "n": 2,
+        "name": "Freeze authority",
+        "pass": 1,
+        "value": "Revoked",
+        "source": "rpc",
+        "ms": 0
+      },
+      {
+        "n": 3,
+        "name": "Dev wallet",
+        "pass": 0,
+        "value": "dev sold",
+        "source": "rpc",
+        "ms": 114
+      },
+      {
+        "n": 4,
+        "name": "Top 10 holders",
+        "pass": null,
+        "value": "not checked",
+        "source": "rpc",
+        "ms": 0
+      },
+      {
+        "n": 5,
+        "name": "Liquidity",
+        "pass": null,
+        "value": "not checked",
+        "source": "rugcheck",
+        "ms": 0
+      },
+      {
+        "n": 6,
+        "name": "Pool age",
+        "pass": null,
+        "value": "not checked",
+        "source": "rpc",
+        "ms": 0
+      },
+      {
+        "n": 7,
+        "name": "Bundled wallets",
+        "pass": null,
+        "value": "not checked",
+        "source": "rugcheck",
+        "ms": 0
+      },
+      {
+        "n": 8,
+        "name": "Delegations",
+        "pass": null,
+        "value": "not checked",
+        "source": "rpc",
+        "ms": 0
+      }
+    ]
+  },
+  "scan": {
+    "id": 232,
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "ts": "2026-12-08T02:13:29.430951+00:00",
+    "liquidity_usd": 563250.59,
+    "top10_pct": 21.11748086875513,
+    "h1_change_pct": 3.39,
+    "age_min": 59,
+    "verdict": "pass",
+    "reason": null
+  },
+  "updated_at": "2026-12-08T02:14:28.009466+00:00"
 }
