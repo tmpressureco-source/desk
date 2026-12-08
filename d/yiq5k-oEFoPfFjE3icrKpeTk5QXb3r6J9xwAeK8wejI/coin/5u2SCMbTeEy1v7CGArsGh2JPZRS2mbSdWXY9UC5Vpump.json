@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5u2SCMbTeEy1v7CGArsGh2JPZRS2mbSdWXY9UC5Vpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Beat the Dip  ",
+    "symbol": "$BTD",
+    "pool": "7n1bZnqfHc9skv7PS5EDXxjtWWwRQNrGKr2sj22Fj367",
     "chain": "solana",
     "creator": "7oP87dE7KcdHe5LJXiJ3hA9B2XPHh1XTsEj52Dgq6VUn",
     "creator_balance_at_migration": 0.89814483069615,
     "migrated_at": "2026-12-08T11:08:51.838293+00:00",
     "first_seen_at": "2026-12-08T11:08:51.838442+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T12:11:42.316818+00:00",
+      "price_usd": 3.418e-09,
+      "volume_m5": 4.52
+    }
+  ],
   "link": "https://fomo.family/coin?address=5u2SCMbTeEy1v7CGArsGh2JPZRS2mbSdWXY9UC5Vpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T12:11:34.975595+00:00"
+  "scan": {
+    "id": 241,
+    "mint": "5u2SCMbTeEy1v7CGArsGh2JPZRS2mbSdWXY9UC5Vpump",
+    "ts": "2026-12-08T12:11:42.317319+00:00",
+    "liquidity_usd": 1.66,
+    "top10_pct": null,
+    "h1_change_pct": 759.0,
+    "age_min": 62,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-08T12:12:37.445202+00:00"
 }

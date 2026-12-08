@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 258,
+      "ts": "2026-12-08T12:11:42.317769+00:00",
+      "kind": "scan_kill",
+      "mint": "5u2SCMbTeEy1v7CGArsGh2JPZRS2mbSdWXY9UC5Vpump",
+      "name": "Beat the Dip  ",
+      "agent": "scanner",
+      "title": "Beat the Dip  ",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 257,
       "ts": "2026-12-08T09:14:56.585251+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 58,
-      "ts": "2026-11-30T19:52:01.728879+00:00",
-      "kind": "scan_kill",
-      "mint": "EDMJHTgNHpDUJK4foh5JAN48inxNRtviJgN6ZMhMpump",
-      "name": "\ud83d\udc38 Moon Frog",
-      "agent": "scanner",
-      "title": "\ud83d\udc38 Moon Frog",
-      "detail": "top 10 hold 97%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T12:11:34.973015+00:00"
+  "updated_at": "2026-12-08T12:12:37.443063+00:00"
 }
