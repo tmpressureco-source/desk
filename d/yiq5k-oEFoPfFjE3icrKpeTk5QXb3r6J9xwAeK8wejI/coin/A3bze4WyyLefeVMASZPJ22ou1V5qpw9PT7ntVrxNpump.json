@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "A3bze4WyyLefeVMASZPJ22ou1V5qpw9PT7ntVrxNpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Amorim",
+    "symbol": "AMOR",
+    "pool": "8jYqCmz6WfkYrsjG638ANTHhDXepr47XmUJfqCpimW4B",
     "chain": "solana",
     "creator": "13umYspQUfJjRxLRXMLLJGyKCJj7ZBjkLo7VstU74eNE",
     "creator_balance_at_migration": 57.56547873668955,
     "migrated_at": "2026-12-08T02:14:44.518031+00:00",
     "first_seen_at": "2026-12-08T02:14:44.518202+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T02:15:34.033435+00:00",
+      "price_usd": 1.752e-09,
+      "volume_m5": 155.77
+    }
+  ],
   "link": "https://fomo.family/coin?address=A3bze4WyyLefeVMASZPJ22ou1V5qpw9PT7ntVrxNpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T02:15:30.576666+00:00"
+  "scan": {
+    "id": 235,
+    "mint": "A3bze4WyyLefeVMASZPJ22ou1V5qpw9PT7ntVrxNpump",
+    "ts": "2026-12-08T02:15:34.414169+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 39.36670443849078,
+    "h1_change_pct": -97.39,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 39%"
+  },
+  "updated_at": "2026-12-08T02:50:30.618374+00:00"
 }

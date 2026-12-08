@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Floki Santa",
+    "symbol": "Flokimas",
+    "pool": "NHPBcsPXtqVJ9bapm9U4meaKweX86uryxyaBM1qG3Yp",
     "chain": "solana",
     "creator": "8fzQvFcdrYCMq1fFGXh3ZEqLNu2KNRtQv5D23HbdBnfD",
     "creator_balance_at_migration": 0.1058707391261,
     "migrated_at": "2026-12-08T02:14:20.839970+00:00",
     "first_seen_at": "2026-12-08T02:14:20.840111+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T02:15:33.689247+00:00",
+      "price_usd": 0.0001128,
+      "volume_m5": 5994.6
+    }
+  ],
   "link": "https://fomo.family/coin?address=8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T02:15:30.576891+00:00"
+  "scan": {
+    "id": 234,
+    "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
+    "ts": "2026-12-08T02:15:34.031082+00:00",
+    "liquidity_usd": 20708.47,
+    "top10_pct": 90.72797027465388,
+    "h1_change_pct": 115.0,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $20.7K"
+  },
+  "updated_at": "2026-12-08T02:50:30.618797+00:00"
 }
