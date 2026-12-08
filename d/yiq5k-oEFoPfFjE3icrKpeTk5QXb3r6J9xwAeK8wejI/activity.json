@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 271,
+      "ts": "2026-12-08T21:10:09.774675+00:00",
+      "kind": "scan_kill",
+      "mint": "64QRBR4H9EKLmRRFreuJTqMAyi36uafnSjMVvSR5pump",
+      "name": "The Chosen",
+      "agent": "scanner",
+      "title": "The Chosen",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 270,
       "ts": "2026-12-08T20:07:57.196039+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 71,
-      "ts": "2026-12-01T08:09:33.213621+00:00",
-      "kind": "scan_kill",
-      "mint": "aWFBv8R63rKxiP7tG5cGUAaRpGBVt7ZCa1CvYzYpump",
-      "name": "The Toad Cat",
-      "agent": "scanner",
-      "title": "The Toad Cat",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T21:10:06.601535+00:00"
+  "updated_at": "2026-12-08T21:11:09.231181+00:00"
 }
