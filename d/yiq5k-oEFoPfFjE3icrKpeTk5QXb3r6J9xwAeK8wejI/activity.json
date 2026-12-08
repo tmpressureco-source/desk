@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 270,
+      "ts": "2026-12-08T20:07:57.196039+00:00",
+      "kind": "scan_kill",
+      "mint": "DBEGXsCAXZFn3338RPRY6qthzG6oVM7BEPQFuAATpump",
+      "name": "Starknet",
+      "agent": "scanner",
+      "title": "Starknet",
+      "detail": "liq $9.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 269,
+      "ts": "2026-12-08T20:07:56.814081+00:00",
+      "kind": "scan_kill",
+      "mint": "D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump",
+      "name": "SPURDO",
+      "agent": "scanner",
+      "title": "SPURDO",
+      "detail": "liq $7.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 268,
       "ts": "2026-12-08T19:10:36.857862+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 70,
-      "ts": "2026-12-01T02:08:46.068606+00:00",
-      "kind": "scan_kill",
-      "mint": "6AHLWAeS6UZZ7qVNHDSNimqLLzwBSVvZ4qupecd8pump",
-      "name": "BTC SANTA",
-      "agent": "scanner",
-      "title": "BTC SANTA",
-      "detail": "liq $37",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 69,
-      "ts": "2026-12-01T00:08:31.127767+00:00",
-      "kind": "scan_kill",
-      "mint": "BsBkEUFxcrtNQELaG9WRdf9b3a7cjzQkC8f5rfm4pump",
-      "name": "STARNET",
-      "agent": "scanner",
-      "title": "STARNET",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T20:07:53.681961+00:00"
+  "updated_at": "2026-12-08T20:08:56.122364+00:00"
 }

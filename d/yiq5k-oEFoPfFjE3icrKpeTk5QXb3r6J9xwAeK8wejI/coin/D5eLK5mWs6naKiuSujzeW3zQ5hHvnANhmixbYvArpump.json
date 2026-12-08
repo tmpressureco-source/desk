@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SPURDO",
+    "symbol": "SPURDO",
+    "pool": "2nvQ3im1Ntw5xXZHwj2CcqdMqX4mX2Qkg4oz9d414KV8",
     "chain": "solana",
     "creator": "AKDzuZDMjRKpAP7U41mexrtQ75Fg7Df72LNvvE9wYwcn",
     "creator_balance_at_migration": 2.926061648783773,
     "migrated_at": "2026-12-08T20:06:55.839738+00:00",
     "first_seen_at": "2026-12-08T20:06:55.839829+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T20:07:56.157810+00:00",
+      "price_usd": 1.585e-05,
+      "volume_m5": 38777.67
+    }
+  ],
   "link": "https://fomo.family/coin?address=D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T20:07:53.684220+00:00"
+  "scan": {
+    "id": 252,
+    "mint": "D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump",
+    "ts": "2026-12-08T20:07:56.813528+00:00",
+    "liquidity_usd": 7446.61,
+    "top10_pct": 29.450294980853077,
+    "h1_change_pct": -41.5,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $7.4K"
+  },
+  "updated_at": "2026-12-08T20:08:56.124522+00:00"
 }

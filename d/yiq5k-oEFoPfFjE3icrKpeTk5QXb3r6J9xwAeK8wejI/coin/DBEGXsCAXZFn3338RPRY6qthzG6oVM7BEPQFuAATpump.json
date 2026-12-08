@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DBEGXsCAXZFn3338RPRY6qthzG6oVM7BEPQFuAATpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Starknet",
+    "symbol": "Starknet",
+    "pool": "5STSopPuwqD2HMAGYWYJzx3c2WpFCyoFzSYg3Wsrkd86",
     "chain": "solana",
     "creator": "F716h22hDpQR1RMK3SrA4HKEew2KtaYb9VMKhaUP3XEE",
     "creator_balance_at_migration": 11.1352050080283,
     "migrated_at": "2026-12-08T20:07:04.862088+00:00",
     "first_seen_at": "2026-12-08T20:07:04.862206+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T20:07:56.814535+00:00",
+      "price_usd": 2.611e-05,
+      "volume_m5": 411.66
+    }
+  ],
   "link": "https://fomo.family/coin?address=DBEGXsCAXZFn3338RPRY6qthzG6oVM7BEPQFuAATpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T20:07:53.683968+00:00"
+  "scan": {
+    "id": 253,
+    "mint": "DBEGXsCAXZFn3338RPRY6qthzG6oVM7BEPQFuAATpump",
+    "ts": "2026-12-08T20:07:57.195098+00:00",
+    "liquidity_usd": 9444.07,
+    "top10_pct": 39.416325144518304,
+    "h1_change_pct": 3.41,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.4K"
+  },
+  "updated_at": "2026-12-08T20:08:56.124295+00:00"
 }
