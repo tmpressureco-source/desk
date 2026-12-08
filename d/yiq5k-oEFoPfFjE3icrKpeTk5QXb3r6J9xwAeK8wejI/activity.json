@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 261,
+      "ts": "2026-12-08T16:07:14.290560+00:00",
+      "kind": "scan_kill",
+      "mint": "HN7hC9MZqjnXPK6SmDzgLNVSpY5AMQYLU2vLAPvzpump",
+      "name": "PRABU",
+      "agent": "scanner",
+      "title": "PRABU",
+      "detail": "liq $11",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 260,
       "ts": "2026-12-08T16:03:03.113880+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 61,
-      "ts": "2026-11-30T21:07:24.297806+00:00",
-      "kind": "scan_kill",
-      "mint": "GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump",
-      "name": "Luna",
-      "agent": "scanner",
-      "title": "Luna",
-      "detail": "top 10 hold 27%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T16:07:10.999321+00:00"
+  "updated_at": "2026-12-08T16:08:13.516209+00:00"
 }
