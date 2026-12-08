@@ -1,18 +1,24 @@
 {
   "coin": {
     "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "STONK",
+    "symbol": "STONK",
+    "pool": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
     "chain": "solana",
     "creator": "5CEbueQnq1Ym2uSSx2xXds3jQAqT1BDnkA59RZobSPAG",
     "creator_balance_at_migration": 0.0040489634126381875,
     "migrated_at": "2026-12-08T01:14:26.629585+00:00",
     "first_seen_at": "2026-12-08T01:14:26.629742+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T01:14:45.720614+00:00",
+      "price_usd": 0.04924,
+      "volume_m5": 11516.82
+    }
+  ],
   "link": "https://fomo.family/coin?address=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
   "scan": null,
-  "updated_at": "2026-12-08T01:14:42.981417+00:00"
+  "updated_at": "2026-12-08T01:16:10.730318+00:00"
 }
