@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BDgUPLFktrxgQLMeDiynj85whJXQZUZjnoebyVrKpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "JUMP COIN",
+    "symbol": "JUMP",
+    "pool": "2nz5j9E967WvoqMyTffnz1vSy72sR92v2uTAQboNVT1S",
     "chain": "solana",
     "creator": "5HgTCDSRskjHyZ8uxca7zgTe2tXmEEewME7njSyn9u9",
     "creator_balance_at_migration": 14.35711224697185,
     "migrated_at": "2026-12-08T16:08:46.194202+00:00",
     "first_seen_at": "2026-12-08T16:08:46.194315+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-08T17:03:14.318204+00:00",
+      "price_usd": 6.193e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=BDgUPLFktrxgQLMeDiynj85whJXQZUZjnoebyVrKpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-08T17:03:09.769555+00:00"
+  "scan": {
+    "id": 246,
+    "mint": "BDgUPLFktrxgQLMeDiynj85whJXQZUZjnoebyVrKpump",
+    "ts": "2026-12-08T17:03:14.913187+00:00",
+    "liquidity_usd": 2.33,
+    "top10_pct": 6.0050603436278,
+    "h1_change_pct": -98.83,
+    "age_min": 54,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-08T17:04:13.688175+00:00"
 }
