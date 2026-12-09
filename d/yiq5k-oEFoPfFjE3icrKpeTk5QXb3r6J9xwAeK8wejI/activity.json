@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 273,
+      "ts": "2026-12-08T23:12:12.673043+00:00",
+      "kind": "scan_kill",
+      "mint": "4CBQTA2RhpDV1A2mHHH91BG3TfAQ2QwYqTSPaf8Zpump",
+      "name": "MillerVerse",
+      "agent": "scanner",
+      "title": "MillerVerse",
+      "detail": "top 10 hold 86%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 272,
       "ts": "2026-12-08T21:12:15.249949+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 73,
-      "ts": "2026-12-01T18:06:20.633430+00:00",
-      "kind": "scan_kill",
-      "mint": "Dh64FDPbCww6m9j5QPBKcBFAA32o8okJM1zLrngipump",
-      "name": "PHANTOMIE ",
-      "agent": "scanner",
-      "title": "PHANTOMIE ",
-      "detail": "liq $8",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-08T23:12:09.485476+00:00"
+  "updated_at": "2026-12-09T00:04:36.868269+00:00"
 }
