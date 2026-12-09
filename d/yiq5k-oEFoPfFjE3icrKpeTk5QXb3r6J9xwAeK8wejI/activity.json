@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 295,
+      "ts": "2026-12-09T21:13:05.625951+00:00",
+      "kind": "scan_kill",
+      "mint": "2AduecBUvtdRam34AdLskgUyf1VCSFfWYpcX4BL9pump",
+      "name": "Sonic 4: Speed Rush",
+      "agent": "scanner",
+      "title": "Sonic 4: Speed Rush",
+      "detail": "top 10 hold 83%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 294,
       "ts": "2026-12-09T19:12:18.749409+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 95,
-      "ts": "2026-12-02T16:11:37.611314+00:00",
-      "kind": "scan_kill",
-      "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
-      "name": "Blackout",
-      "agent": "scanner",
-      "title": "Blackout",
-      "detail": "top 10 hold 73%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T21:13:01.381853+00:00"
+  "updated_at": "2026-12-09T22:11:08.576226+00:00"
 }

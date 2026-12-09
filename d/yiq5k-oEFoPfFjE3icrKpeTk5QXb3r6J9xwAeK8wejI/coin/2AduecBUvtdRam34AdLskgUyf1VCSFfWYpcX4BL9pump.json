@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2AduecBUvtdRam34AdLskgUyf1VCSFfWYpcX4BL9pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Sonic 4: Speed Rush",
+    "symbol": "SONIC4",
+    "pool": "3jXtfihXbJRSPGuJiXP6KPHPDsxyQ6tygDVyKunz686M",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "jiTTLph4Sn1TMkFCpu9zATnyT6S5zkwhnbQ1aNeEfA9",
+    "creator_balance_at_migration": 13.405630964975865,
     "migrated_at": "2026-12-09T21:13:01.361647+00:00",
     "first_seen_at": "2026-12-09T21:13:01.362569+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-09T21:13:04.970829+00:00",
+      "price_usd": 2.04e-05,
+      "volume_m5": 11847.09
+    }
+  ],
   "link": "https://fomo.family/coin?address=2AduecBUvtdRam34AdLskgUyf1VCSFfWYpcX4BL9pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-09T21:13:01.384186+00:00"
+  "scan": {
+    "id": 277,
+    "mint": "2AduecBUvtdRam34AdLskgUyf1VCSFfWYpcX4BL9pump",
+    "ts": "2026-12-09T21:13:05.624914+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 82.98869620133134,
+    "h1_change_pct": 505.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 83%"
+  },
+  "updated_at": "2026-12-09T22:11:08.579218+00:00"
 }
