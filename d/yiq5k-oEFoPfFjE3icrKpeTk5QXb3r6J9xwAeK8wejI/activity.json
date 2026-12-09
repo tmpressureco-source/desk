@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 282,
+      "ts": "2026-12-09T07:10:20.070794+00:00",
+      "kind": "scan_kill",
+      "mint": "4aaYxPzz1BxEbWdaVdudGLyjxECo58btUCDPyjnCpump",
+      "name": "this the one retterbomb",
+      "agent": "scanner",
+      "title": "this the one retterbomb",
+      "detail": "liq $13",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 281,
       "ts": "2026-12-09T07:10:16.622459+00:00",
       "kind": "system",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 82,
-      "ts": "2026-12-02T06:09:43.969450+00:00",
-      "kind": "scan_kill",
-      "mint": "5gCboejDjSdfXcPQrwReUPw8vFmqWxyPtQZLHZ2npump",
-      "name": "JEWBACCA",
-      "agent": "scanner",
-      "title": "JEWBACCA",
-      "detail": "liq $4.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T07:10:16.689060+00:00"
+  "updated_at": "2026-12-09T07:11:19.087340+00:00"
 }

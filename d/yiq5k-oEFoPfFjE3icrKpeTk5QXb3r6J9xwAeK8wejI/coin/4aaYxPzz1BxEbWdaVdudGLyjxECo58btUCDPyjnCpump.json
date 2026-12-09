@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4aaYxPzz1BxEbWdaVdudGLyjxECo58btUCDPyjnCpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "this the one retterbomb",
+    "symbol": "retterbomb",
+    "pool": "33PoVQn6KgTEXhBd1WpTzpGy2mJqgsyTYobdwEZky9s6",
     "chain": "solana",
     "creator": "AzuCjJ6FdsKnSq5s6RxvFxTfRi8mNei97RDkG4UCzE76",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-09T06:12:24.138229+00:00",
     "first_seen_at": "2026-12-09T06:12:24.140431+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-09T07:10:19.553242+00:00",
+      "price_usd": 3.968e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=4aaYxPzz1BxEbWdaVdudGLyjxECo58btUCDPyjnCpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-09T07:10:16.690605+00:00"
+  "scan": {
+    "id": 264,
+    "mint": "4aaYxPzz1BxEbWdaVdudGLyjxECo58btUCDPyjnCpump",
+    "ts": "2026-12-09T07:10:20.069246+00:00",
+    "liquidity_usd": 13.43,
+    "top10_pct": 12.6468304429802,
+    "h1_change_pct": -98.53,
+    "age_min": 57,
+    "verdict": "kill",
+    "reason": "liq $13"
+  },
+  "updated_at": "2026-12-09T07:11:19.088904+00:00"
 }
