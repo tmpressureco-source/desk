@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 283,
+      "ts": "2026-12-09T08:08:58.418512+00:00",
+      "kind": "scan_kill",
+      "mint": "3vdJoBtgxYz7DKT7C3jpUZkTYVUCiEXFxX5LQzBdpump",
+      "name": "Google",
+      "agent": "scanner",
+      "title": "Google",
+      "detail": "liq $9.8K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 282,
       "ts": "2026-12-09T07:10:20.070794+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 83,
-      "ts": "2026-12-02T06:09:44.068783+00:00",
-      "kind": "scan_kill",
-      "mint": "8as2hzdBWLFYhkuB7VE25hdVsqj9pgu66bpwQLd4pump",
-      "name": "BullCoin",
-      "agent": "scanner",
-      "title": "BullCoin",
-      "detail": "liq $7",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T08:08:52.659953+00:00"
+  "updated_at": "2026-12-09T09:13:53.493425+00:00"
 }
