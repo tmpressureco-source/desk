@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 274,
+      "ts": "2026-12-09T01:13:07.882025+00:00",
+      "kind": "scan_kill",
+      "mint": "5KfV6eZ7AkCfyVWThh6PZPkeYjJg9cxMBJugnTKAcUyQ",
+      "name": "Cepsey",
+      "agent": "scanner",
+      "title": "Cepsey",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 273,
       "ts": "2026-12-08T23:12:12.673043+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 74,
-      "ts": "2026-12-01T18:07:22.155647+00:00",
-      "kind": "scan_kill",
-      "mint": "EbVQhVnXPBytWmov93kCW4XDQQiK1AjbFv7Z1uFQpump",
-      "name": "BetOnBlack",
-      "agent": "scanner",
-      "title": "BetOnBlack",
-      "detail": "top 10 hold 90%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T00:07:44.095698+00:00"
+  "updated_at": "2026-12-09T01:14:00.708282+00:00"
 }

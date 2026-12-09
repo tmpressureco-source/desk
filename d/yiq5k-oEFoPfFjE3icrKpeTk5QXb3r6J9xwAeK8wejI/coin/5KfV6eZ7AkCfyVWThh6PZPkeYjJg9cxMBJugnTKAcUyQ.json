@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "5KfV6eZ7AkCfyVWThh6PZPkeYjJg9cxMBJugnTKAcUyQ",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Cepsey",
+    "symbol": "Cepsey",
+    "pool": "EvTRYZ7ku86uUtPgsiemZ1F7piZoHeuFyJJbesZd76q6",
     "chain": "solana",
     "creator": "zF3nnC1hmWPPjg4rXkR7LzqWyHo4gvfKVr9nwZZF8h8",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=5KfV6eZ7AkCfyVWThh6PZPkeYjJg9cxMBJugnTKAcUyQ&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-09T00:07:44.097424+00:00"
+  "scan": {
+    "id": 257,
+    "mint": "5KfV6eZ7AkCfyVWThh6PZPkeYjJg9cxMBJugnTKAcUyQ",
+    "ts": "2026-12-09T01:13:07.880765+00:00",
+    "liquidity_usd": null,
+    "top10_pct": null,
+    "h1_change_pct": null,
+    "age_min": 66,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-09T01:14:00.710469+00:00"
 }
