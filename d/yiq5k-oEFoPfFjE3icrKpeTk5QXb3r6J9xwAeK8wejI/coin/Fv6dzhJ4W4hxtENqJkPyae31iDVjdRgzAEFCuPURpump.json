@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Fv6dzhJ4W4hxtENqJkPyae31iDVjdRgzAEFCuPURpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "titsbuttasscoin",
+    "symbol": "titsbuttass",
+    "pool": "6diMpEdGmuDnRcv2g95pc88TeuLTLaGm8GvftzCd3Bny",
     "chain": "solana",
     "creator": "3xPStgeR3xBrueBj74FkLKqi6vZgC4s3Qi9qbe9AVLyj",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-09T16:07:45.418922+00:00",
     "first_seen_at": "2026-12-09T16:07:45.419064+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-09T16:08:11.475698+00:00",
+      "price_usd": 2.321e-05,
+      "volume_m5": 66809.87
+    }
+  ],
   "link": "https://fomo.family/coin?address=Fv6dzhJ4W4hxtENqJkPyae31iDVjdRgzAEFCuPURpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-09T16:07:59.303962+00:00"
+  "scan": {
+    "id": 272,
+    "mint": "Fv6dzhJ4W4hxtENqJkPyae31iDVjdRgzAEFCuPURpump",
+    "ts": "2026-12-09T16:08:12.144453+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 48.63943856309881,
+    "h1_change_pct": 729.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 49%"
+  },
+  "updated_at": "2026-12-09T16:09:02.564113+00:00"
 }
