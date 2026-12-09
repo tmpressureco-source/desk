@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "ZJ1bHt2Les94tAYccFpsL61W9dJgACXfkLK6aojpump",
+    "name": "SpaceX",
+    "symbol": "SpaceX",
+    "pool": "216PtNNHPSHTZnCYeVsVg9gRYzRZujGtrnRjZWAwUuLS",
+    "chain": "solana",
+    "creator": "5Lc9QpEx21BkmJ2ec6P9bm7FokSQp4r55pLwrz62F634",
+    "creator_balance_at_migration": 24.696856774506646,
+    "migrated_at": "2026-12-09T16:07:08.640746+00:00",
+    "first_seen_at": "2026-12-09T16:07:08.640942+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-09T16:07:11.046516+00:00",
+      "price_usd": 2.047e-05,
+      "volume_m5": 1360.85
+    }
+  ],
+  "link": "https://fomo.family/coin?address=ZJ1bHt2Les94tAYccFpsL61W9dJgACXfkLK6aojpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 271,
+    "mint": "ZJ1bHt2Les94tAYccFpsL61W9dJgACXfkLK6aojpump",
+    "ts": "2026-12-09T16:07:11.389121+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 89.89455730949628,
+    "h1_change_pct": 560.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 90%"
+  },
+  "updated_at": "2026-12-09T16:07:59.304216+00:00"
+}

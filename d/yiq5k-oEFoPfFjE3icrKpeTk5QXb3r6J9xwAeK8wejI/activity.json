@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 289,
+      "ts": "2026-12-09T16:07:11.390209+00:00",
+      "kind": "scan_kill",
+      "mint": "ZJ1bHt2Les94tAYccFpsL61W9dJgACXfkLK6aojpump",
+      "name": "SpaceX",
+      "agent": "scanner",
+      "title": "SpaceX",
+      "detail": "top 10 hold 90%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 288,
       "ts": "2026-12-09T14:09:33.614292+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 89,
-      "ts": "2026-12-02T12:06:14.702167+00:00",
-      "kind": "scan_kill",
-      "mint": "EncX8Bmm2j3xy7hmayNY8DPGXS7zqUDRrF2qtazrpump",
-      "name": "ULTRAPAID",
-      "agent": "scanner",
-      "title": "ULTRAPAID",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T16:06:56.303226+00:00"
+  "updated_at": "2026-12-09T16:07:59.301965+00:00"
 }
