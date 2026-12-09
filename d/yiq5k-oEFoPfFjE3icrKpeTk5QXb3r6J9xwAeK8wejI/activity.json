@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 288,
+      "ts": "2026-12-09T14:09:33.614292+00:00",
+      "kind": "scan_kill",
+      "mint": "9HjHpR4RPkqfTK5APpREaVb22rHV49vyQz6YEsiVpump",
+      "name": "Memes Into Money",
+      "agent": "scanner",
+      "title": "Memes Into Money",
+      "detail": "liq $14.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 287,
       "ts": "2026-12-09T13:13:58.831176+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 88,
-      "ts": "2026-12-02T12:06:14.639439+00:00",
-      "kind": "scan_kill",
-      "mint": "64B5QmiHeKN3VZEFqTZ1UvLy2eej1rDXRdBVhczupump",
-      "name": "Warren Currency",
-      "agent": "scanner",
-      "title": "Warren Currency",
-      "detail": "liq $11.7K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T14:09:29.933914+00:00"
+  "updated_at": "2026-12-09T14:10:32.899798+00:00"
 }
