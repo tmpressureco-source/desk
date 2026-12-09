@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 280,
+      "ts": "2026-12-09T06:10:57.442806+00:00",
+      "kind": "scan_kill",
+      "mint": "YgwiqE6QSChaTfWm5P86iFqxCbwrYEaWZfk1buepump",
+      "name": "Commander Sosa",
+      "agent": "scanner",
+      "title": "Commander Sosa",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 279,
+      "ts": "2026-12-09T06:10:57.090517+00:00",
+      "kind": "scan_kill",
+      "mint": "dtcMk1SsYLHQHBpNCDQMuiSottznPoS3R3ABGBrpump",
+      "name": "UNITED GOLD RESERVE",
+      "agent": "scanner",
+      "title": "UNITED GOLD RESERVE",
+      "detail": "+2944821% in 1h",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 278,
       "ts": "2026-12-09T05:11:48.434736+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 80,
-      "ts": "2026-12-02T00:12:57.351094+00:00",
-      "kind": "scan_kill",
-      "mint": "sN1ZGMQ7agfZQzXLTMpzss9KoEYCrwHML4UjxWjpump",
-      "name": "Buffett",
-      "agent": "scanner",
-      "title": "Buffett",
-      "detail": "liq $37",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 79,
-      "ts": "2026-12-01T23:15:10.195585+00:00",
-      "kind": "scan_kill",
-      "mint": "3khKbKfpQEpyfFXw2Vws3PyjekHXvTJDEeu6gooupump",
-      "name": "OTTERPRENEUR",
-      "agent": "scanner",
-      "title": "OTTERPRENEUR",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T06:10:40.646021+00:00"
+  "updated_at": "2026-12-09T06:11:43.069756+00:00"
 }

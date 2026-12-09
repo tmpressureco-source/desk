@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "YgwiqE6QSChaTfWm5P86iFqxCbwrYEaWZfk1buepump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Commander Sosa",
+    "symbol": "COSA",
+    "pool": "DCaRWLrP2UYnwWMDjbB2hysr1QgZwDzGdUHQw3mAtMMv",
     "chain": "solana",
     "creator": "6Z1VtzokT47ZhkP2sp8rcuEqE6KAH3GUgPFPeAWp3kmX",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-09T05:12:03.191540+00:00",
     "first_seen_at": "2026-12-09T05:12:03.191652+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-09T06:10:57.091811+00:00",
+      "price_usd": 2.055e-09,
+      "volume_m5": 0.17
+    }
+  ],
   "link": "https://fomo.family/coin?address=YgwiqE6QSChaTfWm5P86iFqxCbwrYEaWZfk1buepump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-09T06:10:40.648538+00:00"
+  "scan": {
+    "id": 263,
+    "mint": "YgwiqE6QSChaTfWm5P86iFqxCbwrYEaWZfk1buepump",
+    "ts": "2026-12-09T06:10:57.441757+00:00",
+    "liquidity_usd": 2.35,
+    "top10_pct": 73.72665316368305,
+    "h1_change_pct": -87.37,
+    "age_min": 58,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-09T06:11:43.071810+00:00"
 }

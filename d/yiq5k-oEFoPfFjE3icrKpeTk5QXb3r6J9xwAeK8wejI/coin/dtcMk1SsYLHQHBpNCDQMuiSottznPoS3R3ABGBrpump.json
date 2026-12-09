@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "dtcMk1SsYLHQHBpNCDQMuiSottznPoS3R3ABGBrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "UNITED GOLD RESERVE",
+    "symbol": "AU79",
+    "pool": "BBnUJ2jngcbE3KVsNCW7NXWBFTMQvC59DesLvTtH5TRi",
     "chain": "solana",
     "creator": "3s2HtGp5j4Z87iiywjgseoDcQZjwE4MXKnCY9sQAtr4z",
     "creator_balance_at_migration": 99.86902172423326,
     "migrated_at": "2026-12-09T05:11:26.736026+00:00",
     "first_seen_at": "2026-12-09T05:11:26.736154+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-09T06:10:56.386448+00:00",
+      "price_usd": 0.7273,
+      "volume_m5": 2146.9
+    }
+  ],
   "link": "https://fomo.family/coin?address=dtcMk1SsYLHQHBpNCDQMuiSottznPoS3R3ABGBrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-09T06:10:40.648825+00:00"
+  "scan": {
+    "id": 262,
+    "mint": "dtcMk1SsYLHQHBpNCDQMuiSottznPoS3R3ABGBrpump",
+    "ts": "2026-12-09T06:10:57.089087+00:00",
+    "liquidity_usd": 1746563.31,
+    "top10_pct": 0.44268256905566233,
+    "h1_change_pct": 2944821.0,
+    "age_min": 59,
+    "verdict": "kill",
+    "reason": "+2944821% in 1h"
+  },
+  "updated_at": "2026-12-09T06:11:43.072090+00:00"
 }
