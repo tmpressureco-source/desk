@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Qeys",
+    "symbol": "QEYS",
+    "pool": "GF2hzB5a5npvEruWyNxd47Dr6obUXAAXEvugt5gbxrZ9",
     "chain": "solana",
     "creator": "D129K96WtcuRMn41TUY2g46TKVfypMLLx5zxcXhUXNZR",
     "creator_balance_at_migration": 1.000000349319186e-13,
     "migrated_at": "2026-12-09T18:12:44.272908+00:00",
     "first_seen_at": "2026-12-09T18:12:44.273023+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-09T19:12:18.064193+00:00",
+      "price_usd": 4.626e-06,
+      "volume_m5": 333.67
+    }
+  ],
   "link": "https://fomo.family/coin?address=4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-09T19:12:15.008598+00:00"
+  "scan": {
+    "id": 276,
+    "mint": "4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump",
+    "ts": "2026-12-09T19:12:18.747708+00:00",
+    "liquidity_usd": 3408.23,
+    "top10_pct": 37.062441265355254,
+    "h1_change_pct": -84.24,
+    "age_min": 59,
+    "verdict": "kill",
+    "reason": "liq $3.4K"
+  },
+  "updated_at": "2026-12-09T19:13:17.997978+00:00"
 }
