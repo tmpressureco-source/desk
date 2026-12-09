@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 278,
+      "ts": "2026-12-09T05:11:48.434736+00:00",
+      "kind": "scan_kill",
+      "mint": "Brxsmf3bDtuxntpezdXmKfRA8rmjr9SD9BBrgH3hpump",
+      "name": "IGGY",
+      "agent": "scanner",
+      "title": "IGGY",
+      "detail": "liq $7",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 277,
       "ts": "2026-12-09T05:09:29.153277+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 78,
-      "ts": "2026-12-01T22:04:52.642058+00:00",
-      "kind": "scan_kill",
-      "mint": "GfEFiay4om4qKwbpNWyhj1cUJTRmLX3tkyWbkLADpump",
-      "name": "Space Inu",
-      "agent": "scanner",
-      "title": "Space Inu",
-      "detail": "liq $12.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T05:11:30.578354+00:00"
+  "updated_at": "2026-12-09T06:10:40.646021+00:00"
 }
