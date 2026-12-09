@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HBHEhWfNzUqFRb1MkcvzMQNST1Lw4xcVePDUB8qmpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Lean Compiler",
+    "symbol": "LEAN",
+    "pool": "AE8toVSfS1cf7MGSmm2rpZLDswgMVLBaXTYwCAoUSabc",
     "chain": "solana",
     "creator": "8uVyJTCGwWJeVkQEAsfpvu2PBKTdaPMoiS8dzbmfe6gG",
     "creator_balance_at_migration": 17.40956439052905,
     "migrated_at": "2026-12-09T10:09:52.127344+00:00",
     "first_seen_at": "2026-12-09T10:09:52.127501+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-09T10:12:53.358326+00:00",
+      "price_usd": 9.394e-08,
+      "volume_m5": 1715.83
+    }
+  ],
   "link": "https://fomo.family/coin?address=HBHEhWfNzUqFRb1MkcvzMQNST1Lw4xcVePDUB8qmpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-09T10:12:33.939275+00:00"
+  "scan": {
+    "id": 266,
+    "mint": "HBHEhWfNzUqFRb1MkcvzMQNST1Lw4xcVePDUB8qmpump",
+    "ts": "2026-12-09T10:12:54.096852+00:00",
+    "liquidity_usd": 124.61,
+    "top10_pct": 65.1249065728372,
+    "h1_change_pct": -89.41,
+    "age_min": 3,
+    "verdict": "kill",
+    "reason": "liq $125"
+  },
+  "updated_at": "2026-12-09T11:13:13.802515+00:00"
 }
