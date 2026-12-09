@@ -1,18 +1,24 @@
 {
   "coin": {
     "mint": "7M9uomawQtnTJK8MvsjkN4C41ZQRA7pRwUDucUKxpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "FIGHT",
+    "symbol": "FIGHT",
+    "pool": "7UuDV18fLHKkvwVutGhb995WTXAHgjtH8xjWF5r1wm1o",
     "chain": "solana",
     "creator": "D3BwUNCaVk9yKP1NB3ckkBSQG6nNC1iWrjmSW1KQpzhF",
     "creator_balance_at_migration": 11.137280998224277,
     "migrated_at": "2026-12-09T03:12:35.694810+00:00",
     "first_seen_at": "2026-12-09T03:12:35.694942+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-09T04:11:01.248822+00:00",
+      "price_usd": 1.189e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=7M9uomawQtnTJK8MvsjkN4C41ZQRA7pRwUDucUKxpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
   "scan": null,
-  "updated_at": "2026-12-09T03:12:44.678932+00:00"
+  "updated_at": "2026-12-09T04:11:28.727212+00:00"
 }
