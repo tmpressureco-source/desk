@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 292,
+      "ts": "2026-12-09T16:12:15.347805+00:00",
+      "kind": "scan_kill",
+      "mint": "6FqJJjigycr31s51ohFhkjYxeWUXWWTErS77SYkHpump",
+      "name": "JUMP COIN",
+      "agent": "scanner",
+      "title": "JUMP COIN",
+      "detail": "liq $10",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 291,
       "ts": "2026-12-09T16:10:12.705134+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 92,
-      "ts": "2026-12-02T15:14:30.138462+00:00",
-      "kind": "scan_kill",
-      "mint": "CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump",
-      "name": "Charity",
-      "agent": "scanner",
-      "title": "Charity",
-      "detail": "liq $12.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-09T16:12:12.172170+00:00"
+  "updated_at": "2026-12-09T17:10:17.792370+00:00"
 }
