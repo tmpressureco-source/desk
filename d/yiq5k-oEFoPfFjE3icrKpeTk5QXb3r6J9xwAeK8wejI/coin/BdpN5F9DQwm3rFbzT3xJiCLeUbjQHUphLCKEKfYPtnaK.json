@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ZetaChain",
+    "symbol": "ZETA",
+    "pool": "6MmYRtZ7izVMYthpeJwvABfxxkAeJMiq3jZhyS2hwKsT",
     "chain": "solana",
     "creator": "ByZGNgCjJb8dY9sUGurEH7F1Jhyd8pQciqyA8pz7c6rC",
     "creator_balance_at_migration": 5.717346247230068,
     "migrated_at": "2026-12-10T16:10:28.362837+00:00",
     "first_seen_at": "2026-12-10T16:10:28.362979+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T16:10:37.073895+00:00",
+      "price_usd": 0.0327,
+      "volume_m5": 12885.5
+    }
+  ],
   "link": "https://fomo.family/coin?address=BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T16:10:34.618559+00:00"
+  "scan": {
+    "id": 295,
+    "mint": "BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK",
+    "ts": "2026-12-10T16:10:37.406668+00:00",
+    "liquidity_usd": 100068.7,
+    "top10_pct": 75.71803053628226,
+    "h1_change_pct": -0.07,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 76%"
+  },
+  "updated_at": "2026-12-10T16:11:36.998033+00:00"
 }
