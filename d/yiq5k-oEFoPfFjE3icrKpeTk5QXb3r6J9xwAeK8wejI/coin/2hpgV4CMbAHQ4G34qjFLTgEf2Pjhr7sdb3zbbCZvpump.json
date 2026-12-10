@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2hpgV4CMbAHQ4G34qjFLTgEf2Pjhr7sdb3zbbCZvpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Real Prince",
+    "symbol": "Neymar",
+    "pool": "7BL843Wrhrx6UcGpQzLYC6pFJ7AWBhL86suD8jNC8XFu",
     "chain": "solana",
     "creator": "7tHctKswRWmkfrzxWTCn9a3GiGgQA2ACNuMdRW7CAbTW",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-10T17:12:03.921254+00:00",
     "first_seen_at": "2026-12-10T17:12:03.921395+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T17:23:42.911564+00:00",
+      "price_usd": 2.409e-08,
+      "volume_m5": 0.27
+    }
+  ],
   "link": "https://fomo.family/coin?address=2hpgV4CMbAHQ4G34qjFLTgEf2Pjhr7sdb3zbbCZvpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T17:23:39.152203+00:00"
+  "scan": {
+    "id": 298,
+    "mint": "2hpgV4CMbAHQ4G34qjFLTgEf2Pjhr7sdb3zbbCZvpump",
+    "ts": "2026-12-10T17:23:43.666265+00:00",
+    "liquidity_usd": 62.1,
+    "top10_pct": 45.2556838526886,
+    "h1_change_pct": -96.4,
+    "age_min": 11,
+    "verdict": "kill",
+    "reason": "liq $62"
+  },
+  "updated_at": "2026-12-10T18:10:36.873520+00:00"
 }

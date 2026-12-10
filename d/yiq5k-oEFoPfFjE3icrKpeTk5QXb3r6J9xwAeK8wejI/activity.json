@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 316,
+      "ts": "2026-12-10T17:23:43.667015+00:00",
+      "kind": "scan_kill",
+      "mint": "2hpgV4CMbAHQ4G34qjFLTgEf2Pjhr7sdb3zbbCZvpump",
+      "name": "The Real Prince",
+      "agent": "scanner",
+      "title": "The Real Prince",
+      "detail": "liq $62",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 315,
       "ts": "2026-12-10T16:14:49.019974+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 116,
-      "ts": "2026-12-03T02:07:20.394717+00:00",
-      "kind": "scan_kill",
-      "mint": "GPUqGmkxHkzT11KRM2nYx51A8C1ifDKFyGFDyKU3pump",
-      "name": "trench life",
-      "agent": "scanner",
-      "title": "trench life",
-      "detail": "liq $5",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T17:23:39.149687+00:00"
+  "updated_at": "2026-12-10T18:10:36.869534+00:00"
 }
