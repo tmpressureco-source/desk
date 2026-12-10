@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "8afa87B7u4QaL2JonAoGHNNe8RB28QMkEd92F3kwpump",
+    "name": "TwoStrangers",
+    "symbol": "TWO",
+    "pool": "4kkmT5Fzhqg8rEoua9KsqqB7xmuovhFDdnYm8R7HKBzn",
+    "chain": "solana",
+    "creator": "2n8mdtZMonSkiu4xCArjinCVg2o6wibvAciNoJH4Kx6i",
+    "creator_balance_at_migration": 11.0866569854452,
+    "migrated_at": "2026-12-10T09:08:08.875165+00:00",
+    "first_seen_at": "2026-12-10T09:08:08.875261+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-10T09:08:43.362685+00:00",
+      "price_usd": 2.65e-05,
+      "volume_m5": 272.06
+    }
+  ],
+  "link": "https://fomo.family/coin?address=8afa87B7u4QaL2JonAoGHNNe8RB28QMkEd92F3kwpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 280,
+    "mint": "8afa87B7u4QaL2JonAoGHNNe8RB28QMkEd92F3kwpump",
+    "ts": "2026-12-10T09:08:43.885848+00:00",
+    "liquidity_usd": 9498.69,
+    "top10_pct": 49.18326247247487,
+    "h1_change_pct": 0.83,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.5K"
+  },
+  "updated_at": "2026-12-10T09:08:53.195669+00:00"
+}

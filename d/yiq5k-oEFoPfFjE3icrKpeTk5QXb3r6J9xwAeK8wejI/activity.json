@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 298,
+      "ts": "2026-12-10T09:08:43.886571+00:00",
+      "kind": "scan_kill",
+      "mint": "8afa87B7u4QaL2JonAoGHNNe8RB28QMkEd92F3kwpump",
+      "name": "TwoStrangers",
+      "agent": "scanner",
+      "title": "TwoStrangers",
+      "detail": "liq $9.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 297,
       "ts": "2026-12-10T09:07:17.477994+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 98,
-      "ts": "2026-12-02T16:13:42.630935+00:00",
-      "kind": "scan_kill",
-      "mint": "44auxKNMVzMeSHVUPyS7W7eBMUp7xHUqjyzwveX1pump",
-      "name": "Speedy 1s",
-      "agent": "scanner",
-      "title": "Speedy 1s",
-      "detail": "+1281% in 1h",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T09:07:50.677810+00:00"
+  "updated_at": "2026-12-10T09:08:53.193121+00:00"
 }
