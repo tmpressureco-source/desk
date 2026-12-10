@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BrmTWjnU3XGL1hPUdF7euDTArFmzyxB3RPRLJnHgpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SOLQBIT",
+    "symbol": "SOLQBIT",
+    "pool": "7jC4XSRc7XPHrYyXBmKrWsPmwHJx3fuxByLMYQWjj9Av",
     "chain": "solana",
     "creator": "4T8zVdv299gBn7kb9fhoPfdwNDnGeEiiiAtdhzy5UzFu",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-10T16:14:42.377578+00:00",
     "first_seen_at": "2026-12-10T16:14:42.377815+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T16:14:48.599361+00:00",
+      "price_usd": 9.471e-06,
+      "volume_m5": 8220.19
+    }
+  ],
   "link": "https://fomo.family/coin?address=BrmTWjnU3XGL1hPUdF7euDTArFmzyxB3RPRLJnHgpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T16:14:45.685186+00:00"
+  "scan": {
+    "id": 297,
+    "mint": "BrmTWjnU3XGL1hPUdF7euDTArFmzyxB3RPRLJnHgpump",
+    "ts": "2026-12-10T16:14:49.009686+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 41.00216469778174,
+    "h1_change_pct": 443.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 41%"
+  },
+  "updated_at": "2026-12-10T16:16:01.458928+00:00"
 }
