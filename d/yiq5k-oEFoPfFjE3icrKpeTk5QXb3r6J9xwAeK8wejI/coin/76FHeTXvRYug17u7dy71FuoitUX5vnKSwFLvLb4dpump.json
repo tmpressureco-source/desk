@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "76FHeTXvRYug17u7dy71FuoitUX5vnKSwFLvLb4dpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Haaland Hair",
+    "symbol": "HALH",
+    "pool": "BXe6rVswFpM3aDUrrWPndFYkkToj7ZueFefXfVuwcnF",
     "chain": "solana",
     "creator": "AaZvkVSGSzrfJ6zpUq58QfwFHTpEBWUa1nou7vA9Qjs1",
     "creator_balance_at_migration": 51.096751753961506,
     "migrated_at": "2026-12-10T16:05:36.528494+00:00",
     "first_seen_at": "2026-12-10T16:05:36.528655+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T16:06:26.941594+00:00",
+      "price_usd": 1.772e-07,
+      "volume_m5": 53.08
+    }
+  ],
   "link": "https://fomo.family/coin?address=76FHeTXvRYug17u7dy71FuoitUX5vnKSwFLvLb4dpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T16:06:22.373175+00:00"
+  "scan": {
+    "id": 292,
+    "mint": "76FHeTXvRYug17u7dy71FuoitUX5vnKSwFLvLb4dpump",
+    "ts": "2026-12-10T16:06:27.604646+00:00",
+    "liquidity_usd": 47.79,
+    "top10_pct": 26.707303146905552,
+    "h1_change_pct": 134.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $48"
+  },
+  "updated_at": "2026-12-10T16:07:26.271355+00:00"
 }

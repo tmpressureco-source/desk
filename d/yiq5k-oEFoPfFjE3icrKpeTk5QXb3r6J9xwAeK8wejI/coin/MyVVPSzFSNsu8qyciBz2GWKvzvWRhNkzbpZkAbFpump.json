@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "MyVVPSzFSNsu8qyciBz2GWKvzvWRhNkzbpZkAbFpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Suits",
+    "symbol": "SOOTS",
+    "pool": "DWgpphybKzpxZCQjb72wrA8dD9fMc7piJabLnUcC9ayN",
     "chain": "solana",
     "creator": "xkDy8p6asGKBZkV88M8At3HuthsUBtnPvkgoPnk1drC",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-10T16:05:32.540838+00:00",
     "first_seen_at": "2026-12-10T16:05:32.540990+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T16:06:26.349291+00:00",
+      "price_usd": 1.145e-07,
+      "volume_m5": 3.87
+    }
+  ],
   "link": "https://fomo.family/coin?address=MyVVPSzFSNsu8qyciBz2GWKvzvWRhNkzbpZkAbFpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T16:06:22.373586+00:00"
+  "scan": {
+    "id": 291,
+    "mint": "MyVVPSzFSNsu8qyciBz2GWKvzvWRhNkzbpZkAbFpump",
+    "ts": "2026-12-10T16:06:26.940385+00:00",
+    "liquidity_usd": 37.36,
+    "top10_pct": 84.64877550102753,
+    "h1_change_pct": 58.42,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $37"
+  },
+  "updated_at": "2026-12-10T16:07:26.271737+00:00"
 }

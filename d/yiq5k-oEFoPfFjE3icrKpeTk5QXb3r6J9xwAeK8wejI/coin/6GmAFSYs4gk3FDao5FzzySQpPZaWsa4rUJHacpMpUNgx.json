@@ -6,8 +6,8 @@
     "pool": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
     "chain": "solana",
     "creator": "5CEbueQnq1Ym2uSSx2xXds3jQAqT1BDnkA59RZobSPAG",
-    "creator_balance_at_migration": 0.0040489634126381875,
-    "migrated_at": "2026-12-08T01:14:26.629585+00:00",
+    "creator_balance_at_migration": 0.0034629349349607377,
+    "migrated_at": "2026-12-10T16:06:58.923955+00:00",
     "first_seen_at": "2026-12-08T01:14:26.629742+00:00"
   },
   "prices": [
@@ -109,5 +109,5 @@
     "verdict": "pass",
     "reason": null
   },
-  "updated_at": "2026-12-10T16:06:22.392468+00:00"
+  "updated_at": "2026-12-10T16:07:26.286615+00:00"
 }

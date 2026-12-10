@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 311,
+      "ts": "2026-12-10T16:06:27.985991+00:00",
+      "kind": "scan_kill",
+      "mint": "E2jM2aU7XX5ELQA6S7kS81zTM35R4wUtDGFNpcmqpump",
+      "name": "Kitler",
+      "agent": "scanner",
+      "title": "Kitler",
+      "detail": "top 10 hold 52%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 310,
+      "ts": "2026-12-10T16:06:27.605241+00:00",
+      "kind": "scan_kill",
+      "mint": "76FHeTXvRYug17u7dy71FuoitUX5vnKSwFLvLb4dpump",
+      "name": "Haaland Hair",
+      "agent": "scanner",
+      "title": "Haaland Hair",
+      "detail": "liq $48",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 309,
+      "ts": "2026-12-10T16:06:26.941016+00:00",
+      "kind": "scan_kill",
+      "mint": "MyVVPSzFSNsu8qyciBz2GWKvzvWRhNkzbpZkAbFpump",
+      "name": "Suits",
+      "agent": "scanner",
+      "title": "Suits",
+      "detail": "liq $37",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 308,
       "ts": "2026-12-10T16:04:20.334124+00:00",
       "kind": "scan_kill",
@@ -2757,49 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 111,
-      "ts": "2026-12-03T01:11:28.795554+00:00",
-      "kind": "scan_kill",
-      "mint": "43TUEhc7tCwLrm1aK7JBshgpgbqeBH1fRDU1pobwpump",
-      "name": "Grokia",
-      "agent": "scanner",
-      "title": "Grokia",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 110,
-      "ts": "2026-12-02T22:13:29.581401+00:00",
-      "kind": "scan_kill",
-      "mint": "77CuHvCbXKCevyJqEtgQ2VV4XnDaP9gE6DxeY7S5pump",
-      "name": "Justice for Shiloh",
-      "agent": "scanner",
-      "title": "Justice for Shiloh",
-      "detail": "top 10 hold 66%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 109,
-      "ts": "2026-12-02T22:13:29.465407+00:00",
-      "kind": "scan_kill",
-      "mint": "89wshQU5ntvPEoLy7cGVj1BYDjNbToV7x7HXDasxpump",
-      "name": "PUMP",
-      "agent": "scanner",
-      "title": "PUMP",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T16:06:22.369048+00:00"
+  "updated_at": "2026-12-10T16:07:26.267857+00:00"
 }
