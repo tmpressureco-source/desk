@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "95nhiZKPBFQMUucPucoGPhHCpinL26dUbAVwqEbLHHMw",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Bitcoin Panic",
+    "symbol": "PANIC",
+    "pool": "FdppdCKB42BDxEgw6aV5Ewo1mmpDgGEX3JXJDPw2YJsE",
     "chain": "solana",
     "creator": "6e9GyxNiGXYo6izBnMVZxXaj4g117LvqkFp5CKHQby1C",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-10T16:12:25.172254+00:00",
     "first_seen_at": "2026-12-10T16:12:25.172424+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T16:12:42.720238+00:00",
+      "price_usd": 1.114e-05,
+      "volume_m5": 132.86
+    }
+  ],
   "link": "https://fomo.family/coin?address=95nhiZKPBFQMUucPucoGPhHCpinL26dUbAVwqEbLHHMw&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T16:12:39.942262+00:00"
+  "scan": {
+    "id": 296,
+    "mint": "95nhiZKPBFQMUucPucoGPhHCpinL26dUbAVwqEbLHHMw",
+    "ts": "2026-12-10T16:12:43.345697+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 89.73060447554684,
+    "h1_change_pct": 453.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 90%"
+  },
+  "updated_at": "2026-12-10T16:13:42.649743+00:00"
 }
