@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 299,
+      "ts": "2026-12-10T11:10:01.295925+00:00",
+      "kind": "scan_kill",
+      "mint": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump",
+      "name": "Tappr",
+      "agent": "scanner",
+      "title": "Tappr",
+      "detail": "liq $17.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 298,
       "ts": "2026-12-10T09:08:43.886571+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 99,
-      "ts": "2026-12-02T16:14:44.496134+00:00",
-      "kind": "scan_kill",
-      "mint": "8w8VYVTVvfwivbhzQBcyuYHT7VKv3FgvyVYhq5sU6PJf",
-      "name": "SPEEDY O1",
-      "agent": "scanner",
-      "title": "SPEEDY O1",
-      "detail": "top 10 hold 40%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T10:13:50.252405+00:00"
+  "updated_at": "2026-12-10T11:10:15.019759+00:00"
 }

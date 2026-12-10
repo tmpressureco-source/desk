@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Tappr",
+    "symbol": "TAPPR",
+    "pool": "7N4eDa6Cp7GRa9jEYpt5pCJ5UJgqvFqEqysugxeGk4kx",
     "chain": "solana",
     "creator": "DqQrK2soqL8b37DdAKtcA8zX8Dk7Hh15VkT7p1jLVvjD",
     "creator_balance_at_migration": 5.00608262015473,
     "migrated_at": "2026-12-10T10:13:38.127606+00:00",
     "first_seen_at": "2026-12-10T10:13:38.128310+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T11:10:00.617418+00:00",
+      "price_usd": 6.328e-05,
+      "volume_m5": 5203.11
+    }
+  ],
   "link": "https://fomo.family/coin?address=B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T10:13:50.254415+00:00"
+  "scan": {
+    "id": 281,
+    "mint": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump",
+    "ts": "2026-12-10T11:10:01.294790+00:00",
+    "liquidity_usd": 17640.12,
+    "top10_pct": 25.49774539262361,
+    "h1_change_pct": 152.0,
+    "age_min": 56,
+    "verdict": "kill",
+    "reason": "liq $17.6K"
+  },
+  "updated_at": "2026-12-10T11:10:15.022177+00:00"
 }
