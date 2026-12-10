@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BITBUX",
+    "symbol": "BITBUX",
+    "pool": "AomTkAHDzrKLZ8U4Q4DpzFVN5NWPWsknFLXhFMw47d9m",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-10T22:07:26.887679+00:00",
     "first_seen_at": "2026-12-10T22:07:26.889594+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T23:08:36.077275+00:00",
+      "price_usd": 5.56e-06,
+      "volume_m5": 147.95
+    }
+  ],
   "link": "https://fomo.family/coin?address=Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T23:08:32.886083+00:00"
+  "scan": {
+    "id": 302,
+    "mint": "Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump",
+    "ts": "2026-12-10T23:08:36.078650+00:00",
+    "liquidity_usd": 4791.11,
+    "top10_pct": null,
+    "h1_change_pct": -88.65,
+    "age_min": 61,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-10T23:09:35.455547+00:00"
 }

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 320,
+      "ts": "2026-12-10T23:08:36.079027+00:00",
+      "kind": "scan_kill",
+      "mint": "Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump",
+      "name": "BITBUX",
+      "agent": "scanner",
+      "title": "BITBUX",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 319,
       "ts": "2026-12-10T22:05:51.987189+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 120,
-      "ts": "2026-12-03T05:16:22.942867+00:00",
-      "kind": "scan_kill",
-      "mint": "BM8E1UEih38zk1Md6eiUMbrVRGfPMqdsnxaKJfEwpump",
-      "name": "BRAINROT COIN",
-      "agent": "scanner",
-      "title": "BRAINROT COIN",
-      "detail": "top 10 hold 97%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T23:08:32.881529+00:00"
+  "updated_at": "2026-12-10T23:09:35.452694+00:00"
 }
