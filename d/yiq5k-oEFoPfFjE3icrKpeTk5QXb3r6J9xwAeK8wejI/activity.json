@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 297,
+      "ts": "2026-12-10T09:07:17.477994+00:00",
+      "kind": "scan_kill",
+      "mint": "dzs7u3RWCYPg9d5qM9CaJsKso5c4nkKaT95P6Hspump",
+      "name": "UNITED GOLD RESERVE",
+      "agent": "scanner",
+      "title": "UNITED GOLD RESERVE",
+      "detail": "+2724710% in 1h",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 296,
       "ts": "2026-12-10T00:09:13.668619+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 97,
-      "ts": "2026-12-02T16:13:42.549272+00:00",
-      "kind": "scan_kill",
-      "mint": "JE8AGLGskBbYHcnj2JzHHUkpSrD4HUQAapub9VqF2FZk",
-      "name": "SPEEDY O1",
-      "agent": "scanner",
-      "title": "SPEEDY O1",
-      "detail": "top 10 hold 59%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T09:06:47.947930+00:00"
+  "updated_at": "2026-12-10T09:07:50.677810+00:00"
 }
