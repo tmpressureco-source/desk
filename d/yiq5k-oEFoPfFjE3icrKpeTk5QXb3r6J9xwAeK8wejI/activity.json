@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 312,
+      "ts": "2026-12-10T16:08:32.966168+00:00",
+      "kind": "scan_kill",
+      "mint": "DiwDfvqHreQGYFynyTyNijuj7iCF5xAB2M4ufHDQpump",
+      "name": "The Pump Files",
+      "agent": "scanner",
+      "title": "The Pump Files",
+      "detail": "liq $8.3K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 311,
       "ts": "2026-12-10T16:06:27.985991+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 112,
-      "ts": "2026-12-03T01:11:28.936227+00:00",
-      "kind": "scan_kill",
-      "mint": "CteV3x5jJHzaU3Yq9pwsnQ2b25GwaRUF5BYRitzrpump",
-      "name": "Callout or he dies",
-      "agent": "scanner",
-      "title": "Callout or he dies",
-      "detail": "liq $1.6K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T16:08:29.409426+00:00"
+  "updated_at": "2026-12-10T16:09:32.050573+00:00"
 }

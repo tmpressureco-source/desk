@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DiwDfvqHreQGYFynyTyNijuj7iCF5xAB2M4ufHDQpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Pump Files",
+    "symbol": "PUMPFILES",
+    "pool": "776Y3kUaUcGD31tDpM5HT8qMAa8NWKz7Y4Duf8vLtdVf",
     "chain": "solana",
     "creator": "Eh6QZ6YvDi2EM9fpHpszDek6H9RjAB1WyhKNk8K96a4Y",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-10T16:07:46.079729+00:00",
     "first_seen_at": "2026-12-10T16:07:46.079859+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T16:08:32.145024+00:00",
+      "price_usd": 2.098e-05,
+      "volume_m5": 1646.47
+    }
+  ],
   "link": "https://fomo.family/coin?address=DiwDfvqHreQGYFynyTyNijuj7iCF5xAB2M4ufHDQpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T16:08:29.411850+00:00"
+  "scan": {
+    "id": 294,
+    "mint": "DiwDfvqHreQGYFynyTyNijuj7iCF5xAB2M4ufHDQpump",
+    "ts": "2026-12-10T16:08:32.964896+00:00",
+    "liquidity_usd": 8306.82,
+    "top10_pct": 23.993639129254934,
+    "h1_change_pct": -12.96,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $8.3K"
+  },
+  "updated_at": "2026-12-10T16:09:32.053707+00:00"
 }
