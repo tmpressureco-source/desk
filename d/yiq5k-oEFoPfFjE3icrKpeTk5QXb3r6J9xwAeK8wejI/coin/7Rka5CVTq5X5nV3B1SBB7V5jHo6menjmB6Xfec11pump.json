@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "7Rka5CVTq5X5nV3B1SBB7V5jHo6menjmB6Xfec11pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Starknet",
+    "symbol": "Starknet",
+    "pool": "7u3RePkskKqLETtjq2padENenJ54XsjqvBC4UftN1szz",
     "chain": "solana",
     "creator": "4R1gubrsU1WCZbhFWDx5GpmYUnycsRg4WkMoSyY7HEwK",
     "creator_balance_at_migration": 25.7681050626066,
     "migrated_at": "2026-12-10T13:09:45.698640+00:00",
     "first_seen_at": "2026-12-10T13:09:45.698788+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T13:10:38.620506+00:00",
+      "price_usd": 1.961e-05,
+      "volume_m5": 7289.33
+    }
+  ],
   "link": "https://fomo.family/coin?address=7Rka5CVTq5X5nV3B1SBB7V5jHo6menjmB6Xfec11pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T13:10:35.655158+00:00"
+  "scan": {
+    "id": 283,
+    "mint": "7Rka5CVTq5X5nV3B1SBB7V5jHo6menjmB6Xfec11pump",
+    "ts": "2026-12-10T13:10:39.165922+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 91.23897161262283,
+    "h1_change_pct": 575.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 91%"
+  },
+  "updated_at": "2026-12-10T13:11:38.570913+00:00"
 }
