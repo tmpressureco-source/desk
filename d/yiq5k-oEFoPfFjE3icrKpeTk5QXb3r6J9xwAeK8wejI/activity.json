@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 319,
+      "ts": "2026-12-10T22:05:51.987189+00:00",
+      "kind": "scan_kill",
+      "mint": "8LdMzUZirdiGsWBckLLzGivgeqrqbHU7YS6xgDnLpump",
+      "name": "\ud83d\udc38 Moon Frog",
+      "agent": "scanner",
+      "title": "\ud83d\udc38 Moon Frog",
+      "detail": "liq $1",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 318,
       "ts": "2026-12-10T21:05:54.375290+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 119,
-      "ts": "2026-12-03T04:09:17.909790+00:00",
-      "kind": "scan_kill",
-      "mint": "6gnRNBXX6nGgpQNv2BEh4eN2UVMxv8jEmFGpP1n7pump",
-      "name": "Thai Thai",
-      "agent": "scanner",
-      "title": "Thai Thai",
-      "detail": "liq $1",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T22:05:47.970282+00:00"
+  "updated_at": "2026-12-10T22:06:50.590267+00:00"
 }

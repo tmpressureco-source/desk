@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8LdMzUZirdiGsWBckLLzGivgeqrqbHU7YS6xgDnLpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "\ud83d\udc38 Moon Frog",
+    "symbol": "$MFRG",
+    "pool": "5TdgGF2vsau8yf3Vn85MPC2Un3nc7DBcm2Z93JRc39Dz",
     "chain": "solana",
     "creator": "3bTp27XSojkUFPa79PeH9ic4ctVpRoNDVp4SHMdNNs3V",
     "creator_balance_at_migration": 39.69378666287355,
     "migrated_at": "2026-12-10T21:06:12.496732+00:00",
     "first_seen_at": "2026-12-10T21:06:12.496910+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T22:05:51.281040+00:00",
+      "price_usd": 2.364e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=8LdMzUZirdiGsWBckLLzGivgeqrqbHU7YS6xgDnLpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T22:05:47.974805+00:00"
+  "scan": {
+    "id": 301,
+    "mint": "8LdMzUZirdiGsWBckLLzGivgeqrqbHU7YS6xgDnLpump",
+    "ts": "2026-12-10T22:05:51.986439+00:00",
+    "liquidity_usd": 0.87,
+    "top10_pct": 12.71696204657165,
+    "h1_change_pct": -98.68,
+    "age_min": 59,
+    "verdict": "kill",
+    "reason": "liq $1"
+  },
+  "updated_at": "2026-12-10T22:06:50.592660+00:00"
 }
