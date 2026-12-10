@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 303,
+      "ts": "2026-12-10T14:07:12.618603+00:00",
+      "kind": "scan_kill",
+      "mint": "BuzPdBKwVomYcpwsz1fHBhHaBn6hshXfmzCX9R5Apump",
+      "name": "Quantus",
+      "agent": "scanner",
+      "title": "Quantus",
+      "detail": "liq $1.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 302,
       "ts": "2026-12-10T13:10:39.571413+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 103,
-      "ts": "2026-12-02T18:08:25.613012+00:00",
-      "kind": "scan_kill",
-      "mint": "AN9ZgQrGT2p5invmnXpzwb8MzRHpuitqXimXx5dHpump",
-      "name": "FROGGY",
-      "agent": "scanner",
-      "title": "FROGGY",
-      "detail": "liq $5",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T14:07:08.213373+00:00"
+  "updated_at": "2026-12-10T14:08:11.234739+00:00"
 }
