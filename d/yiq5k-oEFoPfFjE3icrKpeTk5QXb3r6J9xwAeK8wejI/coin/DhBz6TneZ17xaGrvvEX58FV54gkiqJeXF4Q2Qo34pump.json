@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DhBz6TneZ17xaGrvvEX58FV54gkiqJeXF4Q2Qo34pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TYSON",
+    "symbol": "TYSON",
+    "pool": "EABEVyStkxQjth8nyU2KwsMMpC473fY4JzGzP4AQxnV",
     "chain": "solana",
     "creator": "aSWCaHZajgo2F5UVdzngMUimCPxiR7WrZ2nP71QtE39",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-10T21:04:59.653213+00:00",
     "first_seen_at": "2026-12-10T21:04:59.653486+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-10T21:05:53.332388+00:00",
+      "price_usd": 7.72e-08,
+      "volume_m5": 2.79
+    }
+  ],
   "link": "https://fomo.family/coin?address=DhBz6TneZ17xaGrvvEX58FV54gkiqJeXF4Q2Qo34pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-10T21:05:50.529214+00:00"
+  "scan": {
+    "id": 299,
+    "mint": "DhBz6TneZ17xaGrvvEX58FV54gkiqJeXF4Q2Qo34pump",
+    "ts": "2026-12-10T21:05:54.010134+00:00",
+    "liquidity_usd": 24.72,
+    "top10_pct": 92.16482146622586,
+    "h1_change_pct": 64.81,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $25"
+  },
+  "updated_at": "2026-12-10T21:09:03.575785+00:00"
 }

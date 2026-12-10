@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 318,
+      "ts": "2026-12-10T21:05:54.375290+00:00",
+      "kind": "scan_kill",
+      "mint": "AS446xuTir94ZwnjGSKhXdomTisJzaMiTRrja6GVpump",
+      "name": "La Misery",
+      "agent": "scanner",
+      "title": "La Misery",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 317,
+      "ts": "2026-12-10T21:05:54.011093+00:00",
+      "kind": "scan_kill",
+      "mint": "DhBz6TneZ17xaGrvvEX58FV54gkiqJeXF4Q2Qo34pump",
+      "name": "TYSON",
+      "agent": "scanner",
+      "title": "TYSON",
+      "detail": "liq $25",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 316,
       "ts": "2026-12-10T17:23:43.667015+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 118,
-      "ts": "2026-12-03T04:09:17.843318+00:00",
-      "kind": "scan_kill",
-      "mint": "4SiCx7VTb3iJfErGEXyAK4XKYUpntxWYoxks7NDHpump",
-      "name": "Glider Goodboy",
-      "agent": "scanner",
-      "title": "Glider Goodboy",
-      "detail": "liq $12.7K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 117,
-      "ts": "2026-12-03T02:08:20.690313+00:00",
-      "kind": "scan_kill",
-      "mint": "CPTeikCe1CYpP5rwFzVV4FucnmcQtjVMwvzz31kDpump",
-      "name": "Chaotic Rocket",
-      "agent": "scanner",
-      "title": "Chaotic Rocket",
-      "detail": "top 10 hold 99%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T21:05:50.525890+00:00"
+  "updated_at": "2026-12-10T21:09:03.571533+00:00"
 }
