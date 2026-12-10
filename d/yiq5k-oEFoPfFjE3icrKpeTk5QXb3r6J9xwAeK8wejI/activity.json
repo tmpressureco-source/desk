@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 306,
+      "ts": "2026-12-10T15:08:07.526868+00:00",
+      "kind": "scan_kill",
+      "mint": "GaqJVTPHgHFcA83tkaYMJT2hgdLGRzdocUcryi5tpump",
+      "name": "Quantiss",
+      "agent": "scanner",
+      "title": "Quantiss",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 305,
+      "ts": "2026-12-10T15:08:07.177893+00:00",
+      "kind": "scan_kill",
+      "mint": "7gsfvq1mmkeNqXGTAdvjBi7Za338CjbJamUXDYxkpump",
+      "name": "Moon Inu",
+      "agent": "scanner",
+      "title": "Moon Inu",
+      "detail": "liq $12",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 304,
+      "ts": "2026-12-10T15:08:06.781045+00:00",
+      "kind": "scan_kill",
+      "mint": "ugE1TuXmQt423ixquMdfCNFQDBHSjrH4AVyjv1Xpump",
+      "name": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
+      "agent": "scanner",
+      "title": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
+      "detail": "liq $2.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 303,
       "ts": "2026-12-10T14:07:12.618603+00:00",
       "kind": "scan_kill",
@@ -2757,49 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 106,
-      "ts": "2026-12-02T19:13:57.510102+00:00",
-      "kind": "scan_kill",
-      "mint": "92w19gtucgLnU1F697msVBVhFr4fnJ3FKHNWSut9EJwF",
-      "name": "FAILCoin",
-      "agent": "scanner",
-      "title": "FAILCoin",
-      "detail": "top 10 hold 44%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 105,
-      "ts": "2026-12-02T18:17:39.852173+00:00",
-      "kind": "scan_kill",
-      "mint": "58cenG3JJukhtZbvre69mJap8usyHopNSBQjRVSkpump",
-      "name": "SWAG INU",
-      "agent": "scanner",
-      "title": "SWAG INU",
-      "detail": "liq $9",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 104,
-      "ts": "2026-12-02T18:17:39.731999+00:00",
-      "kind": "scan_kill",
-      "mint": "Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump",
-      "name": "damian?",
-      "agent": "scanner",
-      "title": "damian?",
-      "detail": "liq $5",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-10T15:08:02.953993+00:00"
+  "updated_at": "2026-12-10T15:11:33.029408+00:00"
 }

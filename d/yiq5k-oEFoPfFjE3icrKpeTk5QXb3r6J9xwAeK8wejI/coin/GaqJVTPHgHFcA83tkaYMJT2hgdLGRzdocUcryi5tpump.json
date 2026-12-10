@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "GaqJVTPHgHFcA83tkaYMJT2hgdLGRzdocUcryi5tpump",
+    "name": "Quantiss",
+    "symbol": "QNTS",
+    "pool": "6V4f9FzE8YxdYECpZmbQLQ79Ep6nbuGAHfzo2G7k2sbD",
+    "chain": "solana",
+    "creator": "EBUk36ywDbXcGasXauPKL5Wix89HoWeeXN2iwAdYfyEk",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-10T15:08:06.091257+00:00",
+    "first_seen_at": "2026-12-10T15:08:06.091386+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=GaqJVTPHgHFcA83tkaYMJT2hgdLGRzdocUcryi5tpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 288,
+    "mint": "GaqJVTPHgHFcA83tkaYMJT2hgdLGRzdocUcryi5tpump",
+    "ts": "2026-12-10T15:08:07.526301+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-10T15:11:33.035046+00:00"
+}
