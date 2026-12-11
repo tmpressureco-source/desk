@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 327,
+      "ts": "2026-12-11T13:12:41.941225+00:00",
+      "kind": "scan_kill",
+      "mint": "GvP8mt4vuUhao98r9Hn6wmMpxnAq5Zpo4PLdvSaRpump",
+      "name": "MrBeast",
+      "agent": "scanner",
+      "title": "MrBeast",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 326,
+      "ts": "2026-12-11T13:12:41.938706+00:00",
+      "kind": "scan_kill",
+      "mint": "4MTVmAycLeMVK6PcbZVJBz91fZFZKUj77oPE8aVspump",
+      "name": "The Prompter",
+      "agent": "scanner",
+      "title": "The Prompter",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 325,
       "ts": "2026-12-11T11:05:40.017266+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 127,
-      "ts": "2026-12-03T13:14:13.438765+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 126,
-      "ts": "2026-12-03T11:07:23.041671+00:00",
-      "kind": "scan_kill",
-      "mint": "GoWG4dtiCN19WuHhRc89s5cN7kVvwGsEcSxUm21bpump",
-      "name": "MrBeast",
-      "agent": "scanner",
-      "title": "MrBeast",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T13:12:38.553222+00:00"
+  "updated_at": "2026-12-11T13:13:41.425127+00:00"
 }

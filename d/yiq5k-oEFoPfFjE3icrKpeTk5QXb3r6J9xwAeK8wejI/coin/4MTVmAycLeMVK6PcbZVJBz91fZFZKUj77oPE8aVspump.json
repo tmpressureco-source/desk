@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4MTVmAycLeMVK6PcbZVJBz91fZFZKUj77oPE8aVspump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Prompter",
+    "symbol": "xQc",
+    "pool": "HWU7T1PYSJv1UK8bkFumq7jsvum46HXUgS8tQ4G93ZTL",
     "chain": "solana",
     "creator": "75u5oZQkD6yu9hqeFFecX8uESs41h76bRtydxmU7PhYR",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-11T12:07:10.148058+00:00",
     "first_seen_at": "2026-12-11T12:07:10.148221+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T13:12:41.937925+00:00",
+      "price_usd": 1.138e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=4MTVmAycLeMVK6PcbZVJBz91fZFZKUj77oPE8aVspump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T13:12:38.557946+00:00"
+  "scan": {
+    "id": 308,
+    "mint": "4MTVmAycLeMVK6PcbZVJBz91fZFZKUj77oPE8aVspump",
+    "ts": "2026-12-11T13:12:41.938298+00:00",
+    "liquidity_usd": 1159.7,
+    "top10_pct": null,
+    "h1_change_pct": -95.94,
+    "age_min": 65,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-11T13:13:41.428448+00:00"
 }
