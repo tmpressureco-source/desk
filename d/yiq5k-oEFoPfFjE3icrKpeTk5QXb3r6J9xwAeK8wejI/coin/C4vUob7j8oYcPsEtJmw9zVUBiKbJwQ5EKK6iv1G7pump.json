@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "C4vUob7j8oYcPsEtJmw9zVUBiKbJwQ5EKK6iv1G7pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Pina",
+    "symbol": "Pina",
+    "pool": "3nwJvRLcrnNixgjy77xur3xnVv9J1cKskShhoxuvyCdz",
     "chain": "solana",
     "creator": "ALtj5gJYXKqDFuRV2BwfXN5UNJp2jeW2f4LT6uhMCtUW",
     "creator_balance_at_migration": 99.9700370006384,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=C4vUob7j8oYcPsEtJmw9zVUBiKbJwQ5EKK6iv1G7pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T20:12:07.960743+00:00"
+  "scan": {
+    "id": 326,
+    "mint": "C4vUob7j8oYcPsEtJmw9zVUBiKbJwQ5EKK6iv1G7pump",
+    "ts": "2026-12-11T20:12:11.713491+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.98674421375986,
+    "h1_change_pct": 199.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-11T20:18:22.823273+00:00"
 }

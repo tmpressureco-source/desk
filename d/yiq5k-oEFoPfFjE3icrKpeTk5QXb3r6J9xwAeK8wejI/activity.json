@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 344,
+      "ts": "2026-12-11T20:12:11.713989+00:00",
+      "kind": "scan_kill",
+      "mint": "C4vUob7j8oYcPsEtJmw9zVUBiKbJwQ5EKK6iv1G7pump",
+      "name": "Pina",
+      "agent": "scanner",
+      "title": "Pina",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 343,
+      "ts": "2026-12-11T20:12:11.350852+00:00",
+      "kind": "scan_kill",
+      "mint": "DeKCfHNhzASD1Q6yUkLRadwLXW2fiNEs4h9J1k7vpump",
+      "name": "Claudeligula",
+      "agent": "scanner",
+      "title": "Claudeligula",
+      "detail": "liq $3.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 342,
       "ts": "2026-12-11T20:11:08.604653+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 144,
-      "ts": "2026-12-03T18:11:03.559375+00:00",
-      "kind": "scan_kill",
-      "mint": "7vkgUkFvdQnCuJsvtAR3mCaoWbReLHm3PCH43Tbdpump",
-      "name": "\u805e\u3053\u3048\u3066\u307e\u3059\u3088\uff01",
-      "agent": "scanner",
-      "title": "\u805e\u3053\u3048\u3066\u307e\u3059\u3088\uff01",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 143,
-      "ts": "2026-12-03T18:10:02.117378+00:00",
-      "kind": "scan_kill",
-      "mint": "aetiDzWARu2U6Z8oKFRudi8rA4AQRUyeAhy1HPTpump",
-      "name": "landwolf",
-      "agent": "scanner",
-      "title": "landwolf",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T20:12:07.957424+00:00"
+  "updated_at": "2026-12-11T20:18:22.813291+00:00"
 }
