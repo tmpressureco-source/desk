@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 328,
+      "ts": "2026-12-11T13:13:44.603543+00:00",
+      "kind": "scan_kill",
+      "mint": "4Mk9P2yLm6mzuA2Puvj6767qKykQBJvVjdrkyfsqAtQK",
+      "name": "Bitcoin Panic",
+      "agent": "scanner",
+      "title": "Bitcoin Panic",
+      "detail": "top 10 hold 73%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 327,
       "ts": "2026-12-11T13:12:41.941225+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 128,
-      "ts": "2026-12-03T13:17:22.318702+00:00",
-      "kind": "scan_kill",
-      "mint": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg",
-      "name": "It's Not Over",
-      "agent": "scanner",
-      "title": "It's Not Over",
-      "detail": "liq $11.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T13:13:41.425127+00:00"
+  "updated_at": "2026-12-11T13:14:44.297545+00:00"
 }
