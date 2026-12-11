@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 323,
+      "ts": "2026-12-11T08:07:41.248356+00:00",
+      "kind": "scan_kill",
+      "mint": "HbCNX6G41H7WqSt5EyxUXN4xik5eJUAajnBceuXxpump",
+      "name": "loaf pusheen",
+      "agent": "scanner",
+      "title": "loaf pusheen",
+      "detail": "liq $28",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 322,
       "ts": "2026-12-11T03:11:30.803917+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 123,
-      "ts": "2026-12-03T10:05:13.636505+00:00",
-      "kind": "scan_pass",
-      "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
-      "name": "Quantus",
-      "agent": "scanner",
-      "title": "Quantus \u00b7 liq $1.9M \u00b7 \u2192 auditor",
-      "detail": "passed",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T08:07:37.053924+00:00"
+  "updated_at": "2026-12-11T08:08:39.895429+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HbCNX6G41H7WqSt5EyxUXN4xik5eJUAajnBceuXxpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "loaf pusheen",
+    "symbol": "$LOAF",
+    "pool": "fqywrVuG1ifbUDwqWvYxjTjUekS9xaQQAC5RkLFQY4e",
     "chain": "solana",
     "creator": "42Woew6joz7bbLb8XpPC1KaGkKWhWbvRF7gSi3i8zjnf",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-11T07:12:03.964277+00:00",
     "first_seen_at": "2026-12-11T07:12:03.964465+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T08:07:40.512923+00:00",
+      "price_usd": 7.43e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=HbCNX6G41H7WqSt5EyxUXN4xik5eJUAajnBceuXxpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T08:07:37.057620+00:00"
+  "scan": {
+    "id": 305,
+    "mint": "HbCNX6G41H7WqSt5EyxUXN4xik5eJUAajnBceuXxpump",
+    "ts": "2026-12-11T08:07:41.247473+00:00",
+    "liquidity_usd": 28.2,
+    "top10_pct": 5.67777081450715,
+    "h1_change_pct": -98.84,
+    "age_min": 55,
+    "verdict": "kill",
+    "reason": "liq $28"
+  },
+  "updated_at": "2026-12-11T08:08:39.898899+00:00"
 }
