@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "ryhxax6Gg4jJyLqNrQv6MzLTP4nJ37r1pgyHzXSpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Digital Oil Fund",
+    "symbol": "DOF",
+    "pool": "Acx7D5rgYm2NkpiKFL1PFLFDunSChPVYzHY7mDqHgW7V",
     "chain": "solana",
     "creator": "9gfZqxzePS8AekVBbGcExRiVrCV2P1C7rtykxK5ek47R",
     "creator_balance_at_migration": 99.43943906963484,
     "migrated_at": "2026-12-11T19:07:48.945509+00:00",
     "first_seen_at": "2026-12-11T19:07:48.945882+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T20:11:08.602495+00:00",
+      "price_usd": 0.03166,
+      "volume_m5": 0.18
+    }
+  ],
   "link": "https://fomo.family/coin?address=ryhxax6Gg4jJyLqNrQv6MzLTP4nJ37r1pgyHzXSpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T20:11:05.229162+00:00"
+  "scan": {
+    "id": 324,
+    "mint": "ryhxax6Gg4jJyLqNrQv6MzLTP4nJ37r1pgyHzXSpump",
+    "ts": "2026-12-11T20:11:08.603977+00:00",
+    "liquidity_usd": 352645.58,
+    "top10_pct": null,
+    "h1_change_pct": -0.78,
+    "age_min": 63,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-11T20:12:07.961304+00:00"
 }
