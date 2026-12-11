@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "sDk8VPmM7dhpxJhBbBAAprRfsJ13ZfcMBxWYy7spump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "United Oil Fund",
+    "symbol": "UOF",
+    "pool": "BtzjKL1XrfxPZmm2gkJNqvCZgV3XCRDyhqetE82wG6DR",
     "chain": "solana",
     "creator": "2ztk5MeLdZfG3sBoHzZVbbe1EkMvVsKLU35zRQjKiSAY",
     "creator_balance_at_migration": 99.32476727458159,
     "migrated_at": "2026-12-11T01:10:05.827647+00:00",
     "first_seen_at": "2026-12-11T01:10:05.827878+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T01:10:42.408645+00:00",
+      "price_usd": 0.02274,
+      "volume_m5": 149469.77
+    }
+  ],
   "link": "https://fomo.family/coin?address=sDk8VPmM7dhpxJhBbBAAprRfsJ13ZfcMBxWYy7spump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T01:10:39.631322+00:00"
+  "scan": {
+    "id": 303,
+    "mint": "sDk8VPmM7dhpxJhBbBAAprRfsJ13ZfcMBxWYy7spump",
+    "ts": "2026-12-11T01:10:42.957038+00:00",
+    "liquidity_usd": 307017.91,
+    "top10_pct": 99.32530997964045,
+    "h1_change_pct": 92493.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-11T02:11:53.041445+00:00"
 }
