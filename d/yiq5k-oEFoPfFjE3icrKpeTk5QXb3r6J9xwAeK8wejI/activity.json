@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 330,
+      "ts": "2026-12-11T15:33:01.631418+00:00",
+      "kind": "scan_kill",
+      "mint": "4H1XcwUUULq3VLQemsH1rcMZkKsM9CRjoZMKZroSpump",
+      "name": "Haaland Hair",
+      "agent": "scanner",
+      "title": "Haaland Hair",
+      "detail": "liq $5",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 329,
       "ts": "2026-12-11T14:17:22.584054+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 130,
-      "ts": "2026-12-03T13:18:24.379667+00:00",
-      "kind": "scan_kill",
-      "mint": "EhZUAUZgZnPkytrfnPSUBXxdt5qSoRk3RGnVazaMpump",
-      "name": "Nigga It's Not Over",
-      "agent": "scanner",
-      "title": "Nigga It's Not Over",
-      "detail": "liq $13.6K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T15:32:56.879976+00:00"
+  "updated_at": "2026-12-11T16:04:20.143571+00:00"
 }
