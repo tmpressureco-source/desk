@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "MK6kCZdbpdEAsLUsXqn2G3yDHC4K2gFkE7HQoUgpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Feet",
+    "symbol": "FEET",
+    "pool": "EL18PHUqB97khy6TvM6y8E67eFtkcfnoPDVRT2GSVN4b",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "Gv9n2co8y9wL4bDT4nGA6omXHDASGajrbokYAdPJBoN1",
+    "creator_balance_at_migration": 37.54961294296855,
     "migrated_at": "2026-12-11T14:17:18.970238+00:00",
     "first_seen_at": "2026-12-11T14:17:18.970596+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T14:17:22.003145+00:00",
+      "price_usd": 2.681e-09,
+      "volume_m5": 0.53
+    }
+  ],
   "link": "https://fomo.family/coin?address=MK6kCZdbpdEAsLUsXqn2G3yDHC4K2gFkE7HQoUgpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T14:17:19.037178+00:00"
+  "scan": {
+    "id": 311,
+    "mint": "MK6kCZdbpdEAsLUsXqn2G3yDHC4K2gFkE7HQoUgpump",
+    "ts": "2026-12-11T14:17:22.583316+00:00",
+    "liquidity_usd": 4.79,
+    "top10_pct": 54.603374451304354,
+    "h1_change_pct": -93.23,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-11T15:13:27.837135+00:00"
 }
