@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 332,
+      "ts": "2026-12-11T16:06:36.288117+00:00",
+      "kind": "scan_kill",
+      "mint": "99znXN81pcM8kGQQdgW7uQCjapYNsfBTwCzHjbzJpump",
+      "name": "Moon Inu",
+      "agent": "scanner",
+      "title": "Moon Inu",
+      "detail": "liq $6",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 331,
       "ts": "2026-12-11T16:04:24.044300+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 132,
-      "ts": "2026-12-03T13:18:24.526962+00:00",
-      "kind": "scan_kill",
-      "mint": "FEyoJeVHcSWnsctjSk1ARTDaSmeiKxxvkr9Ljya5pump",
-      "name": "DREIP Meme",
-      "agent": "scanner",
-      "title": "DREIP Meme",
-      "detail": "liq $9.9K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T16:06:25.658585+00:00"
+  "updated_at": "2026-12-11T16:07:28.145566+00:00"
 }

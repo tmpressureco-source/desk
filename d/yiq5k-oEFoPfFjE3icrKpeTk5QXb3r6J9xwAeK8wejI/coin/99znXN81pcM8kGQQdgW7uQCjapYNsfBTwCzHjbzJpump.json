@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "99znXN81pcM8kGQQdgW7uQCjapYNsfBTwCzHjbzJpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Moon Inu",
+    "symbol": "MOON",
+    "pool": "BGaJUBAA9onVcicd6AvU7QqwnKrKzhVBtjm77ZNsosQR",
     "chain": "solana",
     "creator": "8rc7uyVUcFSn4ybebonDrKX8vnFTuEoaGYnrTRDBd9D9",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-11T16:06:02.203181+00:00",
     "first_seen_at": "2026-12-11T16:06:02.204240+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T16:06:35.663161+00:00",
+      "price_usd": 5.843e-09,
+      "volume_m5": 11.02
+    }
+  ],
   "link": "https://fomo.family/coin?address=99znXN81pcM8kGQQdgW7uQCjapYNsfBTwCzHjbzJpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T16:06:25.661606+00:00"
+  "scan": {
+    "id": 314,
+    "mint": "99znXN81pcM8kGQQdgW7uQCjapYNsfBTwCzHjbzJpump",
+    "ts": "2026-12-11T16:06:36.286801+00:00",
+    "liquidity_usd": 6.41,
+    "top10_pct": 45.34175379972995,
+    "h1_change_pct": -85.79,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6"
+  },
+  "updated_at": "2026-12-11T16:07:28.148894+00:00"
 }
