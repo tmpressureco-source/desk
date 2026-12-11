@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 331,
+      "ts": "2026-12-11T16:04:24.044300+00:00",
+      "kind": "scan_kill",
+      "mint": "C98x8g2JPacmJMStXdhUyXgcB9f17Pk1Ku8cMTTBpump",
+      "name": "BAGWORK",
+      "agent": "scanner",
+      "title": "BAGWORK",
+      "detail": "liq $1.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 330,
       "ts": "2026-12-11T15:33:01.631418+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 131,
-      "ts": "2026-12-03T13:18:24.443253+00:00",
-      "kind": "scan_kill",
-      "mint": "9n4wD6W32n8mcKQRyeaYiLuwthZ954dQE6rUyXiopump",
-      "name": "Rockstar Games",
-      "agent": "scanner",
-      "title": "Rockstar Games",
-      "detail": "liq $10.3K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T16:04:20.143571+00:00"
+  "updated_at": "2026-12-11T16:05:23.047467+00:00"
 }
