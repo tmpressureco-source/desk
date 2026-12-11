@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 338,
+      "ts": "2026-12-11T16:09:38.902248+00:00",
+      "kind": "scan_kill",
+      "mint": "3uPNc9d1XWdA5W9AwSMnZThSjcVnkPwppeayfbRhpump",
+      "name": "goat coin",
+      "agent": "scanner",
+      "title": "goat coin",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 337,
+      "ts": "2026-12-11T16:09:38.523266+00:00",
+      "kind": "scan_kill",
+      "mint": "4SSkPiaAYoe8yFSQ2FNDN5Fuve8FYPFT9zCeGwiwpump",
+      "name": "\u30d1\u30f3\u30c1\u304f\u3093\u306e\u89aa\u53cb",
+      "agent": "scanner",
+      "title": "\u30d1\u30f3\u30c1\u304f\u3093\u306e\u89aa\u53cb",
+      "detail": "liq $9.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 336,
       "ts": "2026-12-11T16:08:38.128975+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 138,
-      "ts": "2026-12-03T16:09:46.616932+00:00",
-      "kind": "scan_kill",
-      "mint": "28RAmeAoFXvTA7RMj515UxjnZMqPvCheDzgrkwyFpump",
-      "name": "Smuggling Inu",
-      "agent": "scanner",
-      "title": "Smuggling Inu",
-      "detail": "top 10 hold 98%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 137,
-      "ts": "2026-12-03T16:08:43.895169+00:00",
-      "kind": "scan_kill",
-      "mint": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
-      "name": "Quantum Meow",
-      "agent": "scanner",
-      "title": "Quantum Meow",
-      "detail": "liq $33.3K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T16:09:33.341548+00:00"
+  "updated_at": "2026-12-11T16:10:36.195856+00:00"
 }
