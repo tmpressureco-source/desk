@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 341,
+      "ts": "2026-12-11T19:07:49.795588+00:00",
+      "kind": "scan_kill",
+      "mint": "2aKykd9NjbqR823sDe6rRWVW8WkkAjgZqyyX1QXFpump",
+      "name": "NIHAO",
+      "agent": "scanner",
+      "title": "NIHAO",
+      "detail": "liq $281",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 340,
       "ts": "2026-12-11T17:14:21.062646+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 141,
-      "ts": "2026-12-03T17:12:15.484620+00:00",
-      "kind": "scan_kill",
-      "mint": "ChGSP4UTjbuqGPE6PHqMS7Fqn7LqAz6MRrnsKsV6pump",
-      "name": "DOOBIE",
-      "agent": "scanner",
-      "title": "DOOBIE",
-      "detail": "liq $5",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T19:07:45.514574+00:00"
+  "updated_at": "2026-12-11T19:26:18.393891+00:00"
 }
