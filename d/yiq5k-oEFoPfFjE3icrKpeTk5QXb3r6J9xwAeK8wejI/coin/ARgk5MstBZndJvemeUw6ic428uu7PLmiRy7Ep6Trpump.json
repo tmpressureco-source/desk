@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "\tSHINLEGION",
+    "symbol": "\tSHLEG",
+    "pool": "6H3ChU2sQR5Tiks9LAvVogrtGPaYEhnS54BNAFbZ2qEU",
     "chain": "solana",
     "creator": "Dxh7LV4aUGJnEgBT84dk5QJNwcWvoJMG7YaJMxc2yzB9",
     "creator_balance_at_migration": 13.723232717017988,
     "migrated_at": "2026-12-11T16:11:15.357612+00:00",
     "first_seen_at": "2026-12-11T16:11:15.357844+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T17:14:21.060868+00:00",
+      "price_usd": 1.698e-05,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T17:14:17.944439+00:00"
+  "scan": {
+    "id": 321,
+    "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
+    "ts": "2026-12-11T17:14:21.061551+00:00",
+    "liquidity_usd": 7229.3,
+    "top10_pct": null,
+    "h1_change_pct": -18.73,
+    "age_min": 63,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-11T17:15:20.373003+00:00"
 }

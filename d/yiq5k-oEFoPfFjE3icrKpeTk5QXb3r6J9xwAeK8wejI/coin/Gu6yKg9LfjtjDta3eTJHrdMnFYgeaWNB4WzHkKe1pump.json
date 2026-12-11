@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Gu6yKg9LfjtjDta3eTJHrdMnFYgeaWNB4WzHkKe1pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Kinetix",
+    "symbol": "KNTX",
+    "pool": "4rbvyZp1GVnWD84VRW6GEYNDq6caMaTYwae9VabnHBxS",
     "chain": "solana",
     "creator": "SLznDfyb85wQ5JoGRL3dT9SYyBWNMxThJXGxbtvSw9Z",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-11T16:11:30.194704+00:00",
     "first_seen_at": "2026-12-11T16:11:30.194879+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T17:14:21.062367+00:00",
+      "price_usd": 3.735e-10,
+      "volume_m5": 0.01
+    }
+  ],
   "link": "https://fomo.family/coin?address=Gu6yKg9LfjtjDta3eTJHrdMnFYgeaWNB4WzHkKe1pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T17:14:17.943266+00:00"
+  "scan": {
+    "id": 322,
+    "mint": "Gu6yKg9LfjtjDta3eTJHrdMnFYgeaWNB4WzHkKe1pump",
+    "ts": "2026-12-11T17:14:21.062482+00:00",
+    "liquidity_usd": 1.47,
+    "top10_pct": null,
+    "h1_change_pct": -39.53,
+    "age_min": 62,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-11T17:15:20.372576+00:00"
 }

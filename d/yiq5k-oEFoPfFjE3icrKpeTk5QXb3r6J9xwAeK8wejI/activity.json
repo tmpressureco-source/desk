@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 340,
+      "ts": "2026-12-11T17:14:21.062646+00:00",
+      "kind": "scan_kill",
+      "mint": "Gu6yKg9LfjtjDta3eTJHrdMnFYgeaWNB4WzHkKe1pump",
+      "name": "Kinetix",
+      "agent": "scanner",
+      "title": "Kinetix",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 339,
+      "ts": "2026-12-11T17:14:21.061915+00:00",
+      "kind": "scan_kill",
+      "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
+      "name": "\tSHINLEGION",
+      "agent": "scanner",
+      "title": "\tSHINLEGION",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 338,
       "ts": "2026-12-11T16:09:38.902248+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 140,
-      "ts": "2026-12-03T17:12:15.357082+00:00",
-      "kind": "scan_kill",
-      "mint": "6B3s3KzM5zHoaNyTUDjNzmcRhH78qg3JnQhcjzwkpump",
-      "name": "Claude Omnix",
-      "agent": "scanner",
-      "title": "Claude Omnix",
-      "detail": "liq $11.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 139,
-      "ts": "2026-12-03T16:10:46.823989+00:00",
-      "kind": "scan_kill",
-      "mint": "MExdcmZzFgJ2RZyzd1j43vhmMpVmx3kdt93nZfKpump",
-      "name": "Quantum Resistant Ledger",
-      "agent": "scanner",
-      "title": "Quantum Resistant Ledger",
-      "detail": "top 10 hold 98%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T17:14:17.937753+00:00"
+  "updated_at": "2026-12-11T17:15:20.369815+00:00"
 }
