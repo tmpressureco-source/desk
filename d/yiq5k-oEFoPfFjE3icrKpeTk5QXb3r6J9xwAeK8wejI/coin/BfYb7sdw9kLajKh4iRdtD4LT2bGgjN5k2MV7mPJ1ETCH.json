@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Bitcoin Cat",
+    "symbol": "BCAT",
+    "pool": "CSFJNUXprz9PguuKdjjYbxpvn5pw9mR5RHXvyvt59Xcd",
     "chain": "solana",
     "creator": "BX9ngcXTyF65CMRaQ9XjckRnzEmosirdHrW4vK78XKRX",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-11T16:08:29.151438+00:00",
     "first_seen_at": "2026-12-11T16:08:29.151568+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T16:08:37.799345+00:00",
+      "price_usd": 3.685e-05,
+      "volume_m5": 10227.23
+    }
+  ],
   "link": "https://fomo.family/coin?address=BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T16:08:30.661959+00:00"
+  "scan": {
+    "id": 318,
+    "mint": "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH",
+    "ts": "2026-12-11T16:08:38.127823+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 39.57672709256957,
+    "h1_change_pct": 948.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 40%"
+  },
+  "updated_at": "2026-12-11T16:09:33.344659+00:00"
 }

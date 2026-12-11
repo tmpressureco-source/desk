@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "This is fine",
+    "symbol": "Hedgemas",
+    "pool": "8vUiQykxhrnZZRUmJ9dtkrv5Vges9FNnXrTL1F7UGfvG",
     "chain": "solana",
     "creator": "5Tn2D4TWwH1YiC7VFcQfT6zUciD1zNAboicbuBfj31Ym",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-11T16:08:13.096330+00:00",
     "first_seen_at": "2026-12-11T16:08:13.096561+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T16:08:37.475465+00:00",
+      "price_usd": 2.48e-05,
+      "volume_m5": 97.42
+    }
+  ],
   "link": "https://fomo.family/coin?address=12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T16:08:30.662204+00:00"
+  "scan": {
+    "id": 317,
+    "mint": "12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump",
+    "ts": "2026-12-11T16:08:37.796792+00:00",
+    "liquidity_usd": 8958.95,
+    "top10_pct": 74.7301641572783,
+    "h1_change_pct": 5.43,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.0K"
+  },
+  "updated_at": "2026-12-11T16:09:33.344905+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DuBqTbgCcpT1PSmc4bvYNbLzVPnVeWCSTTotDwPnpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "THE DAD",
+    "symbol": "$ROODAD",
+    "pool": "Gs8cWVw7iSZynoNefhjCxoJ9k9hkmBkasFgddJcVx9S9",
     "chain": "solana",
     "creator": "5D1BQUbY5xZ9TvVXsUHkD8wbpnunPJt21qiKsSrqKfuU",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-11T16:07:58.702219+00:00",
     "first_seen_at": "2026-12-11T16:07:58.702382+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T16:08:37.101170+00:00",
+      "price_usd": 5.834e-09,
+      "volume_m5": 9.83
+    }
+  ],
   "link": "https://fomo.family/coin?address=DuBqTbgCcpT1PSmc4bvYNbLzVPnVeWCSTTotDwPnpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T16:08:30.662415+00:00"
+  "scan": {
+    "id": 316,
+    "mint": "DuBqTbgCcpT1PSmc4bvYNbLzVPnVeWCSTTotDwPnpump",
+    "ts": "2026-12-11T16:08:37.473841+00:00",
+    "liquidity_usd": 6.14,
+    "top10_pct": 44.15817031602433,
+    "h1_change_pct": -84.27,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6"
+  },
+  "updated_at": "2026-12-11T16:09:33.345143+00:00"
 }
