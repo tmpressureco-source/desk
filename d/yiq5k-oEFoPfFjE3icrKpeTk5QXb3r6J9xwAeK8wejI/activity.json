@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 346,
+      "ts": "2026-12-11T20:18:26.670107+00:00",
+      "kind": "scan_kill",
+      "mint": "Bra2kEVq1Rezy3sRstA8N2JmbBXnas9BUZrtWwhHpump",
+      "name": "LMAO",
+      "agent": "scanner",
+      "title": "LMAO",
+      "detail": "liq $6",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 345,
+      "ts": "2026-12-11T20:18:26.283433+00:00",
+      "kind": "scan_kill",
+      "mint": "Cz3gzhTU6WCzTQ1vwKwzMH1EFW38ZEcocpTBvna3pump",
+      "name": "Pew Pew Pew",
+      "agent": "scanner",
+      "title": "Pew Pew Pew",
+      "detail": "liq $5",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 344,
       "ts": "2026-12-11T20:12:11.713989+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 146,
-      "ts": "2026-12-03T19:13:05.030827+00:00",
-      "kind": "scan_kill",
-      "mint": "5FDjHWiguXuLTDLMXkik3DKg1DcmNFzscG54cpnypump",
-      "name": "Actually Indian",
-      "agent": "scanner",
-      "title": "Actually Indian",
-      "detail": "liq $1.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 145,
-      "ts": "2026-12-03T18:13:12.146057+00:00",
-      "kind": "scan_kill",
-      "mint": "Gc1bAGE8zRneBjwNL2E6jMadV2oG6CVG39VCwwewpump",
-      "name": "Quantum Cat",
-      "agent": "scanner",
-      "title": "Quantum Cat",
-      "detail": "liq $3",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T20:18:22.813291+00:00"
+  "updated_at": "2026-12-11T21:05:34.615594+00:00"
 }

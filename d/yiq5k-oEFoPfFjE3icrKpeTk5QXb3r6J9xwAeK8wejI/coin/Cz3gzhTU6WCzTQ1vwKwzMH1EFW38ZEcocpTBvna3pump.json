@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Cz3gzhTU6WCzTQ1vwKwzMH1EFW38ZEcocpTBvna3pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Pew Pew Pew",
+    "symbol": "PEW",
+    "pool": "3riibZo92WFcHT4imDn888tzkb4e1m16WvvBZZxCXuot",
     "chain": "solana",
     "creator": "864ToTKBm1wHjYyYe4mv46TkS13PZ4RyT3iGSpeAFEQP",
     "creator_balance_at_migration": 0.1760459373424,
     "migrated_at": "2026-12-11T20:12:16.292765+00:00",
     "first_seen_at": "2026-12-11T20:12:16.293053+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T20:18:25.582327+00:00",
+      "price_usd": 1.301e-09,
+      "volume_m5": 0.12
+    }
+  ],
   "link": "https://fomo.family/coin?address=Cz3gzhTU6WCzTQ1vwKwzMH1EFW38ZEcocpTBvna3pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T20:18:22.822997+00:00"
+  "scan": {
+    "id": 327,
+    "mint": "Cz3gzhTU6WCzTQ1vwKwzMH1EFW38ZEcocpTBvna3pump",
+    "ts": "2026-12-11T20:18:26.282626+00:00",
+    "liquidity_usd": 4.63,
+    "top10_pct": 19.095934186829247,
+    "h1_change_pct": -98.33,
+    "age_min": 6,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-11T21:05:34.624197+00:00"
 }
