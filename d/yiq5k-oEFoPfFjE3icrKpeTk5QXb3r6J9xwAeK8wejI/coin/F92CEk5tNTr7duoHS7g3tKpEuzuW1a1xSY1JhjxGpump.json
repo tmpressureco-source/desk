@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "F92CEk5tNTr7duoHS7g3tKpEuzuW1a1xSY1JhjxGpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Punch",
+    "symbol": "Punch",
+    "pool": "3MD3rwoXRz9UTngPCuVuSxbAZHPkpkCjMZ646nwyUNAo",
     "chain": "solana",
     "creator": "FPrWHsHS2SVqSpCZrsdqfiND2un8d4rQN1tNQJ8febNs",
     "creator_balance_at_migration": 0.67154159560405,
     "migrated_at": "2026-12-11T11:04:38.439034+00:00",
     "first_seen_at": "2026-12-11T11:04:38.439136+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T11:05:39.397167+00:00",
+      "price_usd": 1.413e-07,
+      "volume_m5": 0.94
+    }
+  ],
   "link": "https://fomo.family/coin?address=F92CEk5tNTr7duoHS7g3tKpEuzuW1a1xSY1JhjxGpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T11:05:36.765158+00:00"
+  "scan": {
+    "id": 307,
+    "mint": "F92CEk5tNTr7duoHS7g3tKpEuzuW1a1xSY1JhjxGpump",
+    "ts": "2026-12-11T11:05:40.016667+00:00",
+    "liquidity_usd": 56.34,
+    "top10_pct": 94.06548395672621,
+    "h1_change_pct": 6.47,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $56"
+  },
+  "updated_at": "2026-12-11T11:08:56.913663+00:00"
 }

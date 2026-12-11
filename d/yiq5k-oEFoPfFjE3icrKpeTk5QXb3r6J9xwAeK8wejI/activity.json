@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 325,
+      "ts": "2026-12-11T11:05:40.017266+00:00",
+      "kind": "scan_kill",
+      "mint": "F92CEk5tNTr7duoHS7g3tKpEuzuW1a1xSY1JhjxGpump",
+      "name": "Punch",
+      "agent": "scanner",
+      "title": "Punch",
+      "detail": "liq $56",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 324,
       "ts": "2026-12-11T09:10:06.593796+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 125,
-      "ts": "2026-12-03T11:07:23.038697+00:00",
-      "kind": "scan_kill",
-      "mint": "CxZHqFK8xsJr29rw3MoEBwGexamJLSDjBfTgTnz6pump",
-      "name": "OTTERPRENEUR",
-      "agent": "scanner",
-      "title": "OTTERPRENEUR",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T11:05:36.762672+00:00"
+  "updated_at": "2026-12-11T11:08:56.910707+00:00"
 }
