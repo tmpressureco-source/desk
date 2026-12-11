@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 333,
+      "ts": "2026-12-11T16:07:36.968350+00:00",
+      "kind": "scan_kill",
+      "mint": "DtXLFvo3ksPXdYDD8L5Pvij7sbhGqBhYHLK1tPcLpump",
+      "name": "Silly Cat",
+      "agent": "scanner",
+      "title": "Silly Cat",
+      "detail": "liq $33",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 332,
       "ts": "2026-12-11T16:06:36.288117+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 133,
-      "ts": "2026-12-03T14:09:55.427068+00:00",
-      "kind": "scan_kill",
-      "mint": "39w8sjKuzLzho5DBuN4ZgBWbXyERXkB3S3ZCeXTCpump",
-      "name": ".",
-      "agent": "scanner",
-      "title": ".",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-11T16:07:28.145566+00:00"
+  "updated_at": "2026-12-11T16:08:30.659493+00:00"
 }

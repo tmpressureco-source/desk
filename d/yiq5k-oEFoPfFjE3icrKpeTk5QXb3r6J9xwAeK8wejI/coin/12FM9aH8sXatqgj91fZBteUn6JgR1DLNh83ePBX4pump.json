@@ -1,0 +1,18 @@
+{
+  "coin": {
+    "mint": "12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump",
+    "name": null,
+    "symbol": null,
+    "pool": null,
+    "chain": "solana",
+    "creator": "5Tn2D4TWwH1YiC7VFcQfT6zUciD1zNAboicbuBfj31Ym",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-11T16:08:13.096330+00:00",
+    "first_seen_at": "2026-12-11T16:08:13.096561+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": null,
+  "updated_at": "2026-12-11T16:08:30.662204+00:00"
+}

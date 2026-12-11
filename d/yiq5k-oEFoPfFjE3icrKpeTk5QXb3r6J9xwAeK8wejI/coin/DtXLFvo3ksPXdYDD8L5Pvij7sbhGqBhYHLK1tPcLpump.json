@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DtXLFvo3ksPXdYDD8L5Pvij7sbhGqBhYHLK1tPcLpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Silly Cat",
+    "symbol": "Silly Cat",
+    "pool": "vZbvajQAS1x1EdhqFCGViyDZL4LVULgYqFYKT9CejxP",
     "chain": "solana",
     "creator": "CYwjjZSV67Gz8PL3LzHKmqYZKuSTNeG8h1BaA2nD7L6j",
     "creator_balance_at_migration": 22.9383309911297,
     "migrated_at": "2026-12-11T16:06:46.819629+00:00",
     "first_seen_at": "2026-12-11T16:06:46.819746+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-11T16:07:36.381912+00:00",
+      "price_usd": 5.173e-08,
+      "volume_m5": 406.29
+    }
+  ],
   "link": "https://fomo.family/coin?address=DtXLFvo3ksPXdYDD8L5Pvij7sbhGqBhYHLK1tPcLpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-11T16:07:28.148526+00:00"
+  "scan": {
+    "id": 315,
+    "mint": "DtXLFvo3ksPXdYDD8L5Pvij7sbhGqBhYHLK1tPcLpump",
+    "ts": "2026-12-11T16:07:36.967612+00:00",
+    "liquidity_usd": 33.4,
+    "top10_pct": 72.3547747375108,
+    "h1_change_pct": -53.4,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $33"
+  },
+  "updated_at": "2026-12-11T16:08:30.662588+00:00"
 }
