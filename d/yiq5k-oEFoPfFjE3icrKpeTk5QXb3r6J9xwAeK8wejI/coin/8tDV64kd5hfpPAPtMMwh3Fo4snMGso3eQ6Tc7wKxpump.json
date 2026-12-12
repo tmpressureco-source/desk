@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "8tDV64kd5hfpPAPtMMwh3Fo4snMGso3eQ6Tc7wKxpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SI2027",
+    "symbol": "SI2027",
+    "pool": "3S1eoLzdPWiuwx84CYjsoX3xBLgiQZevRJfragpRjEay",
     "chain": "solana",
     "creator": "3cWiLkqyoMDWokjLfP3h5K12nUohkgQjAGQnxNat5TaL",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=8tDV64kd5hfpPAPtMMwh3Fo4snMGso3eQ6Tc7wKxpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T13:06:07.713723+00:00"
+  "scan": {
+    "id": 345,
+    "mint": "8tDV64kd5hfpPAPtMMwh3Fo4snMGso3eQ6Tc7wKxpump",
+    "ts": "2026-12-12T13:06:11.081326+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 49.80643598587164,
+    "h1_change_pct": 149.0,
+    "age_min": 59,
+    "verdict": "kill",
+    "reason": "top 10 hold 50%"
+  },
+  "updated_at": "2026-12-12T14:09:43.602121+00:00"
 }

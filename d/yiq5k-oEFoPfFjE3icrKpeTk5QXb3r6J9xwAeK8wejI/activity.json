@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 363,
+      "ts": "2026-12-12T13:06:11.081889+00:00",
+      "kind": "scan_kill",
+      "mint": "8tDV64kd5hfpPAPtMMwh3Fo4snMGso3eQ6Tc7wKxpump",
+      "name": "SI2027",
+      "agent": "scanner",
+      "title": "SI2027",
+      "detail": "top 10 hold 50%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 362,
       "ts": "2026-12-12T12:08:12.358130+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 163,
-      "ts": "2026-12-04T02:14:10.225163+00:00",
-      "kind": "scan_kill",
-      "mint": "BrpibPbxsxWR5BddoDGXfJajQwNm8wos63yAjijKpump",
-      "name": "mona the badie",
-      "agent": "scanner",
-      "title": "mona the badie",
-      "detail": "top 10 hold 99%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T13:06:07.709793+00:00"
+  "updated_at": "2026-12-12T14:09:43.594927+00:00"
 }
