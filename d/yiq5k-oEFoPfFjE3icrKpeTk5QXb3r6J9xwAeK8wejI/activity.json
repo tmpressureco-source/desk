@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 359,
+      "ts": "2026-12-12T11:07:50.919921+00:00",
+      "kind": "scan_kill",
+      "mint": "4ywjcHWRxZNuk5r2crDjTXwvWjftrL85R8xXS5a8pump",
+      "name": "QuantumPepe Tribute Mayhem Coin",
+      "agent": "scanner",
+      "title": "QuantumPepe Tribute Mayhem Coin",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 358,
       "ts": "2026-12-12T05:05:35.746999+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 159,
-      "ts": "2026-12-04T00:09:21.263430+00:00",
-      "kind": "scan_kill",
-      "mint": "CMdDuTRwynVakfFRekHS5Ecu1X6UCnUhqX9MuHh5pump",
-      "name": "Magic Cat",
-      "agent": "scanner",
-      "title": "Magic Cat",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T11:07:47.241877+00:00"
+  "updated_at": "2026-12-12T11:08:49.777310+00:00"
 }
