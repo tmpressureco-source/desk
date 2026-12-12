@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9ExMkWwRumZ4kXpk68E2RJYbdUVx1dKTxLA6AQb5pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "NVIDIA",
+    "symbol": "NVIDIA",
+    "pool": "8DDj1ukdNkNcJ3QS4YBRGxfjLqkKGRt94CUVzWnJC6zT",
     "chain": "solana",
     "creator": "8EHnbFrNcZFjzZm1vDEuSeuzqJ11Fo9zdGLWMKeYELgA",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T03:13:57.132860+00:00",
     "first_seen_at": "2026-12-12T03:13:57.133023+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T04:12:04.859065+00:00",
+      "price_usd": 7.114e-05,
+      "volume_m5": 3820.84
+    }
+  ],
   "link": "https://fomo.family/coin?address=9ExMkWwRumZ4kXpk68E2RJYbdUVx1dKTxLA6AQb5pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T04:12:01.679009+00:00"
+  "scan": {
+    "id": 336,
+    "mint": "9ExMkWwRumZ4kXpk68E2RJYbdUVx1dKTxLA6AQb5pump",
+    "ts": "2026-12-12T04:12:05.526243+00:00",
+    "liquidity_usd": 16155.31,
+    "top10_pct": 43.50639309846681,
+    "h1_change_pct": 178.0,
+    "age_min": 58,
+    "verdict": "kill",
+    "reason": "liq $16.2K"
+  },
+  "updated_at": "2026-12-12T04:13:04.335687+00:00"
 }
