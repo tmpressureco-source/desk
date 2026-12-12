@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "7UZJ6L4YWZhRTJK5MRm6wbiUrs8hTZBdK4MdKaippump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "FingerCat",
+    "symbol": "FNGCAT",
+    "pool": "9xaun2pDzABBMq9Uzok8DzBMix5wmeMLfMcTo6AFFgyk",
     "chain": "solana",
     "creator": "Em1RBcEsJickipHy1A1FSDifpUaWtTm7t3LRLrBSGkn5",
     "creator_balance_at_migration": 46.639434624175294,
     "migrated_at": "2026-12-12T16:04:00.828392+00:00",
     "first_seen_at": "2026-12-12T16:04:00.828560+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T16:04:27.712613+00:00",
+      "price_usd": 1.697e-08,
+      "volume_m5": 13.93
+    }
+  ],
   "link": "https://fomo.family/coin?address=7UZJ6L4YWZhRTJK5MRm6wbiUrs8hTZBdK4MdKaippump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T16:04:24.942498+00:00"
+  "scan": {
+    "id": 352,
+    "mint": "7UZJ6L4YWZhRTJK5MRm6wbiUrs8hTZBdK4MdKaippump",
+    "ts": "2026-12-12T16:04:28.234569+00:00",
+    "liquidity_usd": 5.94,
+    "top10_pct": 73.65145315487955,
+    "h1_change_pct": 41.19,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6"
+  },
+  "updated_at": "2026-12-12T16:05:27.684969+00:00"
 }
