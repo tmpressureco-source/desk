@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3eVBRdKmSPrGR63gCWonupYTAGh7K6q8tZ9mJb3rpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "GATTO",
+    "symbol": "giftcat",
+    "pool": "27FyJLNF3iY8poa9WcybdVJrHyykhR2v1618tUnyixT1",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "8NufdPMwd9UYri6YxqpuFX5fn82F3KamSqAe8mEQZoao",
+    "creator_balance_at_migration": 51.436100502339954,
     "migrated_at": "2026-12-12T18:12:43.409494+00:00",
     "first_seen_at": "2026-12-12T18:12:43.409912+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T18:12:46.251563+00:00",
+      "price_usd": 4.129e-07,
+      "volume_m5": 114.98
+    }
+  ],
   "link": "https://fomo.family/coin?address=3eVBRdKmSPrGR63gCWonupYTAGh7K6q8tZ9mJb3rpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T18:12:43.439242+00:00"
+  "scan": {
+    "id": 360,
+    "mint": "3eVBRdKmSPrGR63gCWonupYTAGh7K6q8tZ9mJb3rpump",
+    "ts": "2026-12-12T18:12:46.773657+00:00",
+    "liquidity_usd": 30.14,
+    "top10_pct": 90.45147551920014,
+    "h1_change_pct": 2908.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $30"
+  },
+  "updated_at": "2026-12-12T19:10:04.321109+00:00"
 }

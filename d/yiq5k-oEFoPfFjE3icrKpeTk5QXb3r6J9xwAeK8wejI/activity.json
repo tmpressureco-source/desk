@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 378,
+      "ts": "2026-12-12T18:12:46.774710+00:00",
+      "kind": "scan_kill",
+      "mint": "3eVBRdKmSPrGR63gCWonupYTAGh7K6q8tZ9mJb3rpump",
+      "name": "GATTO",
+      "agent": "scanner",
+      "title": "GATTO",
+      "detail": "liq $30",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 377,
       "ts": "2026-12-12T18:09:10.412774+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 178,
-      "ts": "2026-12-05T01:16:42.848763+00:00",
-      "kind": "scan_kill",
-      "mint": "Gn3uwCwpxWzYZEFm7UMGfHJMzXo2mZQpf73EP6Vopump",
-      "name": "\u798f",
-      "agent": "scanner",
-      "title": "\u798f",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T18:12:43.435823+00:00"
+  "updated_at": "2026-12-12T19:10:04.316417+00:00"
 }
