@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "we7rx3m7DAwF9sZ685h2dXzd81H72Jnjkeiuh6Xpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "UOF",
+    "symbol": "UOF",
+    "pool": "FQNzsixy5G6hdEZiG4fVrG8MzgcwuaF12pDEwHYCoKu5",
     "chain": "solana",
     "creator": "BhGdqRBMrNZnHNW5UXXjLo5JGSzH8rSZvpV3QyMWSgL3",
     "creator_balance_at_migration": 99.87968235057026,
     "migrated_at": "2026-12-12T17:13:40.201794+00:00",
     "first_seen_at": "2026-12-12T17:13:40.201995+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T18:09:09.923719+00:00",
+      "price_usd": 0.7121,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=we7rx3m7DAwF9sZ685h2dXzd81H72Jnjkeiuh6Xpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T18:09:06.924224+00:00"
+  "scan": {
+    "id": 359,
+    "mint": "we7rx3m7DAwF9sZ685h2dXzd81H72Jnjkeiuh6Xpump",
+    "ts": "2026-12-12T18:09:10.411683+00:00",
+    "liquidity_usd": 1701330.46,
+    "top10_pct": 99.88057187183018,
+    "h1_change_pct": 2944207.0,
+    "age_min": 55,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-12T18:10:09.812559+00:00"
 }

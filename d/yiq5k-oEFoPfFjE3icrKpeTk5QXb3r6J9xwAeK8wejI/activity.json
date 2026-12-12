@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 377,
+      "ts": "2026-12-12T18:09:10.412774+00:00",
+      "kind": "scan_kill",
+      "mint": "we7rx3m7DAwF9sZ685h2dXzd81H72Jnjkeiuh6Xpump",
+      "name": "UOF",
+      "agent": "scanner",
+      "title": "UOF",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 376,
       "ts": "2026-12-12T16:17:59.030186+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 177,
-      "ts": "2026-12-05T01:16:42.787464+00:00",
-      "kind": "scan_kill",
-      "mint": "EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump",
-      "name": "Quantum Panic",
-      "agent": "scanner",
-      "title": "Quantum Panic",
-      "detail": "liq $35.1K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T18:09:06.919588+00:00"
+  "updated_at": "2026-12-12T18:10:09.809920+00:00"
 }
