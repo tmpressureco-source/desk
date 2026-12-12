@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 353,
+      "ts": "2026-12-12T03:12:32.552333+00:00",
+      "kind": "scan_kill",
+      "mint": "9wc5f6oZkzEiVYRqmMs6wQeeotpHgPnKZzz8radCpump",
+      "name": "America\u2019s Warrior",
+      "agent": "scanner",
+      "title": "America\u2019s Warrior",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 352,
+      "ts": "2026-12-12T03:12:32.551686+00:00",
+      "kind": "scan_kill",
+      "mint": "5pCZuVsktMPBMDpMao3hKbCJGhmBq6fkChgfnb1cpump",
+      "name": "United States Federal Fund",
+      "agent": "scanner",
+      "title": "United States Federal Fund",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 351,
       "ts": "2026-12-12T02:12:28.136737+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 153,
-      "ts": "2026-12-03T22:07:01.651737+00:00",
-      "kind": "scan_kill",
-      "mint": "3iu3TmRiu3PRAJLRfQnSXY45qcrrC7Je4BHJzbu8pump",
-      "name": "OP_CAT",
-      "agent": "scanner",
-      "title": "OP_CAT",
-      "detail": "top 10 hold 98%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 152,
-      "ts": "2026-12-03T21:06:12.578801+00:00",
-      "kind": "scan_kill",
-      "mint": "EaXYv4SM1Ln1qjkEDSiL55GtV9m5kCLJMGe7D7etpump",
-      "name": "SOL",
-      "agent": "scanner",
-      "title": "SOL",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T03:12:28.966112+00:00"
+  "updated_at": "2026-12-12T03:13:31.862219+00:00"
 }

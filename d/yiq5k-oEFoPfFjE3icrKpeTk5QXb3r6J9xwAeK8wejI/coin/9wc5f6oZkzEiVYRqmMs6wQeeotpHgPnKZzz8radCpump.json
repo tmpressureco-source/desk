@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "9wc5f6oZkzEiVYRqmMs6wQeeotpHgPnKZzz8radCpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "America\u2019s Warrior",
+    "symbol": "WARRIOR",
+    "pool": "6PWDtUUtziNv7Uovc9M716u8bjXVGZ1CcFETgZCyetAH",
     "chain": "solana",
     "creator": "HpCADYyErYDSavWF48sgq996iwpGWtdX23J7ZsYUTPYi",
     "creator_balance_at_migration": 83.2487814972416,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=9wc5f6oZkzEiVYRqmMs6wQeeotpHgPnKZzz8radCpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T03:12:28.970032+00:00"
+  "scan": {
+    "id": 335,
+    "mint": "9wc5f6oZkzEiVYRqmMs6wQeeotpHgPnKZzz8radCpump",
+    "ts": "2026-12-12T03:12:32.552124+00:00",
+    "liquidity_usd": null,
+    "top10_pct": null,
+    "h1_change_pct": null,
+    "age_min": 60,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-12T03:13:31.867092+00:00"
 }
