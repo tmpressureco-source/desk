@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 379,
+      "ts": "2026-12-12T20:14:43.673964+00:00",
+      "kind": "scan_kill",
+      "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
+      "name": "Morph Liquidity",
+      "agent": "scanner",
+      "title": "Morph Liquidity",
+      "detail": "liq $9.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 378,
       "ts": "2026-12-12T18:12:46.774710+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 179,
-      "ts": "2026-12-05T04:11:52.988140+00:00",
-      "kind": "scan_kill",
-      "mint": "EytQXW9jKDyETgmRb5QH2YwXnzcdqyP3XC5w91Wqpump",
-      "name": "Doomo The Bear",
-      "agent": "scanner",
-      "title": "Doomo The Bear",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T20:14:40.112516+00:00"
+  "updated_at": "2026-12-12T20:18:21.801140+00:00"
 }

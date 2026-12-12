@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Morph Liquidity",
+    "symbol": "MORPH",
+    "pool": "HwWth88TjzXaJeKao7fSvtvRszat8ioejDy6jsxZhDkV",
     "chain": "solana",
     "creator": "DyzQhrt18DbFpBd6WWiVw4gmffEKDDT7Bfb2e3vPpQqX",
     "creator_balance_at_migration": 0.1800043716666556,
     "migrated_at": "2026-12-12T20:13:54.323633+00:00",
     "first_seen_at": "2026-12-12T20:13:54.323758+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T20:14:43.033189+00:00",
+      "price_usd": 2.484e-05,
+      "volume_m5": 354.13
+    }
+  ],
   "link": "https://fomo.family/coin?address=797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T20:14:40.115043+00:00"
+  "scan": {
+    "id": 361,
+    "mint": "797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe",
+    "ts": "2026-12-12T20:14:43.672570+00:00",
+    "liquidity_usd": 9016.37,
+    "top10_pct": 27.84624031111274,
+    "h1_change_pct": 4.14,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.0K"
+  },
+  "updated_at": "2026-12-12T20:18:21.806298+00:00"
 }
