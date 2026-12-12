@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CAtX2Dh3C9KhtYFyWSfxFTbLL2hNuBuVNrtUEehtpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Toad Cat",
+    "symbol": "TOAD",
+    "pool": "3FiZymPPro1X1yJ1on4tjVGB9oFEwPTPoGoJhVx5qLYg",
     "chain": "solana",
     "creator": "9pqjdS6pcrK48UGR3njHn8CCGEMNXQkth71Gu1YTJiUp",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T04:12:11.107045+00:00",
     "first_seen_at": "2026-12-12T04:12:11.107177+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T04:13:06.926860+00:00",
+      "price_usd": 4.824e-09,
+      "volume_m5": 6.76
+    }
+  ],
   "link": "https://fomo.family/coin?address=CAtX2Dh3C9KhtYFyWSfxFTbLL2hNuBuVNrtUEehtpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T04:13:04.335381+00:00"
+  "scan": {
+    "id": 337,
+    "mint": "CAtX2Dh3C9KhtYFyWSfxFTbLL2hNuBuVNrtUEehtpump",
+    "ts": "2026-12-12T04:13:07.340662+00:00",
+    "liquidity_usd": 4.75,
+    "top10_pct": 70.9529535337358,
+    "h1_change_pct": -82.75,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-12T04:17:33.466661+00:00"
 }

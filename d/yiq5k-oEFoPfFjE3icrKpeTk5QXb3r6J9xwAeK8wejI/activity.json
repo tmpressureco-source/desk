@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 355,
+      "ts": "2026-12-12T04:13:07.342267+00:00",
+      "kind": "scan_kill",
+      "mint": "CAtX2Dh3C9KhtYFyWSfxFTbLL2hNuBuVNrtUEehtpump",
+      "name": "The Toad Cat",
+      "agent": "scanner",
+      "title": "The Toad Cat",
+      "detail": "liq $5",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 354,
       "ts": "2026-12-12T04:12:05.527762+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 155,
-      "ts": "2026-12-03T22:08:04.181588+00:00",
-      "kind": "scan_kill",
-      "mint": "CLu344N2R24jwRqJoUzQ74gpzrqTd967h9HqGZv7pump",
-      "name": "Solar Energy ",
-      "agent": "scanner",
-      "title": "Solar Energy ",
-      "detail": "liq $17",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T04:13:04.333203+00:00"
+  "updated_at": "2026-12-12T04:17:33.461556+00:00"
 }
