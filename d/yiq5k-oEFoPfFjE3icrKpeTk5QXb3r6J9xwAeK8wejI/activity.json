@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 349,
+      "ts": "2026-12-12T01:13:17.821989+00:00",
+      "kind": "scan_kill",
+      "mint": "BdRJZbPvEEmAc35qzRZoNiNXzCzJ4fu9uMTC5s7jpump",
+      "name": "MOON BUCK$",
+      "agent": "scanner",
+      "title": "MOON BUCK$",
+      "detail": "liq $10",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 348,
       "ts": "2026-12-12T00:14:55.814991+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 149,
-      "ts": "2026-12-03T20:11:14.098125+00:00",
-      "kind": "scan_kill",
-      "mint": "3m5SYGf4GyDmcfTfA4mX12x71Xv2XpgXZUE5TwuRpump",
-      "name": "makemerich",
-      "agent": "scanner",
-      "title": "makemerich",
-      "detail": "liq $9",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T01:13:13.712650+00:00"
+  "updated_at": "2026-12-12T01:14:16.358656+00:00"
 }
