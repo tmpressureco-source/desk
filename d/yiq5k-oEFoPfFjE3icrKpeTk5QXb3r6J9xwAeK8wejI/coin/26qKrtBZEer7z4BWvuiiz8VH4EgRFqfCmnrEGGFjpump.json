@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "26qKrtBZEer7z4BWvuiiz8VH4EgRFqfCmnrEGGFjpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Winter Pepe",
+    "symbol": "$WINTERPEP",
+    "pool": "5G26yLqP9RhDCNtKinsXJdhFLV7j8o9b1MLmp5z8ep4g",
     "chain": "solana",
     "creator": "CwngRDBPfjtfdKDBoVshhn9rj4tCQbzfarvQfHdHa9mQ",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T15:14:32.301934+00:00",
     "first_seen_at": "2026-12-12T15:14:32.302009+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T16:02:22.515647+00:00",
+      "price_usd": 9.494e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=26qKrtBZEer7z4BWvuiiz8VH4EgRFqfCmnrEGGFjpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T16:02:19.055248+00:00"
+  "scan": {
+    "id": 348,
+    "mint": "26qKrtBZEer7z4BWvuiiz8VH4EgRFqfCmnrEGGFjpump",
+    "ts": "2026-12-12T16:02:23.138208+00:00",
+    "liquidity_usd": 2.73,
+    "top10_pct": 27.54805886900465,
+    "h1_change_pct": -97.98,
+    "age_min": 47,
+    "verdict": "kill",
+    "reason": "liq $3"
+  },
+  "updated_at": "2026-12-12T16:03:21.819527+00:00"
 }
