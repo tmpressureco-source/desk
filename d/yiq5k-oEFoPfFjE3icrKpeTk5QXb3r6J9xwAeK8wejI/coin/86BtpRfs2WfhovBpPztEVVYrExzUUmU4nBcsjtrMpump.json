@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "86BtpRfs2WfhovBpPztEVVYrExzUUmU4nBcsjtrMpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "$POONtang POULTRY",
+    "symbol": "$POONTANG",
+    "pool": "4X2a9xyY5YYFiQUMdom8JY4yfczszaFGcoambFnKwoG6",
     "chain": "solana",
     "creator": "GHxZ51PPTZ5rXcPquoR8Ej9wC3xYNjuxuPgcvZJ5AxY9",
     "creator_balance_at_migration": 72.70610367316735,
     "migrated_at": "2026-12-12T12:07:36.319112+00:00",
     "first_seen_at": "2026-12-12T12:07:36.319201+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T12:08:12.035832+00:00",
+      "price_usd": 7.695e-09,
+      "volume_m5": 26.44
+    }
+  ],
   "link": "https://fomo.family/coin?address=86BtpRfs2WfhovBpPztEVVYrExzUUmU4nBcsjtrMpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T12:07:45.198158+00:00"
+  "scan": {
+    "id": 344,
+    "mint": "86BtpRfs2WfhovBpPztEVVYrExzUUmU4nBcsjtrMpump",
+    "ts": "2026-12-12T12:08:12.357419+00:00",
+    "liquidity_usd": 5.75,
+    "top10_pct": 81.43434479235779,
+    "h1_change_pct": -68.23,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6"
+  },
+  "updated_at": "2026-12-12T13:05:04.878234+00:00"
 }

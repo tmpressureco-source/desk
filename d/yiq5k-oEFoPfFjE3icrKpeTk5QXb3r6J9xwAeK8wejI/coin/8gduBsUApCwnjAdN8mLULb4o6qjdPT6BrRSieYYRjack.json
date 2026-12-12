@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Odyssean Kangaroo",
+    "symbol": "JACK",
+    "pool": "5y4MqshLkMiXH8EFjcGoBnZiP4zG4VTW8ReM3Du3fQyT",
     "chain": "solana",
     "creator": "EjwvjmrdyiJnKN9fSjCyG1a17xQFnmxGjuAuU9h9mwGX",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T12:07:26.983660+00:00",
     "first_seen_at": "2026-12-12T12:07:26.983751+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T12:08:11.382251+00:00",
+      "price_usd": 1.76e-05,
+      "volume_m5": 1590.06
+    }
+  ],
   "link": "https://fomo.family/coin?address=8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T12:07:45.198540+00:00"
+  "scan": {
+    "id": 343,
+    "mint": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack",
+    "ts": "2026-12-12T12:08:12.030577+00:00",
+    "liquidity_usd": 7466.5,
+    "top10_pct": 31.29977317054746,
+    "h1_change_pct": -27.92,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $7.5K"
+  },
+  "updated_at": "2026-12-12T13:05:04.878770+00:00"
 }

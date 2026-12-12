@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 362,
+      "ts": "2026-12-12T12:08:12.358130+00:00",
+      "kind": "scan_kill",
+      "mint": "86BtpRfs2WfhovBpPztEVVYrExzUUmU4nBcsjtrMpump",
+      "name": "$POONtang POULTRY",
+      "agent": "scanner",
+      "title": "$POONtang POULTRY",
+      "detail": "liq $6",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 361,
+      "ts": "2026-12-12T12:08:12.032129+00:00",
+      "kind": "scan_kill",
+      "mint": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack",
+      "name": "The Odyssean Kangaroo",
+      "agent": "scanner",
+      "title": "The Odyssean Kangaroo",
+      "detail": "liq $7.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 360,
       "ts": "2026-12-12T12:04:40.883285+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 162,
-      "ts": "2026-12-04T02:13:08.977760+00:00",
-      "kind": "scan_kill",
-      "mint": "2pnUewM7tvnYJS6KNgC9bWyhvfHeTSpGWNRf97Qjpump",
-      "name": "The Black Wolf",
-      "agent": "scanner",
-      "title": "The Black Wolf",
-      "detail": "liq $1.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 161,
-      "ts": "2026-12-04T01:14:30.495609+00:00",
-      "kind": "scan_kill",
-      "mint": "6gxuBmPDf98P9xarm6kaDBVf1S2sDU6vvEp3Ufjnpump",
-      "name": "STENKS",
-      "agent": "scanner",
-      "title": "STENKS",
-      "detail": "liq $3",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T12:07:45.194668+00:00"
+  "updated_at": "2026-12-12T13:05:04.872876+00:00"
 }
