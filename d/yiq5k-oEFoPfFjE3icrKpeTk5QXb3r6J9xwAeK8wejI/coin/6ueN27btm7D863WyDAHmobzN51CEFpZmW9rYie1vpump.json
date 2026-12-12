@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6ueN27btm7D863WyDAHmobzN51CEFpZmW9rYie1vpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "memevault.fun",
+    "symbol": "memevault",
+    "pool": "C6yYecc5pEUE3cq1tWrPorYUeSyM5eWB982cPPF2FDWR",
     "chain": "solana",
     "creator": "5GYoyUgGNzSurigM4YRaMxpL12EMfzB7txHuRjJC83Vi",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T13:06:21.235919+00:00",
     "first_seen_at": "2026-12-12T13:06:21.236020+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T14:09:46.474982+00:00",
+      "price_usd": 7.463e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=6ueN27btm7D863WyDAHmobzN51CEFpZmW9rYie1vpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T14:09:43.600432+00:00"
+  "scan": {
+    "id": 347,
+    "mint": "6ueN27btm7D863WyDAHmobzN51CEFpZmW9rYie1vpump",
+    "ts": "2026-12-12T14:09:46.475196+00:00",
+    "liquidity_usd": 6.5,
+    "top10_pct": null,
+    "h1_change_pct": -25.0,
+    "age_min": 63,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-12T14:10:46.345188+00:00"
 }

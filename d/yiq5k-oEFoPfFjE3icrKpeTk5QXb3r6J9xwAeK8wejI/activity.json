@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 365,
+      "ts": "2026-12-12T14:09:46.475457+00:00",
+      "kind": "scan_kill",
+      "mint": "6ueN27btm7D863WyDAHmobzN51CEFpZmW9rYie1vpump",
+      "name": "memevault.fun",
+      "agent": "scanner",
+      "title": "memevault.fun",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 364,
+      "ts": "2026-12-12T14:09:46.473824+00:00",
+      "kind": "scan_kill",
+      "mint": "2ZCgxh6GgrbDuDdeSFXvXcgbs2hscpbuAjFA3W7tpump",
+      "name": "2ZCgxh6G",
+      "agent": "scanner",
+      "title": "2ZCgxh6G",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 363,
       "ts": "2026-12-12T13:06:11.081889+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 165,
-      "ts": "2026-12-04T06:07:35.731519+00:00",
-      "kind": "scan_kill",
-      "mint": "HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump",
-      "name": "catwifmask",
-      "agent": "scanner",
-      "title": "catwifmask",
-      "detail": "liq $3",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 164,
-      "ts": "2026-12-04T04:06:22.763404+00:00",
-      "kind": "scan_kill",
-      "mint": "56nzjA7M5jSpJpoh7jhc2GCrEFAHJxMWZYMbfKezpump",
-      "name": "bluebox",
-      "agent": "scanner",
-      "title": "bluebox",
-      "detail": "liq $17",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T14:09:43.594927+00:00"
+  "updated_at": "2026-12-12T14:10:46.341187+00:00"
 }
