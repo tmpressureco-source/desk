@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Faucat",
+    "symbol": "FAUCAT",
+    "pool": "131eZEucRDigTLC8Da1dPXG4gZjAQev4iTJnswVeMjxo",
     "chain": "solana",
     "creator": "3WXeRmQkR4a4NAg2ZPwqYXrq75GrN7ooqMJSAfpKHrHv",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T16:03:15.129743+00:00",
     "first_seen_at": "2026-12-12T16:03:15.129999+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T16:03:25.741724+00:00",
+      "price_usd": 2.018e-05,
+      "volume_m5": 22259.47
+    }
+  ],
   "link": "https://fomo.family/coin?address=AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T16:03:21.819049+00:00"
+  "scan": {
+    "id": 351,
+    "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+    "ts": "2026-12-12T16:03:26.186691+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 44.8304062779573,
+    "h1_change_pct": 932.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 45%"
+  },
+  "updated_at": "2026-12-12T16:04:24.942841+00:00"
 }
