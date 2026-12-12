@@ -10,23 +10,23 @@
   "agents": {
     "scanner": {
       "status": "idle",
-      "heartbeat": "2026-12-12T16:11:47.361870+00:00"
+      "heartbeat": "2026-12-12T16:17:59.588423+00:00"
     },
     "auditor": {
       "status": "idle",
-      "heartbeat": "2026-12-12T16:17:55.263680+00:00"
+      "heartbeat": "2026-12-12T17:12:46.912966+00:00"
     },
     "analyst": {
       "status": "idle",
-      "heartbeat": "2026-12-12T16:17:55.263856+00:00"
+      "heartbeat": "2026-12-12T17:12:46.914217+00:00"
     },
     "executor": {
       "status": "idle",
-      "heartbeat": "2026-12-12T16:17:55.270334+00:00"
+      "heartbeat": "2026-12-12T17:12:46.914789+00:00"
     },
     "risk": {
       "status": "idle",
-      "heartbeat": "2026-12-12T16:17:55.279235+00:00"
+      "heartbeat": "2026-12-12T17:12:46.928849+00:00"
     }
   },
   "positions": [],
@@ -108,7 +108,7 @@
     }
   },
   "signup_url": "https://fomo.family/r/savipww",
-  "waiting": 1,
+  "waiting": 0,
   "scan_counts": {
     "pass": 2,
     "+1281% in 1h": 1,
@@ -202,6 +202,7 @@
     "liq $7.5K": 1,
     "liq $7.6K": 1,
     "liq $8": 2,
+    "liq $8.0K": 1,
     "liq $8.2K": 1,
     "liq $8.3K": 1,
     "liq $8.4K": 1,
@@ -266,5 +267,5 @@
     "top 10 hold 98%": 5,
     "top 10 hold 99%": 18
   },
-  "updated_at": "2026-12-12T16:17:55.296759+00:00"
+  "updated_at": "2026-12-12T17:12:50.098772+00:00"
 }

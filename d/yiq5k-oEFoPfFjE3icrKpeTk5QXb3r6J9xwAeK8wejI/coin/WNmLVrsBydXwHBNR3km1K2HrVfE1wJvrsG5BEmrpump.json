@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "One Sniff Cat",
+    "symbol": "SNIFFCAT",
+    "pool": "8zeu49eAHy5ipkr27GZkVeJcx1nbWqxEBS3sx3VjXh4M",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "5FXb11ZQ6ZVgweEmnuX77jVdLBSg8U5CNUZ4pj1gxtBu",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T16:17:55.253679+00:00",
     "first_seen_at": "2026-12-12T16:17:55.253869+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T16:17:58.549809+00:00",
+      "price_usd": 1.995e-05,
+      "volume_m5": 3626.27
+    }
+  ],
   "link": "https://fomo.family/coin?address=WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T16:17:55.315155+00:00"
+  "scan": {
+    "id": 358,
+    "mint": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
+    "ts": "2026-12-12T16:17:59.029674+00:00",
+    "liquidity_usd": 8016.25,
+    "top10_pct": 27.842114291386753,
+    "h1_change_pct": -45.24,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $8.0K"
+  },
+  "updated_at": "2026-12-12T17:12:50.110665+00:00"
 }

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 376,
+      "ts": "2026-12-12T16:17:59.030186+00:00",
+      "kind": "scan_kill",
+      "mint": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
+      "name": "One Sniff Cat",
+      "agent": "scanner",
+      "title": "One Sniff Cat",
+      "detail": "liq $8.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 375,
       "ts": "2026-12-12T16:11:47.361145+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 176,
-      "ts": "2026-12-05T00:14:38.577436+00:00",
-      "kind": "scan_kill",
-      "mint": "DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump",
-      "name": "Homeless",
-      "agent": "scanner",
-      "title": "Homeless",
-      "detail": "liq $8.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T16:17:55.304627+00:00"
+  "updated_at": "2026-12-12T17:12:50.103671+00:00"
 }
