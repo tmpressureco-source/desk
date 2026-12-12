@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2GAPvmRmeM24HhVUeMa8NHp2neR8NCJeau7ZuNk6pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "67%",
+    "symbol": "SXSN",
+    "pool": "8zGGBLG5g9isdmvdo5bJvLVdvTjvQrfipThktF7PZdZ4",
     "chain": "solana",
     "creator": "DTRbPsLjVLFEjWAPtGmLBQtmgi5zHu4r1xqaSzNLo2eB",
     "creator_balance_at_migration": 0.3017007647013,
     "migrated_at": "2026-12-12T04:13:18.544397+00:00",
     "first_seen_at": "2026-12-12T04:13:18.544504+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T05:04:33.688327+00:00",
+      "price_usd": 3.391e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=2GAPvmRmeM24HhVUeMa8NHp2neR8NCJeau7ZuNk6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T05:04:30.026961+00:00"
+  "scan": {
+    "id": 338,
+    "mint": "2GAPvmRmeM24HhVUeMa8NHp2neR8NCJeau7ZuNk6pump",
+    "ts": "2026-12-12T05:04:34.230654+00:00",
+    "liquidity_usd": 12.72,
+    "top10_pct": 6.75699339464325,
+    "h1_change_pct": -98.79,
+    "age_min": 51,
+    "verdict": "kill",
+    "reason": "liq $13"
+  },
+  "updated_at": "2026-12-12T05:05:32.896041+00:00"
 }
