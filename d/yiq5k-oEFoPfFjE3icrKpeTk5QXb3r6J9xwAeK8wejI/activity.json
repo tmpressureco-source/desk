@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 348,
+      "ts": "2026-12-12T00:14:55.814991+00:00",
+      "kind": "scan_kill",
+      "mint": "Q43ReDs7jg5cST61E3Ds1AXi6SPWPtry1Vgyd2wpump",
+      "name": "Q43ReDs7",
+      "agent": "scanner",
+      "title": "Q43ReDs7",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 347,
       "ts": "2026-12-11T21:05:38.611857+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 148,
-      "ts": "2026-12-03T20:11:13.985392+00:00",
-      "kind": "scan_kill",
-      "mint": "Dr2bPXDxUHR6wYtYjEypsd37Nf45eHrFuwdePPBjpump",
-      "name": "Seyong Coin",
-      "agent": "scanner",
-      "title": "Seyong Coin",
-      "detail": "liq $8.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T00:14:53.090145+00:00"
+  "updated_at": "2026-12-12T00:21:42.882360+00:00"
 }
