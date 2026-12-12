@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 358,
+      "ts": "2026-12-12T05:05:35.746999+00:00",
+      "kind": "scan_kill",
+      "mint": "4vMbDmq8sk1bEPaMV7vWrVHpLEuNjDNHPV41jbPKpump",
+      "name": "AURACOIN",
+      "agent": "scanner",
+      "title": "AURACOIN",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 357,
       "ts": "2026-12-12T05:04:34.585916+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 158,
-      "ts": "2026-12-03T23:09:08.496245+00:00",
-      "kind": "scan_kill",
-      "mint": "CrqPFfmWU1SnZc1BV4PqJVNCmM87DfboXpdoEV23pump",
-      "name": "FAITH",
-      "agent": "scanner",
-      "title": "FAITH",
-      "detail": "liq $10",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T05:05:32.893319+00:00"
+  "updated_at": "2026-12-12T05:06:35.128257+00:00"
 }
