@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 383,
+      "ts": "2026-12-12T22:08:33.201313+00:00",
+      "kind": "scan_kill",
+      "mint": "31MsjChbdAqg5NbE6gnkzNH6EadLxJ63MLQNsg9Dpump",
+      "name": "snowraindeer",
+      "agent": "scanner",
+      "title": "snowraindeer",
+      "detail": "liq $21",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 382,
       "ts": "2026-12-12T21:06:43.187615+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 183,
-      "ts": "2026-12-05T08:08:34.893393+00:00",
-      "kind": "scan_kill",
-      "mint": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump",
-      "name": "Rentcoin",
-      "agent": "scanner",
-      "title": "Rentcoin",
-      "detail": "top 10 hold 46%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T22:08:21.416681+00:00"
+  "updated_at": "2026-12-12T23:08:41.511644+00:00"
 }

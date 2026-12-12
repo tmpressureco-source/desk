@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "31MsjChbdAqg5NbE6gnkzNH6EadLxJ63MLQNsg9Dpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "snowraindeer",
+    "symbol": "Raindeer",
+    "pool": "GuuREoVQFTWavZEFuwJyRCjLL78vyW2Nufqpw2hchnTS",
     "chain": "solana",
     "creator": "2VGmLjrSmAV5iMhdKwQqoJCVDGqy8mw1WpAew4h3XrDQ",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T22:07:44.485389+00:00",
     "first_seen_at": "2026-12-12T22:07:44.485481+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T22:08:32.628055+00:00",
+      "price_usd": 5.197e-08,
+      "volume_m5": 82.13
+    }
+  ],
   "link": "https://fomo.family/coin?address=31MsjChbdAqg5NbE6gnkzNH6EadLxJ63MLQNsg9Dpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T22:08:21.419042+00:00"
+  "scan": {
+    "id": 365,
+    "mint": "31MsjChbdAqg5NbE6gnkzNH6EadLxJ63MLQNsg9Dpump",
+    "ts": "2026-12-12T22:08:33.199716+00:00",
+    "liquidity_usd": 21.01,
+    "top10_pct": 79.8317199686351,
+    "h1_change_pct": 5.72,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $21"
+  },
+  "updated_at": "2026-12-12T23:08:41.517800+00:00"
 }
