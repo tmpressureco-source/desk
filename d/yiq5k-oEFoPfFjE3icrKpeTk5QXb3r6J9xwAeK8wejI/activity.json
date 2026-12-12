@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 360,
+      "ts": "2026-12-12T12:04:40.883285+00:00",
+      "kind": "scan_kill",
+      "mint": "GN2qJwVSzxo6DyLjxk58G33dRy74kdSzzdSQDEQbpump",
+      "name": "Feral Specter",
+      "agent": "scanner",
+      "title": "Feral Specter",
+      "detail": "liq $6",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 359,
       "ts": "2026-12-12T11:07:50.919921+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 160,
-      "ts": "2026-12-04T01:11:56.157720+00:00",
-      "kind": "scan_kill",
-      "mint": "3N1trEqsc4WbCasqqWgUXtQkNRfGaEKazv83KYaUpump",
-      "name": "spider",
-      "agent": "scanner",
-      "title": "spider",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T12:04:37.873701+00:00"
+  "updated_at": "2026-12-12T12:05:40.292015+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GN2qJwVSzxo6DyLjxk58G33dRy74kdSzzdSQDEQbpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Feral Specter",
+    "symbol": "FERSPE",
+    "pool": "B23PRnCVgXzfkx2a5rkf33eHJhqjsTGoK7MBJkX9kMC9",
     "chain": "solana",
     "creator": "Gk5EYqKKCcVCYxJndXEw1uU7GCDj9smr75moka8ocGco",
     "creator_balance_at_migration": 87.67021722028355,
     "migrated_at": "2026-12-12T11:09:12.527297+00:00",
     "first_seen_at": "2026-12-12T11:09:12.527547+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T12:04:40.414672+00:00",
+      "price_usd": 1.848e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=GN2qJwVSzxo6DyLjxk58G33dRy74kdSzzdSQDEQbpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T12:04:37.879733+00:00"
+  "scan": {
+    "id": 342,
+    "mint": "GN2qJwVSzxo6DyLjxk58G33dRy74kdSzzdSQDEQbpump",
+    "ts": "2026-12-12T12:04:40.882136+00:00",
+    "liquidity_usd": 5.83,
+    "top10_pct": 20.536566059095474,
+    "h1_change_pct": -98.26,
+    "age_min": 55,
+    "verdict": "kill",
+    "reason": "liq $6"
+  },
+  "updated_at": "2026-12-12T12:05:40.294756+00:00"
 }
