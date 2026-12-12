@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 382,
+      "ts": "2026-12-12T21:06:43.187615+00:00",
+      "kind": "scan_kill",
+      "mint": "995XeudrYi45mgA2P7RCip3k472PCWti9LkiF1EYpump",
+      "name": "HANS",
+      "agent": "scanner",
+      "title": "HANS",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 381,
+      "ts": "2026-12-12T21:06:42.829259+00:00",
+      "kind": "scan_kill",
+      "mint": "GAExqQLKapFjoSY5WEYePB1SxdfeA9BHEfDtyY5wpump",
+      "name": "The Gates Paradox",
+      "agent": "scanner",
+      "title": "The Gates Paradox",
+      "detail": "top 10 hold 93%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 380,
       "ts": "2026-12-12T20:18:24.992866+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 182,
-      "ts": "2026-12-05T05:11:37.169913+00:00",
-      "kind": "scan_kill",
-      "mint": "SAFEPEaHa339vjPuLPjtZuAv8romUqgJsDJAC5rZWpf",
-      "name": "quanTerm",
-      "agent": "scanner",
-      "title": "quanTerm",
-      "detail": "top 10 hold 38%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 181,
-      "ts": "2026-12-05T04:15:53.597289+00:00",
-      "kind": "scan_kill",
-      "mint": "BHunwpTATpgcRXLno4ZSBKfKhWa7JxDxBEu8WRk2Yf4z",
-      "name": "BITCOIN2",
-      "agent": "scanner",
-      "title": "BITCOIN2",
-      "detail": "liq $10.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T21:06:39.614465+00:00"
+  "updated_at": "2026-12-12T22:06:16.138531+00:00"
 }
