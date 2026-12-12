@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "59hBFjgsvnSsQ1yNnmuXv3nQnUXaG3ewKWEgdTKCpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Heartbeat Cat",
+    "symbol": "BEATCAT",
+    "pool": "3fD8tzP2XjEEfrZasLPtH47u1bPneA7VBFvk4eH4d9Kf",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "Fyod7DTnRkNALxUDJAdMpKDxHs2CU32bRqv2GRNnRUWE",
+    "creator_balance_at_migration": 0.047830704531858635,
     "migrated_at": "2026-12-12T20:18:21.781585+00:00",
     "first_seen_at": "2026-12-12T20:18:21.781773+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T20:18:24.362579+00:00",
+      "price_usd": 0.000287,
+      "volume_m5": 436243.48
+    }
+  ],
   "link": "https://fomo.family/coin?address=59hBFjgsvnSsQ1yNnmuXv3nQnUXaG3ewKWEgdTKCpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T20:18:21.805770+00:00"
+  "scan": {
+    "id": 362,
+    "mint": "59hBFjgsvnSsQ1yNnmuXv3nQnUXaG3ewKWEgdTKCpump",
+    "ts": "2026-12-12T20:18:24.992082+00:00",
+    "liquidity_usd": 34135.04,
+    "top10_pct": 21.237408621477257,
+    "h1_change_pct": 226.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $34.1K"
+  },
+  "updated_at": "2026-12-12T21:05:37.114791+00:00"
 }

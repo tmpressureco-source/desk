@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 380,
+      "ts": "2026-12-12T20:18:24.992866+00:00",
+      "kind": "scan_kill",
+      "mint": "59hBFjgsvnSsQ1yNnmuXv3nQnUXaG3ewKWEgdTKCpump",
+      "name": "Heartbeat Cat",
+      "agent": "scanner",
+      "title": "Heartbeat Cat",
+      "detail": "liq $34.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 379,
       "ts": "2026-12-12T20:14:43.673964+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 180,
-      "ts": "2026-12-05T04:12:23.375666+00:00",
-      "kind": "scan_kill",
-      "mint": "BQix8Be7NfAGb4bPnKBtXTTBqcCfyeJi31L5oDvepump",
-      "name": "DOG100X",
-      "agent": "scanner",
-      "title": "DOG100X",
-      "detail": "liq $15",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T20:18:21.801140+00:00"
+  "updated_at": "2026-12-12T21:05:37.108697+00:00"
 }
