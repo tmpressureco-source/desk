@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 351,
+      "ts": "2026-12-12T02:12:28.136737+00:00",
+      "kind": "scan_kill",
+      "mint": "4xZe4Dcv4vgAmNmZreah7VGdJpxU23cqkNmwnrrJpump",
+      "name": "claude the alligator",
+      "agent": "scanner",
+      "title": "claude the alligator",
+      "detail": "top 10 hold 96%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 350,
+      "ts": "2026-12-12T02:12:27.777844+00:00",
+      "kind": "scan_kill",
+      "mint": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
+      "name": "America\u2019s Warrior",
+      "agent": "scanner",
+      "title": "America\u2019s Warrior",
+      "detail": "liq $7.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 349,
       "ts": "2026-12-12T01:13:17.821989+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 151,
-      "ts": "2026-12-03T21:06:12.497974+00:00",
-      "kind": "scan_kill",
-      "mint": "6y2JbkgTZgcU46fwku5Yf1pudfZ6Zt6nZoES411Cpump",
-      "name": "X",
-      "agent": "scanner",
-      "title": "X",
-      "detail": "top 10 hold 50%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 150,
-      "ts": "2026-12-03T20:14:34.017662+00:00",
-      "kind": "scan_kill",
-      "mint": "DPRaQHfAWM6qQ582VF8LF4HZzEd2N7tP9JMXQE9hpump",
-      "name": "Seyong Coin",
-      "agent": "scanner",
-      "title": "Seyong Coin",
-      "detail": "top 10 hold 57%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-12T02:12:24.916685+00:00"
+  "updated_at": "2026-12-12T02:17:05.977490+00:00"
 }

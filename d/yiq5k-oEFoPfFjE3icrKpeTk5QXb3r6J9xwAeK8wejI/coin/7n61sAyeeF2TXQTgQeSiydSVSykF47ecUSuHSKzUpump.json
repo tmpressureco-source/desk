@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "America\u2019s Warrior",
+    "symbol": "WARRIOR",
+    "pool": "4tkYsorgiokNFtqNAtEq1sjf2ZiDUgmMHfbFSi8BGYnJ",
     "chain": "solana",
     "creator": "4oTMNV4HWau3n1gPutpxvMkZRDhdtoYxkheg8gCgGGkB",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-12T02:11:26.837224+00:00",
     "first_seen_at": "2026-12-12T02:11:26.837361+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-12T02:12:27.407890+00:00",
+      "price_usd": 1.818e-05,
+      "volume_m5": 23611.15
+    }
+  ],
   "link": "https://fomo.family/coin?address=7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T02:12:24.919518+00:00"
+  "scan": {
+    "id": 332,
+    "mint": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
+    "ts": "2026-12-12T02:12:27.777152+00:00",
+    "liquidity_usd": 7608.37,
+    "top10_pct": 7.3615468210779476,
+    "h1_change_pct": -25.98,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $7.6K"
+  },
+  "updated_at": "2026-12-12T02:17:05.985459+00:00"
 }
