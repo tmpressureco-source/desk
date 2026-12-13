@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "CFegm8pavg42JeqwqUU4E3uqQqvxrgmAhSvQpJRMpump",
+    "name": "Krypton Inu",
+    "symbol": "KINU",
+    "pool": "6r8Pnhc61r3Vz3yroRWwoMpBRZG2aBw4SsGVhSZYzKMd",
+    "chain": "solana",
+    "creator": "CJhg5veJBELtH8FRtcqzuufYuyoq96Z4PRdhi9caP4ta",
+    "creator_balance_at_migration": 29.558407889944647,
+    "migrated_at": "2026-12-13T21:14:45.996811+00:00",
+    "first_seen_at": "2026-12-13T21:14:45.996919+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-13T21:15:22.249002+00:00",
+      "price_usd": 3.545e-08,
+      "volume_m5": 0.7
+    }
+  ],
+  "link": "https://fomo.family/coin?address=CFegm8pavg42JeqwqUU4E3uqQqvxrgmAhSvQpJRMpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 388,
+    "mint": "CFegm8pavg42JeqwqUU4E3uqQqvxrgmAhSvQpJRMpump",
+    "ts": "2026-12-13T21:15:22.823256+00:00",
+    "liquidity_usd": 14.27,
+    "top10_pct": 70.6839471043726,
+    "h1_change_pct": 19.58,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $14"
+  },
+  "updated_at": "2026-12-13T21:16:06.393200+00:00"
+}

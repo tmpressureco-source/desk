@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 407,
+      "ts": "2026-12-13T21:15:22.830485+00:00",
+      "kind": "scan_kill",
+      "mint": "CFegm8pavg42JeqwqUU4E3uqQqvxrgmAhSvQpJRMpump",
+      "name": "Krypton Inu",
+      "agent": "scanner",
+      "title": "Krypton Inu",
+      "detail": "liq $14",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 406,
       "ts": "2026-12-13T18:13:06.275773+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 207,
-      "ts": "2026-12-07T00:13:01.313286+00:00",
-      "kind": "scan_kill",
-      "mint": "GrKyErgD7XcmxVJ5BD4JXgo2igHafns42ay4XLGxpump",
-      "name": "Pika",
-      "agent": "scanner",
-      "title": "Pika",
-      "detail": "liq $10",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T21:14:37.415819+00:00"
+  "updated_at": "2026-12-13T21:16:06.389609+00:00"
 }
