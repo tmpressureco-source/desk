@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2ajpcxPXqYJSUAXM8gAFPfBi8rqsBD5WQshzbrEtpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Imaginary Retirement Account",
+    "symbol": "IRA",
+    "pool": "7sLuTD5BL5S9ahUXtfR2an3bfYQLP2NadWkjSUhEG33t",
     "chain": "solana",
     "creator": "88KUYgRqT37GV75dsm31VueJoHNrFP6spufL2ycjQew9",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-13T02:08:25.213843+00:00",
     "first_seen_at": "2026-12-13T02:08:25.216219+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T02:09:19.506208+00:00",
+      "price_usd": 2.026e-05,
+      "volume_m5": 6518.0
+    }
+  ],
   "link": "https://fomo.family/coin?address=2ajpcxPXqYJSUAXM8gAFPfBi8rqsBD5WQshzbrEtpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T02:09:16.477963+00:00"
+  "scan": {
+    "id": 369,
+    "mint": "2ajpcxPXqYJSUAXM8gAFPfBi8rqsBD5WQshzbrEtpump",
+    "ts": "2026-12-13T02:09:19.993593+00:00",
+    "liquidity_usd": 8057.24,
+    "top10_pct": 19.611890947094466,
+    "h1_change_pct": -12.63,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $8.1K"
+  },
+  "updated_at": "2026-12-13T02:10:19.408665+00:00"
 }

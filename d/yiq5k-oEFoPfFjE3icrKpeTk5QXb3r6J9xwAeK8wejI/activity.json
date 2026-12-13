@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 388,
+      "ts": "2026-12-13T02:09:20.003205+00:00",
+      "kind": "scan_kill",
+      "mint": "2ajpcxPXqYJSUAXM8gAFPfBi8rqsBD5WQshzbrEtpump",
+      "name": "Imaginary Retirement Account",
+      "agent": "scanner",
+      "title": "Imaginary Retirement Account",
+      "detail": "liq $8.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 387,
       "ts": "2026-12-13T02:07:09.753919+00:00",
       "kind": "system",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 188,
-      "ts": "2026-12-05T20:07:49.030267+00:00",
-      "kind": "scan_kill",
-      "mint": "8K93E3u3kPVDLNx3xWiow9ZS4XLhG6WFdeFN3ZtSpump",
-      "name": "green cat",
-      "agent": "scanner",
-      "title": "green cat",
-      "detail": "liq $5",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T02:09:16.473032+00:00"
+  "updated_at": "2026-12-13T02:10:19.405468+00:00"
 }
