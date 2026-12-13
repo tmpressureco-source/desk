@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "December Intern",
+    "symbol": "DECINTERN",
+    "pool": "Hocmb7H7wZrwzRvLMSytAp848RBpUFSKLrECndA3jreD",
     "chain": "solana",
     "creator": "8gPbVGtV9fj4KW7qDXCMJVLjkGwcEexCTfKmV96j6HCM",
     "creator_balance_at_migration": 1.0428071671854393,
     "migrated_at": "2026-12-12T23:10:04.734905+00:00",
     "first_seen_at": "2026-12-12T23:10:04.735023+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T00:06:04.485189+00:00",
+      "price_usd": 9.59e-05,
+      "volume_m5": 10241.33
+    }
+  ],
   "link": "https://fomo.family/coin?address=GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-12T23:11:49.305989+00:00"
+  "scan": {
+    "id": 366,
+    "mint": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
+    "ts": "2026-12-13T00:06:05.012606+00:00",
+    "liquidity_usd": 18962.25,
+    "top10_pct": 14.40193003094391,
+    "h1_change_pct": 237.0,
+    "age_min": 55,
+    "verdict": "kill",
+    "reason": "liq $19.0K"
+  },
+  "updated_at": "2026-12-13T00:06:10.889638+00:00"
 }
