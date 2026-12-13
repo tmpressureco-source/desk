@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Ba3VbgdT3YTHS9LFqgBLVNbpAypkRCQ9Krg8vbGipump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Dacity Gold",
+    "symbol": "sol",
+    "pool": "7NmcuBXbkoRvezZFVKsjuPQXhKJmVgbeYzj2k6wpTHAG",
     "chain": "solana",
     "creator": "3tUozf9dzWf34XLbSoAhXowDoonzDorWdyJmtMixKWff",
     "creator_balance_at_migration": 24.4831454893555,
     "migrated_at": "2026-12-13T17:07:22.214086+00:00",
     "first_seen_at": "2026-12-13T17:07:22.214187+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T17:08:01.545570+00:00",
+      "price_usd": 2.22e-07,
+      "volume_m5": 105.02
+    }
+  ],
   "link": "https://fomo.family/coin?address=Ba3VbgdT3YTHS9LFqgBLVNbpAypkRCQ9Krg8vbGipump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T17:07:47.260847+00:00"
+  "scan": {
+    "id": 386,
+    "mint": "Ba3VbgdT3YTHS9LFqgBLVNbpAypkRCQ9Krg8vbGipump",
+    "ts": "2026-12-13T17:08:01.961647+00:00",
+    "liquidity_usd": 32.97,
+    "top10_pct": 91.45608766086626,
+    "h1_change_pct": 668.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $33"
+  },
+  "updated_at": "2026-12-13T18:12:55.110641+00:00"
 }

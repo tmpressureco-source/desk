@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EjmfiRc5vyxrAxMYJDbgEsu9rkqgqMdZv7B1aU8Lpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Greatest Trap",
+    "symbol": "Trap",
+    "pool": "7eBeCgZottzJVxE6Qni9u31rAP3orPi1DZjf9gt3uURj",
     "chain": "solana",
     "creator": "8kaPEbnyxXLX76jVGKvRZbNVNjsrGbAXcKYK8p69CWvV",
     "creator_balance_at_migration": 0.8141572026944487,
     "migrated_at": "2026-12-13T17:07:06.733276+00:00",
     "first_seen_at": "2026-12-13T17:07:06.733428+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T17:08:00.888058+00:00",
+      "price_usd": 4.681e-05,
+      "volume_m5": 7248.04
+    }
+  ],
   "link": "https://fomo.family/coin?address=EjmfiRc5vyxrAxMYJDbgEsu9rkqgqMdZv7B1aU8Lpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T17:07:47.261225+00:00"
+  "scan": {
+    "id": 385,
+    "mint": "EjmfiRc5vyxrAxMYJDbgEsu9rkqgqMdZv7B1aU8Lpump",
+    "ts": "2026-12-13T17:08:01.543491+00:00",
+    "liquidity_usd": 12789.05,
+    "top10_pct": 29.302831359865813,
+    "h1_change_pct": 91.59,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $12.8K"
+  },
+  "updated_at": "2026-12-13T18:12:55.111199+00:00"
 }

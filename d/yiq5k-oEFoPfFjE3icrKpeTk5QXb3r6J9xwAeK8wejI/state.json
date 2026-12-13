@@ -10,23 +10,23 @@
   "agents": {
     "scanner": {
       "status": "idle",
-      "heartbeat": "2026-12-13T17:07:22.669826+00:00"
+      "heartbeat": "2026-12-13T17:08:16.570427+00:00"
     },
     "auditor": {
       "status": "idle",
-      "heartbeat": "2026-12-13T17:07:32.252592+00:00"
+      "heartbeat": "2026-12-13T18:12:43.055525+00:00"
     },
     "analyst": {
       "status": "idle",
-      "heartbeat": "2026-12-13T17:07:32.253046+00:00"
+      "heartbeat": "2026-12-13T18:12:43.055881+00:00"
     },
     "executor": {
       "status": "idle",
-      "heartbeat": "2026-12-13T17:07:32.253176+00:00"
+      "heartbeat": "2026-12-13T18:12:43.055951+00:00"
     },
     "risk": {
       "status": "idle",
-      "heartbeat": "2026-12-13T17:07:32.253469+00:00"
+      "heartbeat": "2026-12-13T18:12:43.106390+00:00"
     }
   },
   "positions": [],
@@ -108,7 +108,7 @@
     }
   },
   "signup_url": "https://fomo.family/r/savipww",
-  "waiting": 2,
+  "waiting": 1,
   "scan_counts": {
     "pass": 2,
     "+1281% in 1h": 1,
@@ -149,6 +149,7 @@
     "liq $12.4K": 1,
     "liq $12.5K": 1,
     "liq $12.7K": 1,
+    "liq $12.8K": 1,
     "liq $125": 1,
     "liq $13": 2,
     "liq $13.6K": 1,
@@ -186,7 +187,7 @@
     "liq $3.6K": 1,
     "liq $3.8K": 1,
     "liq $30": 2,
-    "liq $33": 1,
+    "liq $33": 2,
     "liq $33.3K": 1,
     "liq $34.1K": 1,
     "liq $35.1K": 1,
@@ -278,5 +279,5 @@
     "top 10 hold 98%": 5,
     "top 10 hold 99%": 18
   },
-  "updated_at": "2026-12-13T17:07:47.253681+00:00"
+  "updated_at": "2026-12-13T18:12:55.102682+00:00"
 }
