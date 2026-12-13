@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Magnus",
+    "symbol": "Magnus",
+    "pool": "3L1k3f4iQhZZe2ZjsnjgcB4ZarfEknEcbu8Xc2zDUssa",
     "chain": "solana",
     "creator": "57wFuwbXT6HNqmh32EyXCWZ4zNab5gAy4sqWZccBQeWu",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-13T15:06:41.629657+00:00",
     "first_seen_at": "2026-12-13T15:06:41.629766+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T15:07:43.167338+00:00",
+      "price_usd": 3.16e-05,
+      "volume_m5": 4045.84
+    }
+  ],
   "link": "https://fomo.family/coin?address=3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T15:07:40.446397+00:00"
+  "scan": {
+    "id": 381,
+    "mint": "3pebKJriZor74R9BvvBDVUR8rFPz9a9jsJ9xETFbpump",
+    "ts": "2026-12-13T15:07:43.806977+00:00",
+    "liquidity_usd": 10328.3,
+    "top10_pct": 7.882851337595754,
+    "h1_change_pct": 31.93,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $10.3K"
+  },
+  "updated_at": "2026-12-13T15:08:43.090782+00:00"
 }
