@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "57yEA9KC4Uo6g5Jrsp5JFUwiT49VTQn2kppZsBy9pump",
+    "name": "Falqon",
+    "symbol": "FALQ",
+    "pool": "3Q9bWQ4HbRjHbz7XTJsYa5YYufB4P1Ljkm5SGnWZu6T5",
+    "chain": "solana",
+    "creator": "B7P1h9Z5M6vEDsumnmfpZ8hbsArDJCFVmZzKFUa2J3qn",
+    "creator_balance_at_migration": 10.330706490954352,
+    "migrated_at": "2026-12-13T00:06:20.989594+00:00",
+    "first_seen_at": "2026-12-13T00:06:20.989707+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-13T00:07:05.118890+00:00",
+      "price_usd": 2.856e-05,
+      "volume_m5": 797.03
+    }
+  ],
+  "link": "https://fomo.family/coin?address=57yEA9KC4Uo6g5Jrsp5JFUwiT49VTQn2kppZsBy9pump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 367,
+    "mint": "57yEA9KC4Uo6g5Jrsp5JFUwiT49VTQn2kppZsBy9pump",
+    "ts": "2026-12-13T00:07:05.639426+00:00",
+    "liquidity_usd": 9713.0,
+    "top10_pct": 28.364254545456475,
+    "h1_change_pct": 13.17,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.7K"
+  },
+  "updated_at": "2026-12-13T00:07:13.600253+00:00"
+}
