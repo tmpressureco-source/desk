@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 406,
+      "ts": "2026-12-13T18:13:06.275773+00:00",
+      "kind": "scan_kill",
+      "mint": "6HaMimoCPDwZgpd3uq9jiwP5BzfTBPD8oM8hh1Kzpump",
+      "name": "juan",
+      "agent": "scanner",
+      "title": "juan",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 405,
       "ts": "2026-12-13T17:08:01.962131+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 206,
-      "ts": "2026-12-06T23:09:04.758829+00:00",
-      "kind": "scan_kill",
-      "mint": "3vn8ibcmYoqMWnJHFDtS6uiTc91xTrS2D5boKxYrpump",
-      "name": "fomo",
-      "agent": "scanner",
-      "title": "fomo",
-      "detail": "liq $9.7K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T18:12:55.106073+00:00"
+  "updated_at": "2026-12-13T18:13:58.205794+00:00"
 }
