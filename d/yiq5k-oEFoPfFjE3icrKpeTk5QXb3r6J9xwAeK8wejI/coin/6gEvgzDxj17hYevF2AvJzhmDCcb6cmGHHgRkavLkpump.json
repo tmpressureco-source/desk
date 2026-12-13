@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6gEvgzDxj17hYevF2AvJzhmDCcb6cmGHHgRkavLkpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Adapt WSOP",
+    "symbol": "Adapt",
+    "pool": "CzYdE5QxpgAAprDReiodC4nfWivN6ztTmsQWjTLuPnex",
     "chain": "solana",
     "creator": "E1gFXh8uVoC1ZXggbbe7cx6FKed1ge1HHusdqRZTBdBF",
     "creator_balance_at_migration": 30.959950256397537,
     "migrated_at": "2026-12-13T07:09:06.519345+00:00",
     "first_seen_at": "2026-12-13T07:09:06.519445+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T07:09:53.377566+00:00",
+      "price_usd": 2.592e-05,
+      "volume_m5": 649.28
+    }
+  ],
   "link": "https://fomo.family/coin?address=6gEvgzDxj17hYevF2AvJzhmDCcb6cmGHHgRkavLkpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T07:09:39.960657+00:00"
+  "scan": {
+    "id": 374,
+    "mint": "6gEvgzDxj17hYevF2AvJzhmDCcb6cmGHHgRkavLkpump",
+    "ts": "2026-12-13T07:09:53.805567+00:00",
+    "liquidity_usd": 9267.56,
+    "top10_pct": 77.7341325062253,
+    "h1_change_pct": 4.79,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.3K"
+  },
+  "updated_at": "2026-12-13T08:14:00.023869+00:00"
 }
