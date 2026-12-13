@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 410,
+      "ts": "2026-12-13T22:10:18.526750+00:00",
+      "kind": "scan_kill",
+      "mint": "Dhk6Z3TnELdycPpJG9WJfhWfssdpe8EXX5P4MNyspump",
+      "name": "The PumpFun Bull",
+      "agent": "scanner",
+      "title": "The PumpFun Bull",
+      "detail": "top 10 hold 50%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 409,
+      "ts": "2026-12-13T22:10:18.154520+00:00",
+      "kind": "scan_kill",
+      "mint": "9gvN5wb7rFTHY3edZ7ziXwQrsN86ambCDRMigMXmpump",
+      "name": "DERPCAT",
+      "agent": "scanner",
+      "title": "DERPCAT",
+      "detail": "liq $14",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 408,
       "ts": "2026-12-13T22:09:15.239400+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 210,
-      "ts": "2026-12-07T01:13:33.213303+00:00",
-      "kind": "scan_kill",
-      "mint": "9pyRghaYjeS4qbKC5TxQmK8jf5oMcW2FXpPdpQfepkHY",
-      "name": "the boy who saved crypto",
-      "agent": "scanner",
-      "title": "the boy who saved crypto",
-      "detail": "liq $2.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 209,
-      "ts": "2026-12-07T00:13:01.478421+00:00",
-      "kind": "scan_kill",
-      "mint": "5zfHWMAZvTmNiFcHNfsL6f5yiErKXKrdWfWeDzGepump",
-      "name": "The Black Swinger",
-      "agent": "scanner",
-      "title": "The Black Swinger",
-      "detail": "top 10 hold 54%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T22:10:14.541567+00:00"
+  "updated_at": "2026-12-13T23:06:20.767219+00:00"
 }
