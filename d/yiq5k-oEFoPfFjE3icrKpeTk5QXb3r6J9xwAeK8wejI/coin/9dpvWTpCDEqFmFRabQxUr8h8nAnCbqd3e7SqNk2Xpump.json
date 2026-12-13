@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9dpvWTpCDEqFmFRabQxUr8h8nAnCbqd3e7SqNk2Xpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "UP",
+    "symbol": "UP",
+    "pool": "GxENLB9V3knCU7EFozfRUwBqrY7XgjSucX2a96iTA4RR",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-13T13:14:22.042839+00:00",
     "first_seen_at": "2026-12-13T13:14:22.043554+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T13:15:10.819449+00:00",
+      "price_usd": 2.43e-06,
+      "volume_m5": 238.26
+    }
+  ],
   "link": "https://fomo.family/coin?address=9dpvWTpCDEqFmFRabQxUr8h8nAnCbqd3e7SqNk2Xpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T13:14:56.709046+00:00"
+  "scan": {
+    "id": 379,
+    "mint": "9dpvWTpCDEqFmFRabQxUr8h8nAnCbqd3e7SqNk2Xpump",
+    "ts": "2026-12-13T13:15:11.288224+00:00",
+    "liquidity_usd": 73.5,
+    "top10_pct": 98.87222330233755,
+    "h1_change_pct": 18310.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $74"
+  },
+  "updated_at": "2026-12-13T14:10:00.940151+00:00"
 }

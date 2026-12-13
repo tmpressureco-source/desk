@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 399,
+      "ts": "2026-12-13T13:15:11.585387+00:00",
+      "kind": "scan_kill",
+      "mint": "9x5abkr4DUzYv8crg2QdQWri38rFqZpoETtdp4Ftpump",
+      "name": "TwoStrangers",
+      "agent": "scanner",
+      "title": "TwoStrangers",
+      "detail": "top 10 hold 92%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 398,
+      "ts": "2026-12-13T13:15:11.288757+00:00",
+      "kind": "scan_kill",
+      "mint": "9dpvWTpCDEqFmFRabQxUr8h8nAnCbqd3e7SqNk2Xpump",
+      "name": "UP",
+      "agent": "scanner",
+      "title": "UP",
+      "detail": "liq $74",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 397,
       "ts": "2026-12-13T12:09:10.092175+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 199,
-      "ts": "2026-12-06T16:03:18.932824+00:00",
-      "kind": "scan_kill",
-      "mint": "4jMVmdZqDCBZ6oK3AqgdS1cG8WEtFQzWrggmEbzSpump",
-      "name": "TARGET INC.",
-      "agent": "scanner",
-      "title": "TARGET INC.",
-      "detail": "liq $30",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 198,
-      "ts": "2026-12-06T13:13:36.861168+00:00",
-      "kind": "scan_kill",
-      "mint": "3WQxCp7p8Rr9T7SugT8P5qNr5mSWkM2cN8PxUuQcpump",
-      "name": "MrBeast",
-      "agent": "scanner",
-      "title": "MrBeast",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T13:14:56.705911+00:00"
+  "updated_at": "2026-12-13T14:10:00.935512+00:00"
 }
