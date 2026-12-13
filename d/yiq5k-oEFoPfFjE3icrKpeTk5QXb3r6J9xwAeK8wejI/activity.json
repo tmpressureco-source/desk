@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 396,
+      "ts": "2026-12-13T10:05:14.159303+00:00",
+      "kind": "scan_kill",
+      "mint": "3VsZRTEemrFGsapyNwj2HfqZpi5Hpd2K4reU8as5pump",
+      "name": "CHILLFROG",
+      "agent": "scanner",
+      "title": "CHILLFROG",
+      "detail": "liq $1",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 395,
       "ts": "2026-12-13T09:07:19.842889+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 196,
-      "ts": "2026-12-06T08:13:28.681353+00:00",
-      "kind": "scan_kill",
-      "mint": "Rb4z6uXUn8a3c7iV772Ytrcj7NvnQQobR4YfsVxpump",
-      "name": "American Crypto Reserve",
-      "agent": "scanner",
-      "title": "American Crypto Reserve",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T10:05:06.620658+00:00"
+  "updated_at": "2026-12-13T10:06:09.662525+00:00"
 }
