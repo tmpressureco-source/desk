@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 408,
+      "ts": "2026-12-13T22:09:15.239400+00:00",
+      "kind": "scan_kill",
+      "mint": "B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump",
+      "name": "Maker",
+      "agent": "scanner",
+      "title": "Maker",
+      "detail": "liq $7.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 407,
       "ts": "2026-12-13T21:15:22.830485+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 208,
-      "ts": "2026-12-07T00:13:01.413607+00:00",
-      "kind": "scan_kill",
-      "mint": "HHAgweV7rjMZJ8HzPkbM3kCYPAzVqKs2F33qDnUvpump",
-      "name": "Bitflower\ud83c\udf3b",
-      "agent": "scanner",
-      "title": "Bitflower\ud83c\udf3b",
-      "detail": "top 10 hold 99%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T22:09:11.720736+00:00"
+  "updated_at": "2026-12-13T22:10:14.541567+00:00"
 }
