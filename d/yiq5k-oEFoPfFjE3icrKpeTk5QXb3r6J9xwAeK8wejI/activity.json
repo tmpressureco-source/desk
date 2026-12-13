@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 390,
+      "ts": "2026-12-13T04:14:36.695786+00:00",
+      "kind": "scan_kill",
+      "mint": "8uyDrHKrr9xPye3i8EQvvK3xZJYPPcNJGGGNGnzApump",
+      "name": "Megan Fox",
+      "agent": "scanner",
+      "title": "Megan Fox",
+      "detail": "liq $18",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 389,
       "ts": "2026-12-13T02:12:28.065825+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 190,
-      "ts": "2026-12-05T22:08:33.508547+00:00",
-      "kind": "scan_kill",
-      "mint": "XtgxvLKMYcL7BGHf8FzpZeZrNSjQiBrrPMs4jyQpump",
-      "name": "Two Idiots Trading Solana",
-      "agent": "scanner",
-      "title": "Two Idiots Trading Solana",
-      "detail": "liq $0",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T04:13:54.129590+00:00"
+  "updated_at": "2026-12-13T04:14:56.836642+00:00"
 }

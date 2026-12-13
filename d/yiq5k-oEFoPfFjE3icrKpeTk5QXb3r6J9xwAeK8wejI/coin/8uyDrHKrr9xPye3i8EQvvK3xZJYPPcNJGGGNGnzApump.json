@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "8uyDrHKrr9xPye3i8EQvvK3xZJYPPcNJGGGNGnzApump",
+    "name": "Megan Fox",
+    "symbol": "Fox",
+    "pool": "12TLoKgKybvbXCMWV14TzquqrGZE2L8LSKQqiDL7QUVR",
+    "chain": "solana",
+    "creator": "2c1GfFSvkCd6Q5djW6Dxo1BqAZsFFKCjhG8bqYWgKzNF",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-13T04:13:56.829092+00:00",
+    "first_seen_at": "2026-12-13T04:13:56.829182+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-13T04:14:36.056777+00:00",
+      "price_usd": 5.97e-09,
+      "volume_m5": 340.94
+    }
+  ],
+  "link": "https://fomo.family/coin?address=8uyDrHKrr9xPye3i8EQvvK3xZJYPPcNJGGGNGnzApump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 371,
+    "mint": "8uyDrHKrr9xPye3i8EQvvK3xZJYPPcNJGGGNGnzApump",
+    "ts": "2026-12-13T04:14:36.695158+00:00",
+    "liquidity_usd": 18.1,
+    "top10_pct": 12.45275457081365,
+    "h1_change_pct": -97.76,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $18"
+  },
+  "updated_at": "2026-12-13T04:14:56.839441+00:00"
+}
