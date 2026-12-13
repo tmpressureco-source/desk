@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 395,
+      "ts": "2026-12-13T09:07:19.842889+00:00",
+      "kind": "scan_kill",
+      "mint": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+      "name": "AI Frontier",
+      "agent": "scanner",
+      "title": "AI Frontier",
+      "detail": "top 10 hold 31%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 394,
+      "ts": "2026-12-13T09:07:19.454320+00:00",
+      "kind": "scan_kill",
+      "mint": "EYHMJYErbvLa7tuhvjp1VbZQ1hge8YSKDipWxoBK5oSR",
+      "name": "Wild Cactus",
+      "agent": "scanner",
+      "title": "Wild Cactus",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 393,
       "ts": "2026-12-13T07:09:53.806189+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 195,
-      "ts": "2026-12-06T00:10:55.010307+00:00",
-      "kind": "scan_kill",
-      "mint": "E8XYTGWb15zSvTZRDeG6HdnwousRXQGFyoJgq1p7pump",
-      "name": "FIGHT",
-      "agent": "scanner",
-      "title": "FIGHT",
-      "detail": "liq $1.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 194,
-      "ts": "2026-12-06T00:10:54.952762+00:00",
-      "kind": "scan_kill",
-      "mint": "BXKYYj2WDDxJNt6GaNuSqDUGRGzVfepLN3SemTeUpump",
-      "name": "NATURE",
-      "agent": "scanner",
-      "title": "NATURE",
-      "detail": "liq $3",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T09:07:16.116443+00:00"
+  "updated_at": "2026-12-13T09:08:18.816795+00:00"
 }

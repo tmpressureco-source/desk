@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EYHMJYErbvLa7tuhvjp1VbZQ1hge8YSKDipWxoBK5oSR",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Wild Cactus",
+    "symbol": "CACTUS",
+    "pool": "GwVYK6poNU5focYM3FN71CdTdnuiKei1PXkpoEYRBUoF",
     "chain": "solana",
     "creator": "7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-13T08:16:18.001869+00:00",
     "first_seen_at": "2026-12-13T08:16:18.002000+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T09:07:18.933975+00:00",
+      "price_usd": 4.753e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=EYHMJYErbvLa7tuhvjp1VbZQ1hge8YSKDipWxoBK5oSR&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T09:07:16.120827+00:00"
+  "scan": {
+    "id": 375,
+    "mint": "EYHMJYErbvLa7tuhvjp1VbZQ1hge8YSKDipWxoBK5oSR",
+    "ts": "2026-12-13T09:07:19.453731+00:00",
+    "liquidity_usd": 1.69,
+    "top10_pct": 10.51406580644855,
+    "h1_change_pct": -98.69,
+    "age_min": 51,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-13T09:08:18.820011+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "AI Frontier",
+    "symbol": "FRONTIER",
+    "pool": "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
     "chain": "solana",
     "creator": "H1TRD2XtpMy5RJurDNtboDAUuvfzUCUZn8d82oBW3FZd",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-13T08:16:23.403309+00:00",
     "first_seen_at": "2026-12-13T08:16:23.403404+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T09:07:19.455488+00:00",
+      "price_usd": 0.8234,
+      "volume_m5": 76.21
+    }
+  ],
   "link": "https://fomo.family/coin?address=58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T09:07:16.120410+00:00"
+  "scan": {
+    "id": 376,
+    "mint": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+    "ts": "2026-12-13T09:07:19.842426+00:00",
+    "liquidity_usd": 66360.91,
+    "top10_pct": 31.031677691542257,
+    "h1_change_pct": -0.54,
+    "age_min": 50,
+    "verdict": "kill",
+    "reason": "top 10 hold 31%"
+  },
+  "updated_at": "2026-12-13T09:08:18.819671+00:00"
 }
