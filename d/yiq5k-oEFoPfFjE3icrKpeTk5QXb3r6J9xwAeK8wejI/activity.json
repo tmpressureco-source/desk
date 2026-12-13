@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 397,
+      "ts": "2026-12-13T12:09:10.092175+00:00",
+      "kind": "scan_kill",
+      "mint": "FjvTpPVTSwChHg5zgdKiry1pKmTdHk17bW2Ykhjupump",
+      "name": "HDG",
+      "agent": "scanner",
+      "title": "HDG",
+      "detail": "liq $22",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 396,
       "ts": "2026-12-13T10:05:14.159303+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 197,
-      "ts": "2026-12-06T08:13:28.681993+00:00",
-      "kind": "scan_kill",
-      "mint": "HfuY9iC2888ppxcLa3sj4nypwAg2k4MPsw8TxrT7pump",
-      "name": "Another RUG",
-      "agent": "scanner",
-      "title": "Another RUG",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T12:09:05.778982+00:00"
+  "updated_at": "2026-12-13T12:10:09.454538+00:00"
 }
