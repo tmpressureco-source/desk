@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DADmyBcByPMGgtY5C1hmftjFwq6po4fBcn1pyoB6pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "RDJ Pressing Button",
+    "symbol": "RDJ",
+    "pool": "2MzWTinem5wHNhDmJSLsDwwArhjx8zrpebvk4zmfxPcA",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-13T16:12:18.963192+00:00",
     "first_seen_at": "2026-12-13T16:12:18.963319+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T16:13:16.439457+00:00",
+      "price_usd": 1.741e-05,
+      "volume_m5": 2622.22
+    }
+  ],
   "link": "https://fomo.family/coin?address=DADmyBcByPMGgtY5C1hmftjFwq6po4fBcn1pyoB6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T16:13:07.976803+00:00"
+  "scan": {
+    "id": 383,
+    "mint": "DADmyBcByPMGgtY5C1hmftjFwq6po4fBcn1pyoB6pump",
+    "ts": "2026-12-13T16:13:17.067328+00:00",
+    "liquidity_usd": 7404.16,
+    "top10_pct": 29.292441296535273,
+    "h1_change_pct": -32.26,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $7.4K"
+  },
+  "updated_at": "2026-12-13T16:14:10.447184+00:00"
 }
