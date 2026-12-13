@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 411,
+      "ts": "2026-12-13T23:06:24.053006+00:00",
+      "kind": "scan_kill",
+      "mint": "5X5UVN3jnwmvKYV5vUYqSbKp7R3rn6uQrj7znMBapump",
+      "name": "Snowloop",
+      "agent": "scanner",
+      "title": "Snowloop",
+      "detail": "liq $3.3K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 410,
       "ts": "2026-12-13T22:10:18.526750+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 211,
-      "ts": "2026-12-07T01:57:10.298748+00:00",
-      "kind": "scan_kill",
-      "mint": "9y45gPT4cyCKCeg5kCDevvdMq9KrBNu8XrP1sdbvpump",
-      "name": "Ice Bitcoin ",
-      "agent": "scanner",
-      "title": "Ice Bitcoin ",
-      "detail": "liq $26",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-13T23:06:20.767219+00:00"
+  "updated_at": "2026-12-13T23:07:23.432662+00:00"
 }
