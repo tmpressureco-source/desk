@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "C5oupFbGFYvtbkqi2b8AUEY9JYFCaSgQcRq5WMYppump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Gaia DR4 6840450861648293504",
+    "symbol": "GAIA",
+    "pool": "75bY5mtrTtJUgQKwdfN7dukbC9joToEWJ3RyY7tzQfcR",
     "chain": "solana",
     "creator": "EjfhKjystmWwuvppmW7L77b9WzRewmQH9SauALKUwoSC",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-13T04:15:39.117923+00:00",
     "first_seen_at": "2026-12-13T04:15:39.118063+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T05:13:14.261796+00:00",
+      "price_usd": 1.689e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=C5oupFbGFYvtbkqi2b8AUEY9JYFCaSgQcRq5WMYppump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T05:12:33.720294+00:00"
+  "scan": {
+    "id": 372,
+    "mint": "C5oupFbGFYvtbkqi2b8AUEY9JYFCaSgQcRq5WMYppump",
+    "ts": "2026-12-13T05:13:14.842198+00:00",
+    "liquidity_usd": 1609.53,
+    "top10_pct": 13.317761534696631,
+    "h1_change_pct": -93.12,
+    "age_min": 57,
+    "verdict": "kill",
+    "reason": "liq $1.6K"
+  },
+  "updated_at": "2026-12-13T05:13:36.524562+00:00"
 }

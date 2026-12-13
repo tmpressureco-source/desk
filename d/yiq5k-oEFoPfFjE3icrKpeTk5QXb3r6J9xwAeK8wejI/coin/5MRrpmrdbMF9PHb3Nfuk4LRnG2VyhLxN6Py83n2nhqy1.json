@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5MRrpmrdbMF9PHb3Nfuk4LRnG2VyhLxN6Py83n2nhqy1",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "MM Coin",
+    "symbol": "MetaMask",
+    "pool": "CjZ4pE1GP7WJ3SXEAZgNn8TwWs2KBrACsrG1tMCM8DBp",
     "chain": "solana",
     "creator": "Ears5URQA854bn4Fa3vS9zyBbR8aHJdNbVZ6fuTZq1FY",
     "creator_balance_at_migration": 11.6899251514791,
     "migrated_at": "2026-12-13T04:15:44.485157+00:00",
     "first_seen_at": "2026-12-13T04:15:44.485329+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-13T05:13:14.843253+00:00",
+      "price_usd": 1.099e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=5MRrpmrdbMF9PHb3Nfuk4LRnG2VyhLxN6Py83n2nhqy1&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-13T05:12:33.719831+00:00"
+  "scan": {
+    "id": 373,
+    "mint": "5MRrpmrdbMF9PHb3Nfuk4LRnG2VyhLxN6Py83n2nhqy1",
+    "ts": "2026-12-13T05:13:15.208718+00:00",
+    "liquidity_usd": 1100.95,
+    "top10_pct": 0.3266367580414109,
+    "h1_change_pct": -95.41,
+    "age_min": 57,
+    "verdict": "kill",
+    "reason": "liq $1.1K"
+  },
+  "updated_at": "2026-12-13T05:13:36.524050+00:00"
 }
