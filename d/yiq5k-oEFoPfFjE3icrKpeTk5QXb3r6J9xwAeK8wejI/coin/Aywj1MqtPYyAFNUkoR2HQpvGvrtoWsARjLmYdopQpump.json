@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Aywj1MqtPYyAFNUkoR2HQpvGvrtoWsARjLmYdopQpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "monke",
+    "symbol": "monke",
+    "pool": "8S3GJJUNciXQFEJJY5xi77DAwAeTHnuxVgL744izKwY8",
     "chain": "solana",
     "creator": "8uHkzDh5zfLujTgWXH5v4eK3MDQbwoBraf2AkxBDmNwF",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T18:14:02.153919+00:00",
     "first_seen_at": "2026-12-14T18:14:02.154063+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T19:06:31.087596+00:00",
+      "price_usd": 3.406e-06,
+      "volume_m5": 78.46
+    }
+  ],
   "link": "https://fomo.family/coin?address=Aywj1MqtPYyAFNUkoR2HQpvGvrtoWsARjLmYdopQpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T19:06:27.305582+00:00"
+  "scan": {
+    "id": 409,
+    "mint": "Aywj1MqtPYyAFNUkoR2HQpvGvrtoWsARjLmYdopQpump",
+    "ts": "2026-12-14T19:06:31.717943+00:00",
+    "liquidity_usd": 2698.74,
+    "top10_pct": 28.507473939648445,
+    "h1_change_pct": -85.39,
+    "age_min": 52,
+    "verdict": "kill",
+    "reason": "liq $2.7K"
+  },
+  "updated_at": "2026-12-14T19:07:30.481465+00:00"
 }

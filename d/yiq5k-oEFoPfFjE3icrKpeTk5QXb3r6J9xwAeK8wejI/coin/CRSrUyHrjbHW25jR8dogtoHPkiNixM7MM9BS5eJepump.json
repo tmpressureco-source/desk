@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CRSrUyHrjbHW25jR8dogtoHPkiNixM7MM9BS5eJepump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "GLOVA",
+    "symbol": "GLV",
+    "pool": "F227dj69ZsLBFoTnABTPaz4BFBtamwxi2o5KCuCsn3Ar",
     "chain": "solana",
     "creator": "EAcz3oM76oggzNvVRrqhFX1XVGjQYZ2jwEdugrvapaJf",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T18:14:06.430948+00:00",
     "first_seen_at": "2026-12-14T18:14:06.431363+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T19:06:31.719071+00:00",
+      "price_usd": 6.161e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=CRSrUyHrjbHW25jR8dogtoHPkiNixM7MM9BS5eJepump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T19:06:27.305190+00:00"
+  "scan": {
+    "id": 410,
+    "mint": "CRSrUyHrjbHW25jR8dogtoHPkiNixM7MM9BS5eJepump",
+    "ts": "2026-12-14T19:06:32.095028+00:00",
+    "liquidity_usd": 1.76,
+    "top10_pct": 28.4688394012702,
+    "h1_change_pct": -97.92,
+    "age_min": 52,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-14T19:07:30.481219+00:00"
 }

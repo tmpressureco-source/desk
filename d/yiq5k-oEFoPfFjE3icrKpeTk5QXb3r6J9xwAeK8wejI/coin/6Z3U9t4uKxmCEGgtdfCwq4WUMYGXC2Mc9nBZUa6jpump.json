@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "\u306f\u3080\u306b\u304e\u308a",
+    "symbol": "Hamunigiri",
+    "pool": "NAAYyFqRKUdqJqi5XmbyhZhqfKAL1hWueGhpuBTEMmn",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-14T18:14:12.646021+00:00",
     "first_seen_at": "2026-12-14T18:14:12.646127+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T19:06:32.095877+00:00",
+      "price_usd": 0.000116,
+      "volume_m5": 1851.83
+    }
+  ],
   "link": "https://fomo.family/coin?address=6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T19:06:27.303706+00:00"
+  "scan": {
+    "id": 411,
+    "mint": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+    "ts": "2026-12-14T19:06:32.501227+00:00",
+    "liquidity_usd": 21026.27,
+    "top10_pct": 3.3897146793261443,
+    "h1_change_pct": 320.0,
+    "age_min": 52,
+    "verdict": "kill",
+    "reason": "liq $21.0K"
+  },
+  "updated_at": "2026-12-14T19:07:30.480835+00:00"
 }

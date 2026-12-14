@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 430,
+      "ts": "2026-12-14T19:06:32.501663+00:00",
+      "kind": "scan_kill",
+      "mint": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+      "name": "\u306f\u3080\u306b\u304e\u308a",
+      "agent": "scanner",
+      "title": "\u306f\u3080\u306b\u304e\u308a",
+      "detail": "liq $21.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 429,
+      "ts": "2026-12-14T19:06:32.095471+00:00",
+      "kind": "scan_kill",
+      "mint": "CRSrUyHrjbHW25jR8dogtoHPkiNixM7MM9BS5eJepump",
+      "name": "GLOVA",
+      "agent": "scanner",
+      "title": "GLOVA",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 428,
+      "ts": "2026-12-14T19:06:31.718560+00:00",
+      "kind": "scan_kill",
+      "mint": "Aywj1MqtPYyAFNUkoR2HQpvGvrtoWsARjLmYdopQpump",
+      "name": "monke",
+      "agent": "scanner",
+      "title": "monke",
+      "detail": "liq $2.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 427,
       "ts": "2026-12-14T17:18:00.981734+00:00",
       "kind": "scan_kill",
@@ -2757,49 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 230,
-      "ts": "2026-12-07T16:09:21.012148+00:00",
-      "kind": "scan_kill",
-      "mint": "7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump",
-      "name": "Talking John Dog",
-      "agent": "scanner",
-      "title": "Talking John Dog",
-      "detail": "top 10 hold 29%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 229,
-      "ts": "2026-12-07T16:08:20.898551+00:00",
-      "kind": "scan_kill",
-      "mint": "A2thr5S9NgRELeGWWiFg5VvS1U7CMyNBWRM6kspSpump",
-      "name": "Ponzi",
-      "agent": "scanner",
-      "title": "Ponzi",
-      "detail": "top 10 hold 99%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 228,
-      "ts": "2026-12-07T16:07:20.696197+00:00",
-      "kind": "scan_kill",
-      "mint": "2Ur3YwmnWzYiYkXk7SoeN4Ajhno6q8wQU5Qz5ZbNpump",
-      "name": "HASHCASH",
-      "agent": "scanner",
-      "title": "HASHCASH",
-      "detail": "liq $1.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T19:06:27.299620+00:00"
+  "updated_at": "2026-12-14T19:07:30.477668+00:00"
 }
