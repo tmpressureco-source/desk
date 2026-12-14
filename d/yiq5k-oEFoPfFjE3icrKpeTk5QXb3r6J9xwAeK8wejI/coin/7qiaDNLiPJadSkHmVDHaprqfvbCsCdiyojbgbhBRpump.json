@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
+    "name": "ThingyMahBob",
+    "symbol": "Thingy-Bob",
+    "pool": "3k7xVo8XdagXtxNyMNHjG66L766bmQcXczCoAmY9Gw9o",
+    "chain": "solana",
+    "creator": "54aKNP1BLhty5cdxSExrDoh1fXGZYR2XkpFwDfRgHpmq",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-14T04:07:15.658591+00:00",
+    "first_seen_at": "2026-12-14T04:07:15.658705+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-14T04:07:15.751508+00:00",
+      "price_usd": 1.954e-05,
+      "volume_m5": 18489.42
+    }
+  ],
+  "link": "https://fomo.family/coin?address=7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 395,
+    "mint": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
+    "ts": "2026-12-14T04:07:16.297371+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 48.531077788536244,
+    "h1_change_pct": 702.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 49%"
+  },
+  "updated_at": "2026-12-14T05:10:20.083057+00:00"
+}

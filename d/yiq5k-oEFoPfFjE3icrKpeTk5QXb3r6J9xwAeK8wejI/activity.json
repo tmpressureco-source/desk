@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 414,
+      "ts": "2026-12-14T04:07:16.297905+00:00",
+      "kind": "scan_kill",
+      "mint": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
+      "name": "ThingyMahBob",
+      "agent": "scanner",
+      "title": "ThingyMahBob",
+      "detail": "top 10 hold 49%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 413,
       "ts": "2026-12-14T03:15:03.948670+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 214,
-      "ts": "2026-12-07T04:06:05.407738+00:00",
-      "kind": "scan_kill",
-      "mint": "5QZXqGxV5F8MHpvRF6Yy8256qf7chLYJtsQBHPovpump",
-      "name": "Jensen Is Back",
-      "agent": "scanner",
-      "title": "Jensen Is Back",
-      "detail": "top 10 hold 74%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T04:06:40.639033+00:00"
+  "updated_at": "2026-12-14T05:10:20.079012+00:00"
 }
