@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 434,
+      "ts": "2026-12-14T20:16:20.890261+00:00",
+      "kind": "scan_kill",
+      "mint": "i8ihckiBHLNFNUcVy6eni4RJ7wDyi4BsSkzCXqbpump",
+      "name": "Chaotic Rocket",
+      "agent": "scanner",
+      "title": "Chaotic Rocket",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 433,
+      "ts": "2026-12-14T20:16:20.526083+00:00",
+      "kind": "scan_kill",
+      "mint": "stYw81p73CKtikqHW8AvcP4DSFbWRvYMxyAmtZDFRQj",
+      "name": "Sunny Cactus",
+      "agent": "scanner",
+      "title": "Sunny Cactus",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 432,
       "ts": "2026-12-14T20:13:51.503197+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 234,
-      "ts": "2026-12-07T16:15:29.063870+00:00",
-      "kind": "scan_kill",
-      "mint": "12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump",
-      "name": "Vice City Estates",
-      "agent": "scanner",
-      "title": "Vice City Estates",
-      "detail": "top 10 hold 56%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 233,
-      "ts": "2026-12-07T16:12:28.815842+00:00",
-      "kind": "scan_kill",
-      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-      "name": "Bonk",
-      "agent": "scanner",
-      "title": "Bonk",
-      "detail": "top 10 hold 41%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T20:16:16.942951+00:00"
+  "updated_at": "2026-12-14T21:10:25.374111+00:00"
 }
