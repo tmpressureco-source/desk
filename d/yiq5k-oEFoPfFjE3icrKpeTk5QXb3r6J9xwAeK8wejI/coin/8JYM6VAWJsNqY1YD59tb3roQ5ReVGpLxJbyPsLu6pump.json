@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8JYM6VAWJsNqY1YD59tb3roQ5ReVGpLxJbyPsLu6pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Shitcoiners",
+    "symbol": "SHITCOINERS",
+    "pool": "2sJTi8ACEHDz15MWfnChCvwya1gS4ngYduMspNpDr3bC",
     "chain": "solana",
     "creator": "hvmr1UJLLnmwPcmAzyKa3P3hLBW2atWNugpsDsG5Hmt",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T00:12:14.439516+00:00",
     "first_seen_at": "2026-12-14T00:12:14.439742+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T01:09:00.992333+00:00",
+      "price_usd": 2.362e-05,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=8JYM6VAWJsNqY1YD59tb3roQ5ReVGpLxJbyPsLu6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T01:08:58.300506+00:00"
+  "scan": {
+    "id": 393,
+    "mint": "8JYM6VAWJsNqY1YD59tb3roQ5ReVGpLxJbyPsLu6pump",
+    "ts": "2026-12-14T01:09:01.566786+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.74650663430252,
+    "h1_change_pct": 217.0,
+    "age_min": 56,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-14T01:10:00.927401+00:00"
 }
