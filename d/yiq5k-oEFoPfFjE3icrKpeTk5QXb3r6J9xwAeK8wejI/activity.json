@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 417,
+      "ts": "2026-12-14T08:12:23.068721+00:00",
+      "kind": "scan_kill",
+      "mint": "Ggfj8KHrR6fupop918Y9PiS1j6yWdCQZkByiQFVYpump",
+      "name": "Brok",
+      "agent": "scanner",
+      "title": "Brok",
+      "detail": "liq $1.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 416,
       "ts": "2026-12-14T06:07:52.964018+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 217,
-      "ts": "2026-12-07T05:12:50.470099+00:00",
-      "kind": "scan_kill",
-      "mint": "8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump",
-      "name": "Next DEX",
-      "agent": "scanner",
-      "title": "Next DEX",
-      "detail": "liq $16.7K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T07:14:04.556677+00:00"
+  "updated_at": "2026-12-14T08:12:49.808224+00:00"
 }
