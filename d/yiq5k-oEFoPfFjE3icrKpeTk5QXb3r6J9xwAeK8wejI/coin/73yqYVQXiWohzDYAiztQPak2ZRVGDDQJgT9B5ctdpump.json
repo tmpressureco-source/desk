@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Eruc Tremp",
+    "symbol": "ERUC",
+    "pool": "2wwCXcHQDqy6FNbBZAE8Thea56aPgYFVkq3C5NUCNDJ7",
     "chain": "solana",
     "creator": "2zDd77WLYFiU1J4jkJqoaxJhKTiafsvcPr8JTRbCdMcs",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T19:07:43.673183+00:00",
     "first_seen_at": "2026-12-14T19:07:43.673326+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T19:08:35.998166+00:00",
+      "price_usd": 2.339e-05,
+      "volume_m5": 15998.12
+    }
+  ],
   "link": "https://fomo.family/coin?address=73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T19:08:33.043834+00:00"
+  "scan": {
+    "id": 412,
+    "mint": "73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump",
+    "ts": "2026-12-14T19:08:36.537945+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 30.962358900877025,
+    "h1_change_pct": 459.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 31%"
+  },
+  "updated_at": "2026-12-14T20:13:48.166021+00:00"
 }
