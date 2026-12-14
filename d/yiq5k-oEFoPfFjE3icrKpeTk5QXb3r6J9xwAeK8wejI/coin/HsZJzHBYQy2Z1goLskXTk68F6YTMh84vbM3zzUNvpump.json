@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Solchy",
+    "symbol": "Solchy",
+    "pool": "BBpihjo3cadjGPptQa6tsfYJaVLde7qQsC9ERVqrnGvd",
     "chain": "solana",
     "creator": "Fyod7DTnRkNALxUDJAdMpKDxHs2CU32bRqv2GRNnRUWE",
     "creator_balance_at_migration": 59.324701381970144,
     "migrated_at": "2026-12-14T17:17:15.225860+00:00",
     "first_seen_at": "2026-12-14T17:17:15.226813+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T17:18:00.223070+00:00",
+      "price_usd": 2.726e-05,
+      "volume_m5": 747.06
+    }
+  ],
   "link": "https://fomo.family/coin?address=HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T17:17:57.300153+00:00"
+  "scan": {
+    "id": 408,
+    "mint": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
+    "ts": "2026-12-14T17:18:00.981077+00:00",
+    "liquidity_usd": 9452.33,
+    "top10_pct": 73.67120662538058,
+    "h1_change_pct": 13.69,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.5K"
+  },
+  "updated_at": "2026-12-14T18:12:56.518305+00:00"
 }
