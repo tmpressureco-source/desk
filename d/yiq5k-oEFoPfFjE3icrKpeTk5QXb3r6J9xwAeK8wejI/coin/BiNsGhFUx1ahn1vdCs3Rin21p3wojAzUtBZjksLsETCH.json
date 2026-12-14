@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SEALED\u2022RUNES",
+    "symbol": "SEALED",
+    "pool": "CcKRSrgvmiojt6CCuLx71YPCdvgscFm2fd5Fvyf51DFo",
     "chain": "solana",
     "creator": "8G51orSDgXLRTBmVZ82pUep9sLcdqtvQDStNrzsk4dN7",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T14:08:34.939865+00:00",
     "first_seen_at": "2026-12-14T14:08:34.939963+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T14:09:36.220188+00:00",
+      "price_usd": 3.531e-05,
+      "volume_m5": 5519.58
+    }
+  ],
   "link": "https://fomo.family/coin?address=BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T14:09:33.434601+00:00"
+  "scan": {
+    "id": 400,
+    "mint": "BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH",
+    "ts": "2026-12-14T14:09:36.986320+00:00",
+    "liquidity_usd": 14500.38,
+    "top10_pct": 29.576995434103203,
+    "h1_change_pct": -22.55,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $14.5K"
+  },
+  "updated_at": "2026-12-14T14:10:36.143102+00:00"
 }

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 419,
+      "ts": "2026-12-14T14:09:36.986833+00:00",
+      "kind": "scan_kill",
+      "mint": "BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH",
+      "name": "SEALED\u2022RUNES",
+      "agent": "scanner",
+      "title": "SEALED\u2022RUNES",
+      "detail": "liq $14.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 418,
       "ts": "2026-12-14T12:13:46.216387+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 219,
-      "ts": "2026-12-07T06:14:29.934325+00:00",
-      "kind": "scan_kill",
-      "mint": "6yc687DAgtKYPAXs1M5dqymRCSHkH4gDoiT1vr9ypump",
-      "name": "Digital Oil Fund",
-      "agent": "scanner",
-      "title": "Digital Oil Fund",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T14:09:33.431681+00:00"
+  "updated_at": "2026-12-14T14:10:36.139809+00:00"
 }
