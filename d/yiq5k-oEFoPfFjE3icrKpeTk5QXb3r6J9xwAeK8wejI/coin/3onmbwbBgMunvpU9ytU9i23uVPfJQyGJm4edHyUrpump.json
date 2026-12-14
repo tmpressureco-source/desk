@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3onmbwbBgMunvpU9ytU9i23uVPfJQyGJm4edHyUrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "$CHIMPSHOT",
+    "symbol": "CHIMP",
+    "pool": "3d2ht2k99enmsZyvbByzuhzTGBvZemM394mUwi8RxkD2",
     "chain": "solana",
     "creator": "3bTp27XSojkUFPa79PeH9ic4ctVpRoNDVp4SHMdNNs3V",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T15:24:15.503391+00:00",
     "first_seen_at": "2026-12-14T15:24:15.503536+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T16:03:22.027835+00:00",
+      "price_usd": 3.63e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=3onmbwbBgMunvpU9ytU9i23uVPfJQyGJm4edHyUrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T16:03:18.638070+00:00"
+  "scan": {
+    "id": 406,
+    "mint": "3onmbwbBgMunvpU9ytU9i23uVPfJQyGJm4edHyUrpump",
+    "ts": "2026-12-14T16:03:22.666570+00:00",
+    "liquidity_usd": 1.27,
+    "top10_pct": 9.817113518179823,
+    "h1_change_pct": -98.63,
+    "age_min": 39,
+    "verdict": "kill",
+    "reason": "liq $1"
+  },
+  "updated_at": "2026-12-14T16:04:21.926774+00:00"
 }
