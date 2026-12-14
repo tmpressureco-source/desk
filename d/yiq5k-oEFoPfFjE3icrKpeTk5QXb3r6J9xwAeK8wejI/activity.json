@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 416,
+      "ts": "2026-12-14T06:07:52.964018+00:00",
+      "kind": "scan_kill",
+      "mint": "EfCJYfAwsdhHsg2dxSCX5VttAki7gFMnEqBzKxLpump",
+      "name": "CASPER ",
+      "agent": "scanner",
+      "title": "CASPER ",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 415,
+      "ts": "2026-12-14T06:07:52.615004+00:00",
+      "kind": "scan_kill",
+      "mint": "Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia",
+      "name": "Inscribe.codes",
+      "agent": "scanner",
+      "title": "Inscribe.codes",
+      "detail": "liq $8.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 414,
       "ts": "2026-12-14T04:07:16.297905+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 216,
-      "ts": "2026-12-07T05:10:24.777594+00:00",
-      "kind": "scan_kill",
-      "mint": "5KSSvTVCoCuxStR8bmeUJqsNyDzkVKMixLPTAadkpump",
-      "name": "Baroz The Criminal",
-      "agent": "scanner",
-      "title": "Baroz The Criminal",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 215,
-      "ts": "2026-12-07T05:10:24.776936+00:00",
-      "kind": "scan_kill",
-      "mint": "6qqhayyf4Z29KBT3aU9V9wqqniQub1r1jz3uNY5Npump",
-      "name": "dogbaton",
-      "agent": "scanner",
-      "title": "dogbaton",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T06:07:38.989025+00:00"
+  "updated_at": "2026-12-14T07:11:58.828750+00:00"
 }

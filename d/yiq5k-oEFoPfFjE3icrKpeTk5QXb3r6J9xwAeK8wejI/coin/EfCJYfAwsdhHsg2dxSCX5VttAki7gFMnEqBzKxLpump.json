@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EfCJYfAwsdhHsg2dxSCX5VttAki7gFMnEqBzKxLpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "CASPER ",
+    "symbol": "CASPER",
+    "pool": "5mut4J1RPfAht9embT57baF4ZzMfPVuouw4g6CRKubEw",
     "chain": "solana",
     "creator": "7TXAr4Dib6SpRsLtLPxT7uV5ioamd9RoVbYSee2M6VcJ",
     "creator_balance_at_migration": 70.3964403995116,
     "migrated_at": "2026-12-14T06:07:27.850292+00:00",
     "first_seen_at": "2026-12-14T06:07:27.850443+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T06:07:52.615526+00:00",
+      "price_usd": 1.735e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=EfCJYfAwsdhHsg2dxSCX5VttAki7gFMnEqBzKxLpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T06:07:38.993097+00:00"
+  "scan": {
+    "id": 397,
+    "mint": "EfCJYfAwsdhHsg2dxSCX5VttAki7gFMnEqBzKxLpump",
+    "ts": "2026-12-14T06:07:52.963485+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.78099917894895,
+    "h1_change_pct": -99.89,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-14T07:11:58.832839+00:00"
 }
