@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
+    "name": "ALICE",
+    "symbol": "ALICE",
+    "pool": "HQDCbc9GXARpibvcTEjmCLX7CrGyzPzo4YUvzY533j2H",
+    "chain": "solana",
+    "creator": "Gk6Wtih6RHTTiEUTcqXsKqhYom4Tze1LjH99vr8CoCD7",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-14T21:13:38.777426+00:00",
+    "first_seen_at": "2026-12-14T21:13:38.777517+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-14T22:07:02.302424+00:00",
+      "price_usd": 2.374e-06,
+      "volume_m5": 513.04
+    }
+  ],
+  "link": "https://fomo.family/coin?address=G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 417,
+    "mint": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
+    "ts": "2026-12-14T22:07:02.921855+00:00",
+    "liquidity_usd": 2095.67,
+    "top10_pct": 21.489435200288987,
+    "h1_change_pct": -90.39,
+    "age_min": 53,
+    "verdict": "kill",
+    "reason": "liq $2.1K"
+  },
+  "updated_at": "2026-12-14T22:07:32.732049+00:00"
+}

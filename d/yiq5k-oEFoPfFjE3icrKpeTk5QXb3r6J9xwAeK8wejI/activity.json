@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 436,
+      "ts": "2026-12-14T22:07:02.922691+00:00",
+      "kind": "scan_kill",
+      "mint": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
+      "name": "ALICE",
+      "agent": "scanner",
+      "title": "ALICE",
+      "detail": "liq $2.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 435,
       "ts": "2026-12-14T21:13:06.383839+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 236,
-      "ts": "2026-12-07T16:19:29.835872+00:00",
-      "kind": "scan_kill",
-      "mint": "GNs8AUoQRyAr2kGk1E9v2T6Bbe83QMqRZd8qMN8rpump",
-      "name": "TITCOIN",
-      "agent": "scanner",
-      "title": "TITCOIN",
-      "detail": "liq $211",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T21:13:34.204309+00:00"
+  "updated_at": "2026-12-14T22:07:32.725733+00:00"
 }
