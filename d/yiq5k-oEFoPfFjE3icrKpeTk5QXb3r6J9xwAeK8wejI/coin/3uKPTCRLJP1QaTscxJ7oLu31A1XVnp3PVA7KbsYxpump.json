@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Fork",
+    "symbol": "Fork",
+    "pool": "8tFvgPCFyXwGkhXamiEhKtn5XtbrRpp1gsfcu2AYr3BN",
     "chain": "solana",
     "creator": "D4kuhipR2T9xsf6hwHynwWWS9SUbPacjmU3Lq75NwX8L",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T15:17:33.058544+00:00",
     "first_seen_at": "2026-12-14T15:17:33.058884+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T15:18:19.077782+00:00",
+      "price_usd": 2.975e-05,
+      "volume_m5": 21203.01
+    }
+  ],
   "link": "https://fomo.family/coin?address=3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T15:18:16.122931+00:00"
+  "scan": {
+    "id": 403,
+    "mint": "3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump",
+    "ts": "2026-12-14T15:18:19.676496+00:00",
+    "liquidity_usd": 10162.94,
+    "top10_pct": 23.39639515620049,
+    "h1_change_pct": 16.8,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10.2K"
+  },
+  "updated_at": "2026-12-14T15:23:00.707575+00:00"
 }

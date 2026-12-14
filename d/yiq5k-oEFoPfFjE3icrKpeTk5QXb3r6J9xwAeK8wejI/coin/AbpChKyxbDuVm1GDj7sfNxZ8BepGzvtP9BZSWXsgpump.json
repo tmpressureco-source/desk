@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "AbpChKyxbDuVm1GDj7sfNxZ8BepGzvtP9BZSWXsgpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "MONKINY",
+    "symbol": "MINU",
+    "pool": "ep3rYzM4RNFEcUVNvSQ9Q73h1vYXuJfA3U6yQLb837M",
     "chain": "solana",
     "creator": "5pXrDphGHndMvug2ntjTSJz4tLTGvGkuzUJxjzgeJthY",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T15:17:38.794171+00:00",
     "first_seen_at": "2026-12-14T15:17:38.794566+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T15:18:19.678656+00:00",
+      "price_usd": 7.83e-09,
+      "volume_m5": 230.66
+    }
+  ],
   "link": "https://fomo.family/coin?address=AbpChKyxbDuVm1GDj7sfNxZ8BepGzvtP9BZSWXsgpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T15:18:16.122585+00:00"
+  "scan": {
+    "id": 404,
+    "mint": "AbpChKyxbDuVm1GDj7sfNxZ8BepGzvtP9BZSWXsgpump",
+    "ts": "2026-12-14T15:18:20.082564+00:00",
+    "liquidity_usd": 15.64,
+    "top10_pct": 25.436750188670448,
+    "h1_change_pct": -94.61,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $16"
+  },
+  "updated_at": "2026-12-14T15:23:00.707088+00:00"
 }
