@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "F3Srj87rBemuMhz6QswUCzKHLHy5gxm24YcL3ZCnpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "La Misery",
+    "symbol": "LaMisery",
+    "pool": "Mkoe96uX6EAETrWtiUBhH2sMv7Aks6nbsWqFgCXEwKx",
     "chain": "solana",
     "creator": "5jUiu6f7BbBrCgM4Lnnpu6KaS1ywNWcrG1MJnVsqE33t",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T14:10:32.553611+00:00",
     "first_seen_at": "2026-12-14T14:10:32.553775+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T14:10:39.300523+00:00",
+      "price_usd": 3.164e-08,
+      "volume_m5": 123.57
+    }
+  ],
   "link": "https://fomo.family/coin?address=F3Srj87rBemuMhz6QswUCzKHLHy5gxm24YcL3ZCnpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T14:10:36.142569+00:00"
+  "scan": {
+    "id": 402,
+    "mint": "F3Srj87rBemuMhz6QswUCzKHLHy5gxm24YcL3ZCnpump",
+    "ts": "2026-12-14T14:10:39.629248+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.83754933243105,
+    "h1_change_pct": -88.1,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-14T14:13:08.777557+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "REGULAR HUMANS",
+    "symbol": "HUMANS",
+    "pool": "CW558Gu9GL75hzQHoMEZ7mzPQEf4EXhCrF1XQVSMQU4Y",
     "chain": "solana",
     "creator": "ERSPTEZqAi86K3pTusZcyBik8sPFin7Z3eAejSSyoNaU",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T14:09:55.503697+00:00",
     "first_seen_at": "2026-12-14T14:09:55.503790+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T14:10:38.928717+00:00",
+      "price_usd": 2.806e-05,
+      "volume_m5": 10886.79
+    }
+  ],
   "link": "https://fomo.family/coin?address=HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T14:10:36.142820+00:00"
+  "scan": {
+    "id": 401,
+    "mint": "HQyjJkDBYM65s38YUohYjT6ZbairEDadXy7NhvR1Ykrz",
+    "ts": "2026-12-14T14:10:39.299619+00:00",
+    "liquidity_usd": 9749.81,
+    "top10_pct": 17.347181130278493,
+    "h1_change_pct": 21.76,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.7K"
+  },
+  "updated_at": "2026-12-14T14:13:08.777948+00:00"
 }
