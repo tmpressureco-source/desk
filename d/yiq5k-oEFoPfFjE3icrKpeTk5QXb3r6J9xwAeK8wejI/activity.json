@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 432,
+      "ts": "2026-12-14T20:13:51.503197+00:00",
+      "kind": "scan_kill",
+      "mint": "7SbwD8GN38RHXfUDAnsJNiAJM6LicH13LasjqiBQpump",
+      "name": "MustStopMurad",
+      "agent": "scanner",
+      "title": "MustStopMurad",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 431,
       "ts": "2026-12-14T19:08:36.538522+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 232,
-      "ts": "2026-12-07T16:10:21.298617+00:00",
-      "kind": "scan_kill",
-      "mint": "3TQefioFG8mb7LfLEhUiP6K8VgzrbQjrgYtfbWdmpump",
-      "name": "Jensen Hearing Live",
-      "agent": "scanner",
-      "title": "Jensen Hearing Live",
-      "detail": "liq $10.0K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T20:13:48.160820+00:00"
+  "updated_at": "2026-12-14T20:14:51.431219+00:00"
 }
