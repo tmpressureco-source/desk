@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 413,
+      "ts": "2026-12-14T03:15:03.948670+00:00",
+      "kind": "scan_kill",
+      "mint": "B3febSFthX5ZUazqLLhGt9Zv2xEHfi9huV2fYyHCpump",
+      "name": "DICE",
+      "agent": "scanner",
+      "title": "DICE",
+      "detail": "liq $19",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 412,
       "ts": "2026-12-14T01:09:01.567397+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 213,
-      "ts": "2026-12-07T04:05:03.403943+00:00",
-      "kind": "scan_kill",
-      "mint": "DqRAKKSUdKnmUHqCLA9Du973RcHQZdFZdwgQ4Pfkpump",
-      "name": "Gatos Bodrios",
-      "agent": "scanner",
-      "title": "Gatos Bodrios",
-      "detail": "liq $1.6K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T03:14:15.815776+00:00"
+  "updated_at": "2026-12-14T03:15:18.549728+00:00"
 }
