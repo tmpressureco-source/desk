@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Inscribe",
+    "symbol": "Inscribe",
+    "pool": "CxrtoiaJSfZTzMHh41VkjprgYZFhegiiJ4chCEdXYP7q",
     "chain": "solana",
     "creator": "4aDrWySYrDmGmZsXqxLmAL2pAKQsisSriXjsyABPryVn",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T12:12:55.321128+00:00",
     "first_seen_at": "2026-12-14T12:12:55.321321+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T12:13:45.554640+00:00",
+      "price_usd": 2.508e-05,
+      "volume_m5": 5386.73
+    }
+  ],
   "link": "https://fomo.family/coin?address=7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T12:13:42.623031+00:00"
+  "scan": {
+    "id": 399,
+    "mint": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
+    "ts": "2026-12-14T12:13:46.215882+00:00",
+    "liquidity_usd": 9070.1,
+    "top10_pct": 20.693946121438927,
+    "h1_change_pct": 1.58,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.1K"
+  },
+  "updated_at": "2026-12-14T12:14:45.481160+00:00"
 }

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 418,
+      "ts": "2026-12-14T12:13:46.216387+00:00",
+      "kind": "scan_kill",
+      "mint": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
+      "name": "Inscribe",
+      "agent": "scanner",
+      "title": "Inscribe",
+      "detail": "liq $9.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 417,
       "ts": "2026-12-14T08:12:23.068721+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 218,
-      "ts": "2026-12-07T06:14:29.933076+00:00",
-      "kind": "scan_kill",
-      "mint": "23vYjCuSpGw9Jg7C7ufvGJA7SquXo6CHzuaLjtuspump",
-      "name": "A Meme Coin",
-      "agent": "scanner",
-      "title": "A Meme Coin",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-14T12:13:42.619931+00:00"
+  "updated_at": "2026-12-14T12:14:45.478292+00:00"
 }
