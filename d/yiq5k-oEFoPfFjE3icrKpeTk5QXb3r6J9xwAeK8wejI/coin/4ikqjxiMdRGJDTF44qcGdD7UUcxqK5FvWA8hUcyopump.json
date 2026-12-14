@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4ikqjxiMdRGJDTF44qcGdD7UUcxqK5FvWA8hUcyopump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BANKERSCOINS",
+    "symbol": "BC",
+    "pool": "4imQBREnnv3AKN4p9BfEoeRsLzbxkc4Tjow4VjtMTnSj",
     "chain": "solana",
     "creator": "AMxUxBWgNSTLoVQJFAw6jpbDHwHN2gTSQ8UV5Euikzk4",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-14T15:18:33.231401+00:00",
     "first_seen_at": "2026-12-14T15:18:33.231507+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-14T15:24:06.597501+00:00",
+      "price_usd": 0.0003475,
+      "volume_m5": 70.16
+    }
+  ],
   "link": "https://fomo.family/coin?address=4ikqjxiMdRGJDTF44qcGdD7UUcxqK5FvWA8hUcyopump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-14T15:24:03.364294+00:00"
+  "scan": {
+    "id": 405,
+    "mint": "4ikqjxiMdRGJDTF44qcGdD7UUcxqK5FvWA8hUcyopump",
+    "ts": "2026-12-14T15:24:07.090505+00:00",
+    "liquidity_usd": 57135.16,
+    "top10_pct": 54.47976353484185,
+    "h1_change_pct": 11.76,
+    "age_min": 5,
+    "verdict": "kill",
+    "reason": "top 10 hold 54%"
+  },
+  "updated_at": "2026-12-14T16:03:18.638581+00:00"
 }
