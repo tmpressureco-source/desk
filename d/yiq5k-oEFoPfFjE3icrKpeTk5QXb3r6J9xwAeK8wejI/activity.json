@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 448,
+      "ts": "2026-12-15T10:12:22.444842+00:00",
+      "kind": "scan_kill",
+      "mint": "at9m9ctjZSK4tKGhCjSnvKvNRVsd2Z8qW3LW4qRpump",
+      "name": "Act I : The AI Prophecy",
+      "agent": "scanner",
+      "title": "Act I : The AI Prophecy",
+      "detail": "liq $9.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 447,
       "ts": "2026-12-15T09:12:11.468699+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 248,
-      "ts": "2026-12-08T02:13:30.830350+00:00",
-      "kind": "audit_reject",
-      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "name": "STONK",
-      "agent": "auditor",
-      "title": "Rejected STONK",
-      "detail": "Auditor \u00b7 dev sold / Skipped",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T10:11:27.117756+00:00"
+  "updated_at": "2026-12-15T10:12:30.190139+00:00"
 }

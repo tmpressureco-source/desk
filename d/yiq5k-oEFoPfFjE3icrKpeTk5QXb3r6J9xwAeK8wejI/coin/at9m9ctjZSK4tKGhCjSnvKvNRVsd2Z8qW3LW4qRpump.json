@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "at9m9ctjZSK4tKGhCjSnvKvNRVsd2Z8qW3LW4qRpump",
+    "name": "Act I : The AI Prophecy",
+    "symbol": "ACT",
+    "pool": "3K5AjfrCJxJvafigCxr8pSdN1H4HFzmkkCrUb5T2HFd9",
+    "chain": "solana",
+    "creator": "Bg56ByiAk8v1SSBbAVqDQM5aT99tMMRV3ZtkfjXGsyAh",
+    "creator_balance_at_migration": 27.800005467609513,
+    "migrated_at": "2026-12-15T10:11:36.850344+00:00",
+    "first_seen_at": "2026-12-15T10:11:36.850443+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-15T10:12:21.874964+00:00",
+      "price_usd": 2.613e-05,
+      "volume_m5": 964.62
+    }
+  ],
+  "link": "https://fomo.family/coin?address=at9m9ctjZSK4tKGhCjSnvKvNRVsd2Z8qW3LW4qRpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 428,
+    "mint": "at9m9ctjZSK4tKGhCjSnvKvNRVsd2Z8qW3LW4qRpump",
+    "ts": "2026-12-15T10:12:22.444307+00:00",
+    "liquidity_usd": 9125.1,
+    "top10_pct": 34.637179202631835,
+    "h1_change_pct": 3.46,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.1K"
+  },
+  "updated_at": "2026-12-15T10:12:30.193505+00:00"
+}
