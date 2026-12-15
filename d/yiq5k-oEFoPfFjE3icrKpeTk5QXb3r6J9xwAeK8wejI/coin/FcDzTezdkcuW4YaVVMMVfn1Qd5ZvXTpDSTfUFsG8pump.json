@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "FcDzTezdkcuW4YaVVMMVfn1Qd5ZvXTpDSTfUFsG8pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SANTAFANTA",
+    "symbol": "SLEIGH",
+    "pool": "FLscb4Yun8BrcH9b8nXqCdNWqrv3N9LH2zeM4DZd33gz",
     "chain": "solana",
     "creator": "GCm559939uCmZoeKQmzou5saeWmbB6XfB3uu5jyYinVn",
     "creator_balance_at_migration": 0.17350375432365,
     "migrated_at": "2026-12-14T23:06:08.040815+00:00",
     "first_seen_at": "2026-12-14T23:06:08.040984+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T00:09:28.440654+00:00",
+      "price_usd": 9.623e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=FcDzTezdkcuW4YaVVMMVfn1Qd5ZvXTpDSTfUFsG8pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T00:09:05.127181+00:00"
+  "scan": {
+    "id": 418,
+    "mint": "FcDzTezdkcuW4YaVVMMVfn1Qd5ZvXTpDSTfUFsG8pump",
+    "ts": "2026-12-15T00:09:28.440982+00:00",
+    "liquidity_usd": 3.41,
+    "top10_pct": null,
+    "h1_change_pct": -10.02,
+    "age_min": 63,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-15T00:10:08.110738+00:00"
 }
