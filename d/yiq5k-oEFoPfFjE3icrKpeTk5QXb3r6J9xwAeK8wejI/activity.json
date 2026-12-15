@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 443,
+      "ts": "2026-12-15T03:12:11.753788+00:00",
+      "kind": "scan_kill",
+      "mint": "mJMDLjg33fzugmg7VeZWrjgomKyrp6wCmo4wDNapump",
+      "name": "MARVEL ENTERTAINMENT",
+      "agent": "scanner",
+      "title": "MARVEL ENTERTAINMENT",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 442,
       "ts": "2026-12-15T02:07:59.212254+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 243,
-      "ts": "2026-12-07T20:06:28.822616+00:00",
-      "kind": "scan_kill",
-      "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump",
-      "name": "QKey",
-      "agent": "scanner",
-      "title": "QKey",
-      "detail": "liq $9.3K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T03:12:08.324655+00:00"
+  "updated_at": "2026-12-15T03:13:11.101157+00:00"
 }
