@@ -1,0 +1,24 @@
+{
+  "coin": {
+    "mint": "E4SczcSnBiKCgVYxCFmwqWuLdedJckMcDg7tMmcRpump",
+    "name": "runes.fun",
+    "symbol": "RUNE",
+    "pool": "FndpcZ3n4V5id9n8eezj42TywhKdCLQde1jBqZSomqYb",
+    "chain": "solana",
+    "creator": "Aq9jk6L7mD285yue3o9QYdzKaTvktezFuL9Q8XuSCU2y",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-15T16:14:39.844108+00:00",
+    "first_seen_at": "2026-12-15T16:14:39.844790+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-15T16:14:39.944460+00:00",
+      "price_usd": 1.078e-08,
+      "volume_m5": 31.42
+    }
+  ],
+  "link": "https://fomo.family/coin?address=E4SczcSnBiKCgVYxCFmwqWuLdedJckMcDg7tMmcRpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": null,
+  "updated_at": "2026-12-15T16:14:44.324723+00:00"
+}
