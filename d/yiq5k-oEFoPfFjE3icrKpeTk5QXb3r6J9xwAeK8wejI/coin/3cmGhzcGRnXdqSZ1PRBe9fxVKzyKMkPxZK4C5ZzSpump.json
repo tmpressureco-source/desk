@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "3cmGhzcGRnXdqSZ1PRBe9fxVKzyKMkPxZK4C5ZzSpump",
+    "name": "croakie",
+    "symbol": "croakie",
+    "pool": "HWumFQGJNfeqsJGjzEzjaEudZVMuWL9zihLqxf3HAqmM",
+    "chain": "solana",
+    "creator": "7fEXteaTtmX1uR8fpChEXsevM4icH5vq8LNL9dzDupX2",
+    "creator_balance_at_migration": 65.91076158356374,
+    "migrated_at": "2026-12-15T17:13:45.727942+00:00",
+    "first_seen_at": "2026-12-15T17:13:45.728359+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=3cmGhzcGRnXdqSZ1PRBe9fxVKzyKMkPxZK4C5ZzSpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 443,
+    "mint": "3cmGhzcGRnXdqSZ1PRBe9fxVKzyKMkPxZK4C5ZzSpump",
+    "ts": "2026-12-15T18:09:55.444021+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 82.59943834828965,
+    "h1_change_pct": 73.88,
+    "age_min": 56,
+    "verdict": "kill",
+    "reason": "top 10 hold 83%"
+  },
+  "updated_at": "2026-12-15T18:09:58.728298+00:00"
+}

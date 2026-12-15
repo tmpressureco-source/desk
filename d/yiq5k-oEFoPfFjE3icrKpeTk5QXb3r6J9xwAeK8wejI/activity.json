@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 464,
+      "ts": "2026-12-15T18:09:55.445038+00:00",
+      "kind": "scan_kill",
+      "mint": "3cmGhzcGRnXdqSZ1PRBe9fxVKzyKMkPxZK4C5ZzSpump",
+      "name": "croakie",
+      "agent": "scanner",
+      "title": "croakie",
+      "detail": "top 10 hold 83%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 463,
       "ts": "2026-12-15T17:13:39.828469+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 264,
-      "ts": "2026-12-08T17:11:14.470101+00:00",
-      "kind": "scan_kill",
-      "mint": "Fjct8XBLwHQESCfNNKv1xiTeemqt28LuBWtexzGopump",
-      "name": "FreakHouse",
-      "agent": "scanner",
-      "title": "FreakHouse",
-      "detail": "liq $279",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T17:13:42.860190+00:00"
+  "updated_at": "2026-12-15T18:09:58.722522+00:00"
 }
