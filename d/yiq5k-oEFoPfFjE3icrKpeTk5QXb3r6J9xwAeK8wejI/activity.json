@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 447,
+      "ts": "2026-12-15T09:12:11.468699+00:00",
+      "kind": "scan_kill",
+      "mint": "2oUujJ5FMXFFKgCQktaBB8y6vUxXj1WSAWtfEnc1pump",
+      "name": "Buy The Cat",
+      "agent": "scanner",
+      "title": "Buy The Cat",
+      "detail": "liq $13.8K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 446,
       "ts": "2026-12-15T08:11:28.258221+00:00",
       "kind": "system",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 247,
-      "ts": "2026-12-08T02:13:29.431851+00:00",
-      "kind": "scan_pass",
-      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "name": "STONK",
-      "agent": "scanner",
-      "title": "STONK \u00b7 liq $563.3K \u00b7 \u2192 auditor",
-      "detail": "passed",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T09:12:07.603288+00:00"
+  "updated_at": "2026-12-15T10:11:27.117756+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2oUujJ5FMXFFKgCQktaBB8y6vUxXj1WSAWtfEnc1pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Buy The Cat",
+    "symbol": "BTC",
+    "pool": "9L8ZmWBJMDBf2EjdJaXbBJwjJk5mySrj9bHQtsqXoSC8",
     "chain": "solana",
     "creator": "D5rmXeR2fLgMANLZ2raz7kmWatDuHQLBf65UqtDXBkNA",
     "creator_balance_at_migration": 1.1186186615249,
     "migrated_at": "2026-12-15T09:11:22.978878+00:00",
     "first_seen_at": "2026-12-15T09:11:22.979005+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T09:12:10.757932+00:00",
+      "price_usd": 5.56e-05,
+      "volume_m5": 2646.35
+    }
+  ],
   "link": "https://fomo.family/coin?address=2oUujJ5FMXFFKgCQktaBB8y6vUxXj1WSAWtfEnc1pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T09:12:07.606242+00:00"
+  "scan": {
+    "id": 427,
+    "mint": "2oUujJ5FMXFFKgCQktaBB8y6vUxXj1WSAWtfEnc1pump",
+    "ts": "2026-12-15T09:12:11.461033+00:00",
+    "liquidity_usd": 13801.08,
+    "top10_pct": 74.48801300206377,
+    "h1_change_pct": 116.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $13.8K"
+  },
+  "updated_at": "2026-12-15T10:11:27.121574+00:00"
 }
