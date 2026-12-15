@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 466,
+      "ts": "2026-12-15T20:14:52.977206+00:00",
+      "kind": "scan_kill",
+      "mint": "HQtVvGUhJeqBCNRWaFT3RCJyu1gxyxG6GEGpXJdDpump",
+      "name": "Two Hearts",
+      "agent": "scanner",
+      "title": "Two Hearts",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 465,
+      "ts": "2026-12-15T20:14:52.976244+00:00",
+      "kind": "scan_kill",
+      "mint": "2BqP8FBpinn2bq5XF1zwvtayHwosCkmX18o1BPyrpump",
+      "name": "ANSEM THE FUCKER",
+      "agent": "scanner",
+      "title": "ANSEM THE FUCKER",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 464,
       "ts": "2026-12-15T18:09:55.445038+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 266,
-      "ts": "2026-12-08T17:11:15.238320+00:00",
-      "kind": "scan_kill",
-      "mint": "EYLPihDZJD1P5nWGQexbhkTvNfJfVmr1qdgpcp1vpump",
-      "name": "Satoshi Inu",
-      "agent": "scanner",
-      "title": "Satoshi Inu",
-      "detail": "top 10 hold 67%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 265,
-      "ts": "2026-12-08T17:11:14.852750+00:00",
-      "kind": "scan_kill",
-      "mint": "AefCmTJjNNxC5vABu3H3Q8NttRNMFNRuTMDeb9bCWKGE",
-      "name": "Olive",
-      "agent": "scanner",
-      "title": "Olive",
-      "detail": "liq $9.8K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T20:14:49.191046+00:00"
+  "updated_at": "2026-12-15T20:15:52.331910+00:00"
 }

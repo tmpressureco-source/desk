@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HQtVvGUhJeqBCNRWaFT3RCJyu1gxyxG6GEGpXJdDpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Two Hearts",
+    "symbol": "2HEARTS",
+    "pool": "34zDY3FQjwt3Ly74Q3kGynDXLCb4BszJMkz2VwgZZyTd",
     "chain": "solana",
     "creator": "27HFtwFnVahZ4qE3gg9oxDzB6QwLW7Q4BRwZEgehwwQ2",
     "creator_balance_at_migration": 31.510033363774458,
     "migrated_at": "2026-12-15T19:12:23.595302+00:00",
     "first_seen_at": "2026-12-15T19:12:23.595397+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T20:14:52.976755+00:00",
+      "price_usd": 1.082e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=HQtVvGUhJeqBCNRWaFT3RCJyu1gxyxG6GEGpXJdDpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T20:14:49.195271+00:00"
+  "scan": {
+    "id": 445,
+    "mint": "HQtVvGUhJeqBCNRWaFT3RCJyu1gxyxG6GEGpXJdDpump",
+    "ts": "2026-12-15T20:14:52.977003+00:00",
+    "liquidity_usd": 1087.84,
+    "top10_pct": null,
+    "h1_change_pct": -95.93,
+    "age_min": 62,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-15T20:15:52.335741+00:00"
 }
