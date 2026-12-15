@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 457,
+      "ts": "2026-12-15T13:09:03.705573+00:00",
+      "kind": "scan_kill",
+      "mint": "7uoALXmSd6347uTR34xUpZjBZZee5YRxq6CJ7Xeipump",
+      "name": "catcat",
+      "agent": "scanner",
+      "title": "catcat",
+      "detail": "liq $139",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 456,
       "ts": "2026-12-15T13:08:02.996874+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 257,
-      "ts": "2026-12-08T09:14:56.585251+00:00",
-      "kind": "scan_kill",
-      "mint": "esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump",
-      "name": "Delta 8",
-      "agent": "scanner",
-      "title": "Delta 8",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T13:08:37.265053+00:00"
+  "updated_at": "2026-12-15T14:09:50.722822+00:00"
 }
