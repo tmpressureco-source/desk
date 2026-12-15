@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9QD7BUbBnACHHy9KMPGpPx1TnVXeeMdqNvVd4dAUpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "COGE",
+    "symbol": "COGE",
+    "pool": "GjZRjs6MDXqPxbrZmUJr22YcnErFzkN59Rccx8i6DM9U",
     "chain": "solana",
     "creator": "DqkMjNw8Hm8ZRE5raubLRu44FWh43Sws4Zdrcqek7WLm",
     "creator_balance_at_migration": 30.478554459061247,
     "migrated_at": "2026-12-15T22:15:22.099312+00:00",
     "first_seen_at": "2026-12-15T22:15:22.099396+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T23:06:10.986780+00:00",
+      "price_usd": 1.248e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=9QD7BUbBnACHHy9KMPGpPx1TnVXeeMdqNvVd4dAUpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T23:05:21.331392+00:00"
+  "scan": {
+    "id": 450,
+    "mint": "9QD7BUbBnACHHy9KMPGpPx1TnVXeeMdqNvVd4dAUpump",
+    "ts": "2026-12-15T23:06:11.700012+00:00",
+    "liquidity_usd": 4.28,
+    "top10_pct": 23.356913922033353,
+    "h1_change_pct": -98.19,
+    "age_min": 50,
+    "verdict": "kill",
+    "reason": "liq $4"
+  },
+  "updated_at": "2026-12-15T23:06:24.359913+00:00"
 }

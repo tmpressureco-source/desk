@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 471,
+      "ts": "2026-12-15T23:06:11.700881+00:00",
+      "kind": "scan_kill",
+      "mint": "9QD7BUbBnACHHy9KMPGpPx1TnVXeeMdqNvVd4dAUpump",
+      "name": "COGE",
+      "agent": "scanner",
+      "title": "COGE",
+      "detail": "liq $4",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 470,
       "ts": "2026-12-15T22:11:33.000966+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 271,
-      "ts": "2026-12-08T21:10:09.774675+00:00",
-      "kind": "scan_kill",
-      "mint": "64QRBR4H9EKLmRRFreuJTqMAyi36uafnSjMVvSR5pump",
-      "name": "The Chosen",
-      "agent": "scanner",
-      "title": "The Chosen",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T23:05:21.327132+00:00"
+  "updated_at": "2026-12-15T23:06:24.356895+00:00"
 }
