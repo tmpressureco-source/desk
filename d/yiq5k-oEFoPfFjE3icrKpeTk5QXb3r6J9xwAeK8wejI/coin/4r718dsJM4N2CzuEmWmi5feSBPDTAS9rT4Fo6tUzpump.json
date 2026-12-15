@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump",
+    "name": "HODL",
+    "symbol": "HODL",
+    "pool": "FDWxng3ZyWiEZLckLXcymY5DTKDjf66z6heDA9RWfRk8",
+    "chain": "solana",
+    "creator": "2KXz4XYoiR5UwkbGMqStYuLvikZLaUq9u7b9W9hU245m",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-15T16:10:16.662617+00:00",
+    "first_seen_at": "2026-12-15T16:10:16.662769+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-15T16:10:23.981441+00:00",
+      "price_usd": 1.455e-05,
+      "volume_m5": 30504.04
+    }
+  ],
+  "link": "https://fomo.family/coin?address=4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 441,
+    "mint": "4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump",
+    "ts": "2026-12-15T16:10:24.374246+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 41.411151322135446,
+    "h1_change_pct": 680.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 41%"
+  },
+  "updated_at": "2026-12-15T16:10:32.587308+00:00"
+}
