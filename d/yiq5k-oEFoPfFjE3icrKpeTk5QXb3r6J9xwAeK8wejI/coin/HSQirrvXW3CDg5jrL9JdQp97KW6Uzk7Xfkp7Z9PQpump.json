@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Illusionification",
+    "symbol": "illusion",
+    "pool": "9WsSWra5UzuVjZeBSV533Jr72nUgiHS1AcTpYg8NTRRk",
     "chain": "solana",
     "creator": "Gn6NbX4dTyXrVLjSkd2Virq4iNfxtqz2JBG8iDNWdf8G",
     "creator_balance_at_migration": 0.13737693198395282,
     "migrated_at": "2026-12-15T02:07:41.935800+00:00",
     "first_seen_at": "2026-12-15T02:07:41.936012+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T02:07:58.734672+00:00",
+      "price_usd": 2.55e-05,
+      "volume_m5": 527.52
+    }
+  ],
   "link": "https://fomo.family/coin?address=HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T02:07:55.753295+00:00"
+  "scan": {
+    "id": 423,
+    "mint": "HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump",
+    "ts": "2026-12-15T02:07:59.211659+00:00",
+    "liquidity_usd": 9009.95,
+    "top10_pct": 17.642974204539662,
+    "h1_change_pct": 10.89,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.0K"
+  },
+  "updated_at": "2026-12-15T03:11:05.199480+00:00"
 }

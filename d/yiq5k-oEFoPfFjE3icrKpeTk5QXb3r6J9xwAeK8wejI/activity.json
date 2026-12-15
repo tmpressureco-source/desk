@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 442,
+      "ts": "2026-12-15T02:07:59.212254+00:00",
+      "kind": "scan_kill",
+      "mint": "HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump",
+      "name": "Illusionification",
+      "agent": "scanner",
+      "title": "Illusionification",
+      "detail": "liq $9.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 441,
       "ts": "2026-12-15T02:06:56.397064+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 242,
-      "ts": "2026-12-07T20:06:28.713450+00:00",
-      "kind": "scan_kill",
-      "mint": "EeEJ5ATqt1fmnx4fepJN29GtfXhARmFGZxf4LVFopump",
-      "name": "Not Employed Interested Trading",
-      "agent": "scanner",
-      "title": "Not Employed Interested Trading",
-      "detail": "liq $1.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T02:07:55.749633+00:00"
+  "updated_at": "2026-12-15T03:11:05.192704+00:00"
 }
