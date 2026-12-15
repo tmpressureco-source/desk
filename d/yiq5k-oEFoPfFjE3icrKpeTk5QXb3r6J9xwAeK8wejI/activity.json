@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 459,
+      "ts": "2026-12-15T16:06:34.832359+00:00",
+      "kind": "scan_kill",
+      "mint": "BxdDUSoCusyMrKdD54icwEXNyj3uj5p8EhHVpqu6pump",
+      "name": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
+      "agent": "scanner",
+      "title": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
+      "detail": "liq $8",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 458,
       "ts": "2026-12-15T15:13:26.746528+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 259,
-      "ts": "2026-12-08T15:07:58.016429+00:00",
-      "kind": "scan_kill",
-      "mint": "Bq7LqXRyGW29aNcSStNQRxc34b5jq3bqgqhkrtnWpump",
-      "name": "Shitcoin",
-      "agent": "scanner",
-      "title": "Shitcoin",
-      "detail": "liq $2",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T16:06:19.372924+00:00"
+  "updated_at": "2026-12-15T16:07:23.757475+00:00"
 }

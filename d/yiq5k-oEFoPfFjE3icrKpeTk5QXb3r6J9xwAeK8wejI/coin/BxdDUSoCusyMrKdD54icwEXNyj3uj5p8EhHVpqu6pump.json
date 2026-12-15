@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BxdDUSoCusyMrKdD54icwEXNyj3uj5p8EhHVpqu6pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
+    "symbol": "FOMOCAT",
+    "pool": "35sZMRUNep8Kcu3hawf6RHG3DLHHfBRUs4ekf1adrvAt",
     "chain": "solana",
     "creator": "HgJzj4gM1wq5YygqGcq8V212WM7fE92CjdFixDaNjWQZ",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-15T15:13:27.056547+00:00",
     "first_seen_at": "2026-12-15T15:13:27.056638+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T16:06:34.331323+00:00",
+      "price_usd": 2.518e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=BxdDUSoCusyMrKdD54icwEXNyj3uj5p8EhHVpqu6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T16:06:19.378928+00:00"
+  "scan": {
+    "id": 438,
+    "mint": "BxdDUSoCusyMrKdD54icwEXNyj3uj5p8EhHVpqu6pump",
+    "ts": "2026-12-15T16:06:34.831790+00:00",
+    "liquidity_usd": 8.47,
+    "top10_pct": 14.4986875760957,
+    "h1_change_pct": -98.5,
+    "age_min": 53,
+    "verdict": "kill",
+    "reason": "liq $8"
+  },
+  "updated_at": "2026-12-15T16:07:23.760790+00:00"
 }
