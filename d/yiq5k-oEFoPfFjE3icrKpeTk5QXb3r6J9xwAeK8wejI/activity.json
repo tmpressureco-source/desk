@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 439,
+      "ts": "2026-12-15T02:04:51.133884+00:00",
+      "kind": "scan_kill",
+      "mint": "65v9WH7JSF5TTYFKcMaQsZ1URzrKixuCfPfVz75wpump",
+      "name": "Chud Fatigue",
+      "agent": "scanner",
+      "title": "Chud Fatigue",
+      "detail": "liq $1.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 438,
       "ts": "2026-12-15T01:13:11.679857+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 239,
-      "ts": "2026-12-07T19:07:01.066848+00:00",
-      "kind": "scan_kill",
-      "mint": "9NePco4xoGxDWZRnDooApypBdqrwzZW4zE1QwJaxpump",
-      "name": "ETCHY",
-      "agent": "scanner",
-      "title": "ETCHY",
-      "detail": "liq $2",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T02:04:46.954762+00:00"
+  "updated_at": "2026-12-15T02:05:49.943233+00:00"
 }

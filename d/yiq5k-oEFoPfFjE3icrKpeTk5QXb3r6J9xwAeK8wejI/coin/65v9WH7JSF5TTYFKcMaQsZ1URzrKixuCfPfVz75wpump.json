@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "65v9WH7JSF5TTYFKcMaQsZ1URzrKixuCfPfVz75wpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Chud Fatigue",
+    "symbol": "FATIGUE",
+    "pool": "5AJgMLVDTJ41LNQU3pcd2YpFBkFSu43pJQS6VNdTU1MT",
     "chain": "solana",
     "creator": "ExTu46AoBFM9ss4sTH7uvWBiKWNJunrYn7icDcRB4F8J",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-15T01:15:25.349964+00:00",
     "first_seen_at": "2026-12-15T01:15:25.350010+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T02:04:50.425849+00:00",
+      "price_usd": 1.208e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=65v9WH7JSF5TTYFKcMaQsZ1URzrKixuCfPfVz75wpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T02:04:46.959423+00:00"
+  "scan": {
+    "id": 420,
+    "mint": "65v9WH7JSF5TTYFKcMaQsZ1URzrKixuCfPfVz75wpump",
+    "ts": "2026-12-15T02:04:51.133209+00:00",
+    "liquidity_usd": 1212.51,
+    "top10_pct": 4.689624323595035,
+    "h1_change_pct": -95.03,
+    "age_min": 49,
+    "verdict": "kill",
+    "reason": "liq $1.2K"
+  },
+  "updated_at": "2026-12-15T02:05:49.949785+00:00"
 }
