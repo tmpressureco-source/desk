@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 444,
+      "ts": "2026-12-15T06:08:50.404435+00:00",
+      "kind": "scan_kill",
+      "mint": "GPMoqQ1pqumNuXx8FJh3pwoBk1F6nhFLoxcyiadkpump",
+      "name": "ELON INU",
+      "agent": "scanner",
+      "title": "ELON INU",
+      "detail": "top 10 hold 95%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 443,
       "ts": "2026-12-15T03:12:11.753788+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 244,
-      "ts": "2026-12-07T21:17:27.447202+00:00",
-      "kind": "scan_kill",
-      "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
-      "name": "sats",
-      "agent": "scanner",
-      "title": "sats",
-      "detail": "liq $15.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T06:08:46.945600+00:00"
+  "updated_at": "2026-12-15T06:09:49.641035+00:00"
 }

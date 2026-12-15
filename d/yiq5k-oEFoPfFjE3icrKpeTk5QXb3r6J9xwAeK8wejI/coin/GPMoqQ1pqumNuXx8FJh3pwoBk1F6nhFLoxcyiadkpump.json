@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GPMoqQ1pqumNuXx8FJh3pwoBk1F6nhFLoxcyiadkpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ELON INU",
+    "symbol": "EINI",
+    "pool": "4YKDk89aFfoqnKNAomatAMSrwtKyGqcbhbUZ2XrDY4Wh",
     "chain": "solana",
     "creator": "641apTcHTipfbHcR5235jqCMvT6pdJ2RdushWpdBb3gR",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-15T06:08:20.340659+00:00",
     "first_seen_at": "2026-12-15T06:08:20.340791+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T06:08:49.716117+00:00",
+      "price_usd": 5.27e-07,
+      "volume_m5": 3558.67
+    }
+  ],
   "link": "https://fomo.family/coin?address=GPMoqQ1pqumNuXx8FJh3pwoBk1F6nhFLoxcyiadkpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T06:08:46.949515+00:00"
+  "scan": {
+    "id": 425,
+    "mint": "GPMoqQ1pqumNuXx8FJh3pwoBk1F6nhFLoxcyiadkpump",
+    "ts": "2026-12-15T06:08:50.403439+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 95.00391046752284,
+    "h1_change_pct": -71.43,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 95%"
+  },
+  "updated_at": "2026-12-15T06:09:49.644282+00:00"
 }
