@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "Ga83ZHebx3ACahS3rWtGB8NJPMEULAdMRGAXsEDNpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "BUY",
+    "symbol": "BUY",
+    "pool": "7ZGQ8Dxb8ipcUA5FnbCLebdB9N3fHA19seF2v1ccSx9B",
     "chain": "solana",
     "creator": "E3VEgMXomioebmLrLT6zqGcVX7LtS2seKTcTbqUppMov",
     "creator_balance_at_migration": 91.95613867795683,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=Ga83ZHebx3ACahS3rWtGB8NJPMEULAdMRGAXsEDNpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T22:11:27.002266+00:00"
+  "scan": {
+    "id": 449,
+    "mint": "Ga83ZHebx3ACahS3rWtGB8NJPMEULAdMRGAXsEDNpump",
+    "ts": "2026-12-15T22:11:32.999109+00:00",
+    "liquidity_usd": null,
+    "top10_pct": null,
+    "h1_change_pct": null,
+    "age_min": 61,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-15T22:12:32.871406+00:00"
 }

@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 470,
+      "ts": "2026-12-15T22:11:33.000966+00:00",
+      "kind": "scan_kill",
+      "mint": "Ga83ZHebx3ACahS3rWtGB8NJPMEULAdMRGAXsEDNpump",
+      "name": "BUY",
+      "agent": "scanner",
+      "title": "BUY",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 469,
+      "ts": "2026-12-15T22:11:32.998493+00:00",
+      "kind": "scan_kill",
+      "mint": "9UvuN1SnnGi4vP1J7udDCop92JoFjTz9ZsTpYNz5pump",
+      "name": "9UvuN1Sn",
+      "agent": "scanner",
+      "title": "9UvuN1Sn",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 468,
       "ts": "2026-12-15T21:07:46.811593+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 270,
-      "ts": "2026-12-08T20:07:57.196039+00:00",
-      "kind": "scan_kill",
-      "mint": "DBEGXsCAXZFn3338RPRY6qthzG6oVM7BEPQFuAATpump",
-      "name": "Starknet",
-      "agent": "scanner",
-      "title": "Starknet",
-      "detail": "liq $9.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 269,
-      "ts": "2026-12-08T20:07:56.814081+00:00",
-      "kind": "scan_kill",
-      "mint": "D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump",
-      "name": "SPURDO",
-      "agent": "scanner",
-      "title": "SPURDO",
-      "detail": "liq $7.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T22:11:26.998137+00:00"
+  "updated_at": "2026-12-15T22:12:32.868357+00:00"
 }
