@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CzvLQMWMPYWLt8VCQSPpX2Y1nVzTs4NhrEgkxxezpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "That Little Puff ",
+    "symbol": "Puff",
+    "pool": "CsPgepaTgDSPBmmDS6QS7Zimc65mrh8DkM6LLCSGEvbF",
     "chain": "solana",
     "creator": "CrJhNBsGs2BHLfCj3mfRar5WnSf8yzDH1KrdSn89pNZo",
     "creator_balance_at_migration": 14.71723516465021,
     "migrated_at": "2026-12-15T13:07:04.721327+00:00",
     "first_seen_at": "2026-12-15T13:07:04.721536+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T13:08:01.843268+00:00",
+      "price_usd": 1.681e-05,
+      "volume_m5": 2560.47
+    }
+  ],
   "link": "https://fomo.family/coin?address=CzvLQMWMPYWLt8VCQSPpX2Y1nVzTs4NhrEgkxxezpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T13:07:34.133885+00:00"
+  "scan": {
+    "id": 433,
+    "mint": "CzvLQMWMPYWLt8VCQSPpX2Y1nVzTs4NhrEgkxxezpump",
+    "ts": "2026-12-15T13:08:02.240897+00:00",
+    "liquidity_usd": 7178.22,
+    "top10_pct": 41.197500427020906,
+    "h1_change_pct": -33.72,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $7.2K"
+  },
+  "updated_at": "2026-12-15T13:08:37.268690+00:00"
 }
