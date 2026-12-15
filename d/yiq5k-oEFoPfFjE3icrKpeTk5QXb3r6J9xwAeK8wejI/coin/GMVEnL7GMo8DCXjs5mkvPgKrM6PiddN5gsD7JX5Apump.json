@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GMVEnL7GMo8DCXjs5mkvPgKrM6PiddN5gsD7JX5Apump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Reachy",
+    "symbol": "REACHY",
+    "pool": "8Lt557f5rSSkBV4YkhT189Aw6QMGp39Ex6YHJHjF5thU",
     "chain": "solana",
     "creator": "97K6nsFhBWDKwQf6heDDhDtsCRC4779LPHSFZkc2zqK4",
     "creator_balance_at_migration": 5.0845264993666,
     "migrated_at": "2026-12-15T12:12:34.488998+00:00",
     "first_seen_at": "2026-12-15T12:12:34.489229+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T12:12:44.941599+00:00",
+      "price_usd": 1.055e-08,
+      "volume_m5": 3991.7
+    }
+  ],
   "link": "https://fomo.family/coin?address=GMVEnL7GMo8DCXjs5mkvPgKrM6PiddN5gsD7JX5Apump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T12:12:41.811424+00:00"
+  "scan": {
+    "id": 431,
+    "mint": "GMVEnL7GMo8DCXjs5mkvPgKrM6PiddN5gsD7JX5Apump",
+    "ts": "2026-12-15T12:12:45.268431+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 95.68204901015741,
+    "h1_change_pct": -99.33,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 96%"
+  },
+  "updated_at": "2026-12-15T12:15:28.990759+00:00"
 }
