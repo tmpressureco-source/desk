@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "aX5GU4aGx3DYnABvo2e9TAkNwYZmgV7rvuBFuAwpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ASAiRLb3QsYnk7pohtqUwWtaPYjTxrp5",
+    "symbol": "Anthropic",
+    "pool": "ptKD83fELNcHxM8tzp74prhcVBJtSSzQib2MZN2Xujy",
     "chain": "solana",
     "creator": "2DrzKgQqcEodJaAyxbN3TAm6yE94a4gzkGShD686cK9J",
     "creator_balance_at_migration": 25.3754189907966,
     "migrated_at": "2026-12-15T12:11:07.809387+00:00",
     "first_seen_at": "2026-12-15T12:11:07.809578+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T12:11:41.891350+00:00",
+      "price_usd": 1.694e-05,
+      "volume_m5": 5149.48
+    }
+  ],
   "link": "https://fomo.family/coin?address=aX5GU4aGx3DYnABvo2e9TAkNwYZmgV7rvuBFuAwpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T12:11:38.779343+00:00"
+  "scan": {
+    "id": 430,
+    "mint": "aX5GU4aGx3DYnABvo2e9TAkNwYZmgV7rvuBFuAwpump",
+    "ts": "2026-12-15T12:11:42.456041+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 93.50037546983793,
+    "h1_change_pct": 518.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 94%"
+  },
+  "updated_at": "2026-12-15T12:12:41.812004+00:00"
 }
