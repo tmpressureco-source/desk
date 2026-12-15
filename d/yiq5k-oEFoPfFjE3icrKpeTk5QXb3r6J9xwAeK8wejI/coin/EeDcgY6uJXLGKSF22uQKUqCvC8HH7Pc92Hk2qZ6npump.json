@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump",
+    "name": "Solarcoin",
+    "symbol": "SOLAR",
+    "pool": "FasiUd4RQZCWBbAAiqsysuRMkohqBbHcuKSVBD9A75u2",
+    "chain": "solana",
+    "creator": "J66gGdgQNxu12GLTPY8Eq4xXRa4NBub5CBdjEsejvDZ",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-15T16:08:03.451902+00:00",
+    "first_seen_at": "2026-12-15T16:08:03.453401+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-15T16:08:22.501371+00:00",
+      "price_usd": 1.658e-05,
+      "volume_m5": 21333.15
+    }
+  ],
+  "link": "https://fomo.family/coin?address=EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 439,
+    "mint": "EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump",
+    "ts": "2026-12-15T16:08:23.154017+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 46.33664376388967,
+    "h1_change_pct": 909.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 46%"
+  },
+  "updated_at": "2026-12-15T16:08:26.738776+00:00"
+}
