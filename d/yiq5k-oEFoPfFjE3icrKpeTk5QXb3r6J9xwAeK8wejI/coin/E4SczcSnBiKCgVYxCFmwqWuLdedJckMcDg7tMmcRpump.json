@@ -15,10 +15,25 @@
       "ts": "2026-12-15T16:14:39.944460+00:00",
       "price_usd": 1.078e-08,
       "volume_m5": 31.42
+    },
+    {
+      "ts": "2026-12-15T17:13:39.358173+00:00",
+      "price_usd": 3.548e-10,
+      "volume_m5": null
     }
   ],
   "link": "https://fomo.family/coin?address=E4SczcSnBiKCgVYxCFmwqWuLdedJckMcDg7tMmcRpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T17:12:40.300239+00:00"
+  "scan": {
+    "id": 442,
+    "mint": "E4SczcSnBiKCgVYxCFmwqWuLdedJckMcDg7tMmcRpump",
+    "ts": "2026-12-15T17:13:39.827815+00:00",
+    "liquidity_usd": 1.05,
+    "top10_pct": 9.811245567040464,
+    "h1_change_pct": -95.74,
+    "age_min": 58,
+    "verdict": "kill",
+    "reason": "liq $1"
+  },
+  "updated_at": "2026-12-15T17:13:42.863195+00:00"
 }

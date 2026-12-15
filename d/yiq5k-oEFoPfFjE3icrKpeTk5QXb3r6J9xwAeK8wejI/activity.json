@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 463,
+      "ts": "2026-12-15T17:13:39.828469+00:00",
+      "kind": "scan_kill",
+      "mint": "E4SczcSnBiKCgVYxCFmwqWuLdedJckMcDg7tMmcRpump",
+      "name": "runes.fun",
+      "agent": "scanner",
+      "title": "runes.fun",
+      "detail": "liq $1",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 462,
       "ts": "2026-12-15T16:10:24.374912+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 263,
-      "ts": "2026-12-08T17:03:14.914700+00:00",
-      "kind": "scan_kill",
-      "mint": "BDgUPLFktrxgQLMeDiynj85whJXQZUZjnoebyVrKpump",
-      "name": "JUMP COIN",
-      "agent": "scanner",
-      "title": "JUMP COIN",
-      "detail": "liq $2",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T17:12:40.297088+00:00"
+  "updated_at": "2026-12-15T17:13:42.860190+00:00"
 }
