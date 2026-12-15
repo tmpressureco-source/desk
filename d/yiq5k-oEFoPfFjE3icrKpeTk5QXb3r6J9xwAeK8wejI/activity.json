@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 440,
+      "ts": "2026-12-15T02:05:53.388016+00:00",
+      "kind": "scan_kill",
+      "mint": "BW6XnRjDktpHrDx3MFfhMBV1J4WMfNXaxRf54eBspump",
+      "name": "JUMP COIN",
+      "agent": "scanner",
+      "title": "JUMP COIN",
+      "detail": "liq $1.8K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 439,
       "ts": "2026-12-15T02:04:51.133884+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 240,
-      "ts": "2026-12-07T19:08:03.007258+00:00",
-      "kind": "scan_kill",
-      "mint": "En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump",
-      "name": "Big Titty Coin",
-      "agent": "scanner",
-      "title": "Big Titty Coin",
-      "detail": "top 10 hold 59%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T02:05:49.943233+00:00"
+  "updated_at": "2026-12-15T02:06:52.769602+00:00"
 }
