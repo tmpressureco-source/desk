@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 450,
+      "ts": "2026-12-15T12:09:36.271286+00:00",
+      "kind": "scan_kill",
+      "mint": "SN5Nq1sUdazoiseeuDqJZcUk1fxfU9kFyjhAx94oMKJ",
+      "name": "ape on mayhem",
+      "agent": "scanner",
+      "title": "ape on mayhem",
+      "detail": "liq $119",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 449,
       "ts": "2026-12-15T12:08:29.358733+00:00",
       "kind": "system",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 250,
-      "ts": "2026-12-08T02:15:34.032216+00:00",
-      "kind": "scan_kill",
-      "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
-      "name": "Floki Santa",
-      "agent": "scanner",
-      "title": "Floki Santa",
-      "detail": "liq $20.7K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T12:09:32.361707+00:00"
+  "updated_at": "2026-12-15T12:10:35.701056+00:00"
 }

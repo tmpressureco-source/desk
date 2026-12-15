@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "SN5Nq1sUdazoiseeuDqJZcUk1fxfU9kFyjhAx94oMKJ",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ape on mayhem",
+    "symbol": "mayhem",
+    "pool": "CH4kY7ST7aVa8cdMqLynwWLM53o6WjRCz9RtNqkPKHdE",
     "chain": "solana",
     "creator": "7gRgFE531zymDuzmK72zimTHz5yJ6sVyKMxEX29ok9Rj",
     "creator_balance_at_migration": 1.7306451596155,
     "migrated_at": "2026-12-15T12:08:44.084800+00:00",
     "first_seen_at": "2026-12-15T12:08:44.085025+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T12:09:35.785025+00:00",
+      "price_usd": 1.107e-07,
+      "volume_m5": 772.98
+    }
+  ],
   "link": "https://fomo.family/coin?address=SN5Nq1sUdazoiseeuDqJZcUk1fxfU9kFyjhAx94oMKJ&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T12:09:32.365296+00:00"
+  "scan": {
+    "id": 429,
+    "mint": "SN5Nq1sUdazoiseeuDqJZcUk1fxfU9kFyjhAx94oMKJ",
+    "ts": "2026-12-15T12:09:36.270633+00:00",
+    "liquidity_usd": 118.92,
+    "top10_pct": 25.168629587234246,
+    "h1_change_pct": -83.97,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $119"
+  },
+  "updated_at": "2026-12-15T12:10:35.703644+00:00"
 }
