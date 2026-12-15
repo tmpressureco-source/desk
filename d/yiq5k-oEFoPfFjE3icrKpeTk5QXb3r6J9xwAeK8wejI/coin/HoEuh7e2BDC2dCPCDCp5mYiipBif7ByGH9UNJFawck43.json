@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Looksmaxing",
+    "symbol": "Looksmaxing",
+    "pool": "HocKH5f7xSj21vunYkJTiBDdgoXKMPrvAS6WgYjp7Hhj",
     "chain": "solana",
     "creator": "6aTD7eSBGu8MJp9cRo6h9whJtpXLkNtT6jKKdHqvNdGa",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-15T15:11:57.010184+00:00",
     "first_seen_at": "2026-12-15T15:11:57.010323+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T15:13:26.082425+00:00",
+      "price_usd": 2.156e-05,
+      "volume_m5": 24268.48
+    }
+  ],
   "link": "https://fomo.family/coin?address=HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T15:13:09.084854+00:00"
+  "scan": {
+    "id": 437,
+    "mint": "HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43",
+    "ts": "2026-12-15T15:13:26.746007+00:00",
+    "liquidity_usd": 8363.52,
+    "top10_pct": 26.456442016749847,
+    "h1_change_pct": -6.67,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $8.4K"
+  },
+  "updated_at": "2026-12-15T16:06:19.379699+00:00"
 }

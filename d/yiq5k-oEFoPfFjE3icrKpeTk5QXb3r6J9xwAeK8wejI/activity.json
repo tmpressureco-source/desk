@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 458,
+      "ts": "2026-12-15T15:13:26.746528+00:00",
+      "kind": "scan_kill",
+      "mint": "HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43",
+      "name": "Looksmaxing",
+      "agent": "scanner",
+      "title": "Looksmaxing",
+      "detail": "liq $8.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 457,
       "ts": "2026-12-15T13:09:03.705573+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 258,
-      "ts": "2026-12-08T12:11:42.317769+00:00",
-      "kind": "scan_kill",
-      "mint": "5u2SCMbTeEy1v7CGArsGh2JPZRS2mbSdWXY9UC5Vpump",
-      "name": "Beat the Dip  ",
-      "agent": "scanner",
-      "title": "Beat the Dip  ",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T15:13:09.071320+00:00"
+  "updated_at": "2026-12-15T16:06:19.372924+00:00"
 }
