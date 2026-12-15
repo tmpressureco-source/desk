@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BFUy6Jk97YNA4ZwFdfVDghLXKGXx9U3htskDZAsdpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Anchor",
+    "symbol": "ANCHOR",
+    "pool": "Ba33GsvAztYfHKHqqxZEuFEBvdxJU3SPp4bWAGCroERt",
     "chain": "solana",
     "creator": "JDd3hy3gQn2V982mi1zqhNqUw1GfV2UL6g76STojCJPN",
     "creator_balance_at_migration": 35.7812653059093,
     "migrated_at": "2026-12-15T02:06:25.247784+00:00",
     "first_seen_at": "2026-12-15T02:06:25.248090+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-15T02:06:55.832171+00:00",
+      "price_usd": 6.78e-07,
+      "volume_m5": 7162.06
+    }
+  ],
   "link": "https://fomo.family/coin?address=BFUy6Jk97YNA4ZwFdfVDghLXKGXx9U3htskDZAsdpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-15T02:06:52.774862+00:00"
+  "scan": {
+    "id": 422,
+    "mint": "BFUy6Jk97YNA4ZwFdfVDghLXKGXx9U3htskDZAsdpump",
+    "ts": "2026-12-15T02:06:56.396394+00:00",
+    "liquidity_usd": 1673.3,
+    "top10_pct": 36.1916138704557,
+    "h1_change_pct": -97.07,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $1.7K"
+  },
+  "updated_at": "2026-12-15T02:07:55.753626+00:00"
 }
