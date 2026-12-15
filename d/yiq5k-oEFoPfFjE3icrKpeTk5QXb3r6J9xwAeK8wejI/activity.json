@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 438,
+      "ts": "2026-12-15T01:13:11.679857+00:00",
+      "kind": "scan_kill",
+      "mint": "H6QwSwCo8Brr6K3gdgBVoPcU9nX6GeiM3XVyJnQkpump",
+      "name": "chair",
+      "agent": "scanner",
+      "title": "chair",
+      "detail": "liq $48",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 437,
       "ts": "2026-12-15T00:09:28.441343+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 238,
-      "ts": "2026-12-07T18:10:06.298309+00:00",
-      "kind": "scan_kill",
-      "mint": "qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump",
-      "name": "VIDA",
-      "agent": "scanner",
-      "title": "VIDA",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-15T01:13:08.203153+00:00"
+  "updated_at": "2026-12-15T01:15:22.458382+00:00"
 }
