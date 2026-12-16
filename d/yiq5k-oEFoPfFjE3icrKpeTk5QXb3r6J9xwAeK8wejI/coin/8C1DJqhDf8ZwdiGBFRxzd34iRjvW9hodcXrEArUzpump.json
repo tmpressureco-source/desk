@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "poichonk",
+    "symbol": "POICHONK",
+    "pool": "5EyoZv21URthVKavmTuJormhtBBTh1XnJGNrYaQ43AiF",
     "chain": "solana",
     "creator": "4Hpo3GAq4Zrx6AkSmz8K3qje6ghy6G7ifUGY98KSfQoF",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-16T17:13:27.002796+00:00",
     "first_seen_at": "2026-12-16T17:13:27.002882+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T17:14:11.745335+00:00",
+      "price_usd": 2.993e-05,
+      "volume_m5": 7050.0
+    }
+  ],
   "link": "https://fomo.family/coin?address=8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T17:14:08.560291+00:00"
+  "scan": {
+    "id": 470,
+    "mint": "8C1DJqhDf8ZwdiGBFRxzd34iRjvW9hodcXrEArUzpump",
+    "ts": "2026-12-16T17:14:12.323429+00:00",
+    "liquidity_usd": 9723.09,
+    "top10_pct": 5.648798874653863,
+    "h1_change_pct": 34.39,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.7K"
+  },
+  "updated_at": "2026-12-16T18:14:09.018202+00:00"
 }
