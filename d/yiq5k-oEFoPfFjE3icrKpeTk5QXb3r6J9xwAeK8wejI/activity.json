@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 484,
+      "ts": "2026-12-16T15:10:21.601210+00:00",
+      "kind": "scan_kill",
+      "mint": "HB4ivQW8sRnqJcz1nK2fmfuScEvK4Upg8P3nXni6pump",
+      "name": "MrBeast",
+      "agent": "scanner",
+      "title": "MrBeast",
+      "detail": "liq $1.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 483,
       "ts": "2026-12-16T14:16:20.231010+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 284,
-      "ts": "2026-12-09T10:12:54.098181+00:00",
-      "kind": "scan_kill",
-      "mint": "HBHEhWfNzUqFRb1MkcvzMQNST1Lw4xcVePDUB8qmpump",
-      "name": "Lean Compiler",
-      "agent": "scanner",
-      "title": "Lean Compiler",
-      "detail": "liq $125",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T15:10:14.659519+00:00"
+  "updated_at": "2026-12-16T15:11:17.868439+00:00"
 }

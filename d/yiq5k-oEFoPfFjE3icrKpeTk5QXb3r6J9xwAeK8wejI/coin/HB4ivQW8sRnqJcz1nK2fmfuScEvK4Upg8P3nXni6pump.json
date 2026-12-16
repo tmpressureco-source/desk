@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HB4ivQW8sRnqJcz1nK2fmfuScEvK4Upg8P3nXni6pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "MrBeast",
+    "symbol": "MrBeast",
+    "pool": "2gTL9dpkFQ6g7ejNyxweDL1pquHGfBqiVczDMa4W4E2s",
     "chain": "solana",
     "creator": "97BsdRDvVKzF1WSbQHTAaqmm7TDMWtvDvrgyfUvnozKD",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-16T14:17:29.082305+00:00",
     "first_seen_at": "2026-12-16T14:17:29.082395+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T15:10:21.010631+00:00",
+      "price_usd": 1.055e-06,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=HB4ivQW8sRnqJcz1nK2fmfuScEvK4Upg8P3nXni6pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T15:10:14.665226+00:00"
+  "scan": {
+    "id": 463,
+    "mint": "HB4ivQW8sRnqJcz1nK2fmfuScEvK4Upg8P3nXni6pump",
+    "ts": "2026-12-16T15:10:21.600695+00:00",
+    "liquidity_usd": 1072.49,
+    "top10_pct": 0.6761008173383408,
+    "h1_change_pct": -95.44,
+    "age_min": 52,
+    "verdict": "kill",
+    "reason": "liq $1.1K"
+  },
+  "updated_at": "2026-12-16T15:11:17.870865+00:00"
 }
