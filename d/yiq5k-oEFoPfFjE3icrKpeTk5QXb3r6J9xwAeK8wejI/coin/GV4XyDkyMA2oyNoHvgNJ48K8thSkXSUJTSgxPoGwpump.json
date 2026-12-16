@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GV4XyDkyMA2oyNoHvgNJ48K8thSkXSUJTSgxPoGwpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "kot",
+    "symbol": "kot",
+    "pool": "D4P6XfuHRdcsU2sq69CM7HGLL2vk9g3GZFGci7HPh4pT",
     "chain": "solana",
     "creator": "9q1RxdgmsbtdeV7oRcjyPdsCjDtERyue7GSW7JasQnJa",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-16T20:12:18.962627+00:00",
     "first_seen_at": "2026-12-16T20:12:18.962769+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T21:06:47.582298+00:00",
+      "price_usd": 7.316e-10,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=GV4XyDkyMA2oyNoHvgNJ48K8thSkXSUJTSgxPoGwpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T20:12:30.754396+00:00"
+  "scan": {
+    "id": 472,
+    "mint": "GV4XyDkyMA2oyNoHvgNJ48K8thSkXSUJTSgxPoGwpump",
+    "ts": "2026-12-16T21:06:48.169984+00:00",
+    "liquidity_usd": 1.16,
+    "top10_pct": 63.4776490456423,
+    "h1_change_pct": -92.94,
+    "age_min": 54,
+    "verdict": "kill",
+    "reason": "liq $1"
+  },
+  "updated_at": "2026-12-16T21:07:38.611118+00:00"
 }
