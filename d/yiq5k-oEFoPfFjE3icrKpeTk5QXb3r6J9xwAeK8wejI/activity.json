@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 482,
+      "ts": "2026-12-16T14:15:19.598165+00:00",
+      "kind": "scan_kill",
+      "mint": "2HR4KnZZd9dvaAZ7Bgx7oLJYzR5m8mENWEQjLtCApump",
+      "name": "Burningcoin",
+      "agent": "scanner",
+      "title": "Burningcoin",
+      "detail": "top 10 hold 98%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 481,
+      "ts": "2026-12-16T14:15:19.282283+00:00",
+      "kind": "scan_kill",
+      "mint": "71TeCehEw3WNeaKex7WPhvGrHmH5wWsMz2gJXvR5pump",
+      "name": "Serious Dog",
+      "agent": "scanner",
+      "title": "Serious Dog",
+      "detail": "liq $14",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 480,
       "ts": "2026-12-16T11:13:31.903928+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 282,
-      "ts": "2026-12-09T07:10:20.070794+00:00",
-      "kind": "scan_kill",
-      "mint": "4aaYxPzz1BxEbWdaVdudGLyjxECo58btUCDPyjnCpump",
-      "name": "this the one retterbomb",
-      "agent": "scanner",
-      "title": "this the one retterbomb",
-      "detail": "liq $13",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 281,
-      "ts": "2026-12-09T07:10:16.622459+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T14:15:03.955161+00:00"
+  "updated_at": "2026-12-16T14:16:07.390161+00:00"
 }

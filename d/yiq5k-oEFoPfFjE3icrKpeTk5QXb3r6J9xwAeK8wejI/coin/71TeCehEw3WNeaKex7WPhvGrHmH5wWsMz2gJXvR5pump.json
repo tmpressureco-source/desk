@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "71TeCehEw3WNeaKex7WPhvGrHmH5wWsMz2gJXvR5pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Serious Dog",
+    "symbol": "DOGIOUS",
+    "pool": "HKQn4ndN6wVXtzRXM11cD4spAKgpKw4qwcBqhW5FxPJs",
     "chain": "solana",
     "creator": "5mbo1CogP1VEyHExZCkaegSwXwdrbdomQJSZTEHSnJdJ",
     "creator_balance_at_migration": 17.4087813666686,
     "migrated_at": "2026-12-16T14:14:33.234370+00:00",
     "first_seen_at": "2026-12-16T14:14:33.234460+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T14:15:18.965945+00:00",
+      "price_usd": 4.197e-09,
+      "volume_m5": 317.88
+    }
+  ],
   "link": "https://fomo.family/coin?address=71TeCehEw3WNeaKex7WPhvGrHmH5wWsMz2gJXvR5pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T14:15:03.958875+00:00"
+  "scan": {
+    "id": 460,
+    "mint": "71TeCehEw3WNeaKex7WPhvGrHmH5wWsMz2gJXvR5pump",
+    "ts": "2026-12-16T14:15:19.281845+00:00",
+    "liquidity_usd": 13.7,
+    "top10_pct": 16.2590479268824,
+    "h1_change_pct": -97.88,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $14"
+  },
+  "updated_at": "2026-12-16T14:16:07.393794+00:00"
 }

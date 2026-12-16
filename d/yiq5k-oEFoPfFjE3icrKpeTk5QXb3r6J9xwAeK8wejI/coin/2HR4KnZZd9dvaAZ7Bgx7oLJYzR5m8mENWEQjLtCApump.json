@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2HR4KnZZd9dvaAZ7Bgx7oLJYzR5m8mENWEQjLtCApump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Burningcoin",
+    "symbol": "coin",
+    "pool": "7XpZisVmqfiQZZ1ub6KEiw6qoSJ9AMevt8yhYdN6taSw",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "Gs6ghntvPMgiBiMqSPQW5D2e2oTzPjCxd2PZ7R7ZxAcS",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-16T14:15:03.939290+00:00",
     "first_seen_at": "2026-12-16T14:15:03.939762+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T14:15:19.282730+00:00",
+      "price_usd": 1.941e-09,
+      "volume_m5": 101.65
+    }
+  ],
   "link": "https://fomo.family/coin?address=2HR4KnZZd9dvaAZ7Bgx7oLJYzR5m8mENWEQjLtCApump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T14:15:03.958471+00:00"
+  "scan": {
+    "id": 461,
+    "mint": "2HR4KnZZd9dvaAZ7Bgx7oLJYzR5m8mENWEQjLtCApump",
+    "ts": "2026-12-16T14:15:19.597734+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.46500304177165,
+    "h1_change_pct": -99.87,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 98%"
+  },
+  "updated_at": "2026-12-16T14:16:07.393518+00:00"
 }
