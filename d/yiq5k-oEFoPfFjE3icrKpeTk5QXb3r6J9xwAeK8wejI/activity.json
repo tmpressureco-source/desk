@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 475,
+      "ts": "2026-12-16T04:12:08.388546+00:00",
+      "kind": "scan_kill",
+      "mint": "3bwbuTGaL8o8p9cdRAq6vk7Rz1vCHJm4JVELA2BWpump",
+      "name": "MW2",
+      "agent": "scanner",
+      "title": "MW2",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 474,
       "ts": "2026-12-16T02:07:10.140020+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 275,
-      "ts": "2026-12-09T04:11:31.298615+00:00",
-      "kind": "scan_kill",
-      "mint": "7M9uomawQtnTJK8MvsjkN4C41ZQRA7pRwUDucUKxpump",
-      "name": "FIGHT",
-      "agent": "scanner",
-      "title": "FIGHT",
-      "detail": "liq $1.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T04:12:05.158985+00:00"
+  "updated_at": "2026-12-16T04:13:08.288633+00:00"
 }
