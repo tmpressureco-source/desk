@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 477,
+      "ts": "2026-12-16T07:08:51.499994+00:00",
+      "kind": "scan_kill",
+      "mint": "2SaXVC966HcWUmVcRyoUDgZv3vYyYaQ6Med7ijnfpump",
+      "name": "TOPBLAST",
+      "agent": "scanner",
+      "title": "TOPBLAST",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 476,
       "ts": "2026-12-16T06:14:52.657681+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 277,
-      "ts": "2026-12-09T05:09:29.153277+00:00",
-      "kind": "scan_kill",
-      "mint": "13MxE6ATs8TvjShCXm6jaDE9dhGap8fGb2xLYExkpump",
-      "name": "GEP",
-      "agent": "scanner",
-      "title": "GEP",
-      "detail": "+1983% in 1h",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T07:08:47.345359+00:00"
+  "updated_at": "2026-12-16T07:09:50.388719+00:00"
 }

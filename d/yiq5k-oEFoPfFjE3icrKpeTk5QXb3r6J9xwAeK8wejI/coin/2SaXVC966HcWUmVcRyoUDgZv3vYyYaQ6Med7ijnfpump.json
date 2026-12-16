@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "2SaXVC966HcWUmVcRyoUDgZv3vYyYaQ6Med7ijnfpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TOPBLAST",
+    "symbol": "TOPBLAST",
+    "pool": "uF7S49rsMpzpaPKXkaGRwTuHvYNXw9tPDqKZCwcvLTQ",
     "chain": "solana",
     "creator": "GELs28VK1581QcWuuerdx3bSVFEGGx4dFiF1C7PuJsoA",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=2SaXVC966HcWUmVcRyoUDgZv3vYyYaQ6Med7ijnfpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T07:08:47.350476+00:00"
+  "scan": {
+    "id": 456,
+    "mint": "2SaXVC966HcWUmVcRyoUDgZv3vYyYaQ6Med7ijnfpump",
+    "ts": "2026-12-16T07:08:51.498861+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.0,
+    "h1_change_pct": null,
+    "age_min": 54,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-16T07:09:50.392658+00:00"
 }
