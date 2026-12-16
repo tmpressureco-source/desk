@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HrnyPSSrrfBoweAk5squyGFTVJ2Pzvsz5gdU2uMSpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Memecoins Are So Back",
+    "symbol": "$BACK",
+    "pool": "5YnXampKmE5fHLLwXPi71TqVGbSDERBjKrUkUQpbZff",
     "chain": "solana",
     "creator": "HejuhvtRVn6iiQ9AhZAsboc859Yw7MjtwVVMPkTJr632",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-16T08:10:13.035766+00:00",
     "first_seen_at": "2026-12-16T08:10:13.035946+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T08:11:01.914659+00:00",
+      "price_usd": 5.906e-07,
+      "volume_m5": 1455.97
+    }
+  ],
   "link": "https://fomo.family/coin?address=HrnyPSSrrfBoweAk5squyGFTVJ2Pzvsz5gdU2uMSpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T08:10:59.223791+00:00"
+  "scan": {
+    "id": 457,
+    "mint": "HrnyPSSrrfBoweAk5squyGFTVJ2Pzvsz5gdU2uMSpump",
+    "ts": "2026-12-16T08:11:02.440577+00:00",
+    "liquidity_usd": 471.05,
+    "top10_pct": 70.2752575767361,
+    "h1_change_pct": -73.04,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $471"
+  },
+  "updated_at": "2026-12-16T08:13:31.565318+00:00"
 }

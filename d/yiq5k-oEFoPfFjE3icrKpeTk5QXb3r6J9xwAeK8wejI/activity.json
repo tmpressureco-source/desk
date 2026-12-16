@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 478,
+      "ts": "2026-12-16T08:11:02.441132+00:00",
+      "kind": "scan_kill",
+      "mint": "HrnyPSSrrfBoweAk5squyGFTVJ2Pzvsz5gdU2uMSpump",
+      "name": "Memecoins Are So Back",
+      "agent": "scanner",
+      "title": "Memecoins Are So Back",
+      "detail": "liq $471",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 477,
       "ts": "2026-12-16T07:08:51.499994+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 278,
-      "ts": "2026-12-09T05:11:48.434736+00:00",
-      "kind": "scan_kill",
-      "mint": "Brxsmf3bDtuxntpezdXmKfRA8rmjr9SD9BBrgH3hpump",
-      "name": "IGGY",
-      "agent": "scanner",
-      "title": "IGGY",
-      "detail": "liq $7",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T08:10:59.220554+00:00"
+  "updated_at": "2026-12-16T08:13:31.548693+00:00"
 }
