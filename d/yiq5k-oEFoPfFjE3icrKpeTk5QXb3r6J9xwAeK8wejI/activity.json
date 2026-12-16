@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 486,
+      "ts": "2026-12-16T16:10:30.948093+00:00",
+      "kind": "scan_kill",
+      "mint": "9wYFEa4zrXjgo6T4o7B8rumEC6td1U7FNdMgX7nWpump",
+      "name": "Titanium Inu",
+      "agent": "scanner",
+      "title": "Titanium Inu",
+      "detail": "top 10 hold 48%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 485,
       "ts": "2026-12-16T16:05:45.559131+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 286,
-      "ts": "2026-12-09T13:13:58.481773+00:00",
-      "kind": "scan_kill",
-      "mint": "7k5kSVmMKdqaG81cCrALaxqNsyPsPsyCiJWSCchHpump",
-      "name": "ULTRAPAID",
-      "agent": "scanner",
-      "title": "ULTRAPAID",
-      "detail": "liq $6",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T16:09:53.167530+00:00"
+  "updated_at": "2026-12-16T16:10:56.064600+00:00"
 }

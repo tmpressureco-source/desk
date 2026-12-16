@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "9wYFEa4zrXjgo6T4o7B8rumEC6td1U7FNdMgX7nWpump",
+    "name": "Titanium Inu",
+    "symbol": "TI",
+    "pool": "6JP6j8RAnqXEMzBkbudbQ68uHEaStE5kfaJoVKjK3vY7",
+    "chain": "solana",
+    "creator": "ApACCAcK3t5B797oEKQmJKBpi7frKfCebrEynWKvYPxG",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-16T16:10:16.421132+00:00",
+    "first_seen_at": "2026-12-16T16:10:16.421215+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-16T16:10:30.624362+00:00",
+      "price_usd": 1.496e-05,
+      "volume_m5": 5429.57
+    }
+  ],
+  "link": "https://fomo.family/coin?address=9wYFEa4zrXjgo6T4o7B8rumEC6td1U7FNdMgX7nWpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 465,
+    "mint": "9wYFEa4zrXjgo6T4o7B8rumEC6td1U7FNdMgX7nWpump",
+    "ts": "2026-12-16T16:10:30.947592+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 48.25532729220872,
+    "h1_change_pct": 892.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 48%"
+  },
+  "updated_at": "2026-12-16T16:10:56.067219+00:00"
+}
