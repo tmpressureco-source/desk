@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "POPCAT",
+    "symbol": "POPCAT",
+    "pool": "EQdbaGKgoTYcgkmzLPt4J5reJ8j6aNJrSgRNJ5Nug9iY",
     "chain": "solana",
     "creator": "BrCF7vfaohFiW7oHc8WvqczJQGjDaYF52JudkTDL9H9C",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-16T06:14:30.311941+00:00",
     "first_seen_at": "2026-12-16T06:14:30.312065+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T06:14:51.960477+00:00",
+      "price_usd": 1.976e-05,
+      "volume_m5": 10547.28
+    }
+  ],
   "link": "https://fomo.family/coin?address=GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T06:14:46.176754+00:00"
+  "scan": {
+    "id": 455,
+    "mint": "GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump",
+    "ts": "2026-12-16T06:14:52.656861+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 48.49477859068093,
+    "h1_change_pct": 875.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 48%"
+  },
+  "updated_at": "2026-12-16T07:08:47.349972+00:00"
 }
