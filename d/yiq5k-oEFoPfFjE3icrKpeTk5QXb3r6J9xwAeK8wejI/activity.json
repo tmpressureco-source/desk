@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 474,
+      "ts": "2026-12-16T02:07:10.140020+00:00",
+      "kind": "scan_kill",
+      "mint": "HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump",
+      "name": "calloto.fun",
+      "agent": "scanner",
+      "title": "calloto.fun",
+      "detail": "liq $1.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 473,
       "ts": "2026-12-16T01:16:18.130461+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 274,
-      "ts": "2026-12-09T01:13:07.882025+00:00",
-      "kind": "scan_kill",
-      "mint": "5KfV6eZ7AkCfyVWThh6PZPkeYjJg9cxMBJugnTKAcUyQ",
-      "name": "Cepsey",
-      "agent": "scanner",
-      "title": "Cepsey",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T02:07:05.729052+00:00"
+  "updated_at": "2026-12-16T02:08:09.407099+00:00"
 }
