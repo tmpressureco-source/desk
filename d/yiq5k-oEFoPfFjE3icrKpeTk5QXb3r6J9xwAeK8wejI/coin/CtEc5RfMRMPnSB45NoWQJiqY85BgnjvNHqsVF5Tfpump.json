@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CtEc5RfMRMPnSB45NoWQJiqY85BgnjvNHqsVF5Tfpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Ratoshi",
+    "symbol": "$RAT",
+    "pool": "5EHpxRPT1SabP88SXebc6btzhGHtTiJMH2kAnWBMYu8m",
     "chain": "solana",
     "creator": "5psvnaHq82EsoT5ktoKq8zrr18A4LZuFfN2xDLFf5eA5",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-16T16:11:52.275748+00:00",
     "first_seen_at": "2026-12-16T16:11:52.275833+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T16:12:31.601507+00:00",
+      "price_usd": 5.956e-08,
+      "volume_m5": 239.68
+    }
+  ],
   "link": "https://fomo.family/coin?address=CtEc5RfMRMPnSB45NoWQJiqY85BgnjvNHqsVF5Tfpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T16:11:59.423895+00:00"
+  "scan": {
+    "id": 467,
+    "mint": "CtEc5RfMRMPnSB45NoWQJiqY85BgnjvNHqsVF5Tfpump",
+    "ts": "2026-12-16T16:12:32.132620+00:00",
+    "liquidity_usd": 19.09,
+    "top10_pct": 79.89422167116955,
+    "h1_change_pct": 105.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $19"
+  },
+  "updated_at": "2026-12-16T16:13:02.635620+00:00"
 }
