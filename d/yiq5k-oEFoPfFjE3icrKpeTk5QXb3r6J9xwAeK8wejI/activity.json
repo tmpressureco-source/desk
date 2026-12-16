@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 473,
+      "ts": "2026-12-16T01:16:18.130461+00:00",
+      "kind": "scan_kill",
+      "mint": "7iVhVQBodNukTxbxBoe4hWpeGW72pKj1bJBqknxQpump",
+      "name": "COGE",
+      "agent": "scanner",
+      "title": "COGE",
+      "detail": "liq $4",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 472,
       "ts": "2026-12-16T00:07:07.575831+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 273,
-      "ts": "2026-12-08T23:12:12.673043+00:00",
-      "kind": "scan_kill",
-      "mint": "4CBQTA2RhpDV1A2mHHH91BG3TfAQ2QwYqTSPaf8Zpump",
-      "name": "MillerVerse",
-      "agent": "scanner",
-      "title": "MillerVerse",
-      "detail": "top 10 hold 86%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T01:16:13.937880+00:00"
+  "updated_at": "2026-12-16T02:07:05.729052+00:00"
 }
