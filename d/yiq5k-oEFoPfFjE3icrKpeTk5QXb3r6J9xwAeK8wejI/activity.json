@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 472,
+      "ts": "2026-12-16T00:07:07.575831+00:00",
+      "kind": "scan_kill",
+      "mint": "E6RbmsJ364u4SJibz5P3pAE1xhEgs9xyhit3e1bJpump",
+      "name": "Zach Mcmanus",
+      "agent": "scanner",
+      "title": "Zach Mcmanus",
+      "detail": "liq $30.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 471,
       "ts": "2026-12-15T23:06:11.700881+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 272,
-      "ts": "2026-12-08T21:12:15.249949+00:00",
-      "kind": "scan_kill",
-      "mint": "3y9c51SDmcwpCR2B1AWyKvSMfBpj4UT49BJBaxE6pump",
-      "name": "purple Santa",
-      "agent": "scanner",
-      "title": "purple Santa",
-      "detail": "top 10 hold 99%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T00:06:04.864982+00:00"
+  "updated_at": "2026-12-16T00:07:07.883054+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "E6RbmsJ364u4SJibz5P3pAE1xhEgs9xyhit3e1bJpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Zach Mcmanus",
+    "symbol": "Zach",
+    "pool": "5aktij9VaPmMWWSX5g6MX29DGpnHPi2dEsxFfGXkGmVa",
     "chain": "solana",
     "creator": "Fyod7DTnRkNALxUDJAdMpKDxHs2CU32bRqv2GRNnRUWE",
     "creator_balance_at_migration": 79.32397415609604,
     "migrated_at": "2026-12-16T00:06:01.171780+00:00",
     "first_seen_at": "2026-12-16T00:06:01.171987+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T00:07:06.875485+00:00",
+      "price_usd": 0.0002549,
+      "volume_m5": 49253.02
+    }
+  ],
   "link": "https://fomo.family/coin?address=E6RbmsJ364u4SJibz5P3pAE1xhEgs9xyhit3e1bJpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T00:06:04.868533+00:00"
+  "scan": {
+    "id": 451,
+    "mint": "E6RbmsJ364u4SJibz5P3pAE1xhEgs9xyhit3e1bJpump",
+    "ts": "2026-12-16T00:07:07.575224+00:00",
+    "liquidity_usd": 30543.76,
+    "top10_pct": 91.20537344945366,
+    "h1_change_pct": 236.0,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $30.5K"
+  },
+  "updated_at": "2026-12-16T00:07:07.885673+00:00"
 }
