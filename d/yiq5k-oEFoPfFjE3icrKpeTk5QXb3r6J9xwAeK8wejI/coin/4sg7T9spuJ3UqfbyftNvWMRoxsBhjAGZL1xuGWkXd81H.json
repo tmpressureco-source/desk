@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4sg7T9spuJ3UqfbyftNvWMRoxsBhjAGZL1xuGWkXd81H",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Frosty Mushroom",
+    "symbol": "FROSTYMU",
+    "pool": "FsUZdNvY7nktTEZuSpR7oqsCyea4sdAgE3jwwsPsXY6a",
     "chain": "solana",
     "creator": "7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-16T09:09:11.177972+00:00",
     "first_seen_at": "2026-12-16T09:09:11.178178+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T09:09:17.232174+00:00",
+      "price_usd": 6.195e-08,
+      "volume_m5": 294.06
+    }
+  ],
   "link": "https://fomo.family/coin?address=4sg7T9spuJ3UqfbyftNvWMRoxsBhjAGZL1xuGWkXd81H&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T09:09:14.294266+00:00"
+  "scan": {
+    "id": 458,
+    "mint": "4sg7T9spuJ3UqfbyftNvWMRoxsBhjAGZL1xuGWkXd81H",
+    "ts": "2026-12-16T09:09:17.545510+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.63475819617115,
+    "h1_change_pct": -96.03,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-16T09:10:17.171783+00:00"
 }
