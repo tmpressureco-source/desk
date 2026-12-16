@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 492,
+      "ts": "2026-12-16T18:16:02.479370+00:00",
+      "kind": "scan_kill",
+      "mint": "C6Ug4w9HqidhNBRZR7BjRxLjcTqigS5MAkVXNHEcpump",
+      "name": "Support Walter White",
+      "agent": "scanner",
+      "title": "Support Walter White",
+      "detail": "liq $3.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 491,
       "ts": "2026-12-16T17:14:12.323963+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 292,
-      "ts": "2026-12-09T16:12:15.347805+00:00",
-      "kind": "scan_kill",
-      "mint": "6FqJJjigycr31s51ohFhkjYxeWUXWWTErS77SYkHpump",
-      "name": "JUMP COIN",
-      "agent": "scanner",
-      "title": "JUMP COIN",
-      "detail": "liq $10",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T18:15:12.029530+00:00"
+  "updated_at": "2026-12-16T18:16:14.691491+00:00"
 }
