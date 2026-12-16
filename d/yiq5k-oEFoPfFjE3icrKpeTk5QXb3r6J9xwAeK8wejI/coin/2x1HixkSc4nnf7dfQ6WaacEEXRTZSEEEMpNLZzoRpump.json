@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2x1HixkSc4nnf7dfQ6WaacEEXRTZSEEEMpNLZzoRpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "LILITH 6.66",
+    "symbol": "666",
+    "pool": "gQ9aTVLsuEhX9bmxPQi8HEgpGCenxDXDtPH5QmNaSdE",
     "chain": "solana",
     "creator": "GKnCn6o3eebNMrSnwT8Qxh5jngBaViBemwVcv1tY9vvM",
     "creator_balance_at_migration": 49.7687242292949,
     "migrated_at": "2026-12-16T14:15:36.330603+00:00",
     "first_seen_at": "2026-12-16T14:15:36.330721+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T14:16:19.708796+00:00",
+      "price_usd": 2.625e-07,
+      "volume_m5": 20.04
+    }
+  ],
   "link": "https://fomo.family/coin?address=2x1HixkSc4nnf7dfQ6WaacEEXRTZSEEEMpNLZzoRpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T14:16:07.393276+00:00"
+  "scan": {
+    "id": 462,
+    "mint": "2x1HixkSc4nnf7dfQ6WaacEEXRTZSEEEMpNLZzoRpump",
+    "ts": "2026-12-16T14:16:20.230556+00:00",
+    "liquidity_usd": 84.32,
+    "top10_pct": 91.7861938050736,
+    "h1_change_pct": 64.46,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $84"
+  },
+  "updated_at": "2026-12-16T14:17:10.336664+00:00"
 }
