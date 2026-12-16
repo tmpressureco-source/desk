@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 487,
+      "ts": "2026-12-16T16:11:31.517306+00:00",
+      "kind": "scan_kill",
+      "mint": "3TbscGW1787w1L1xCudr2DELLgwXhoHhHbW38Md9pump",
+      "name": "Doomed Yeti",
+      "agent": "scanner",
+      "title": "Doomed Yeti",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 486,
       "ts": "2026-12-16T16:10:30.948093+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 287,
-      "ts": "2026-12-09T13:13:58.831176+00:00",
-      "kind": "scan_kill",
-      "mint": "GpouGgSg9oFxHaGbFVRngKRGTypiigRX5DBfTtTupump",
-      "name": "BLACK HOLE",
-      "agent": "scanner",
-      "title": "BLACK HOLE",
-      "detail": "top 10 hold 98%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-16T16:10:56.064600+00:00"
+  "updated_at": "2026-12-16T16:11:59.421380+00:00"
 }

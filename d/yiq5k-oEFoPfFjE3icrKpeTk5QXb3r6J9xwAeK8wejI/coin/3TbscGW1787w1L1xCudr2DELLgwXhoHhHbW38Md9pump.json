@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3TbscGW1787w1L1xCudr2DELLgwXhoHhHbW38Md9pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Doomed Yeti",
+    "symbol": "DOOYET",
+    "pool": "5VrFNTRDxq6qmBoKKjPi5ZP4CQB9Zgiz3VvNTqzEirbi",
     "chain": "solana",
     "creator": "6N9aKVWWpoaSus4KfkGw6nrLShMAamuapfpQCD51PsFy",
     "creator_balance_at_migration": 3.586580661615,
     "migrated_at": "2026-12-16T16:10:46.031269+00:00",
     "first_seen_at": "2026-12-16T16:10:46.031355+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-16T16:11:31.036604+00:00",
+      "price_usd": 1.266e-09,
+      "volume_m5": 55.69
+    }
+  ],
   "link": "https://fomo.family/coin?address=3TbscGW1787w1L1xCudr2DELLgwXhoHhHbW38Md9pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-16T16:10:56.067004+00:00"
+  "scan": {
+    "id": 466,
+    "mint": "3TbscGW1787w1L1xCudr2DELLgwXhoHhHbW38Md9pump",
+    "ts": "2026-12-16T16:11:31.516819+00:00",
+    "liquidity_usd": 2.21,
+    "top10_pct": 56.36500219626235,
+    "h1_change_pct": -91.97,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-16T16:11:59.424173+00:00"
 }
