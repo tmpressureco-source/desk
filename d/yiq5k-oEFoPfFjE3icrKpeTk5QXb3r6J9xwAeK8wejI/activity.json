@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 495,
+      "ts": "2026-12-17T00:11:57.037838+00:00",
+      "kind": "scan_kill",
+      "mint": "6Qw4J5tjJrYDexPeNQNJAfLvais4oYQMERsTVzJkt723",
+      "name": "Tiny Frog",
+      "agent": "scanner",
+      "title": "Tiny Frog",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 494,
       "ts": "2026-12-16T21:09:11.137317+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 295,
-      "ts": "2026-12-09T21:13:05.625951+00:00",
-      "kind": "scan_kill",
-      "mint": "2AduecBUvtdRam34AdLskgUyf1VCSFfWYpcX4BL9pump",
-      "name": "Sonic 4: Speed Rush",
-      "agent": "scanner",
-      "title": "Sonic 4: Speed Rush",
-      "detail": "top 10 hold 83%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T00:11:53.415560+00:00"
+  "updated_at": "2026-12-17T00:12:56.309456+00:00"
 }
