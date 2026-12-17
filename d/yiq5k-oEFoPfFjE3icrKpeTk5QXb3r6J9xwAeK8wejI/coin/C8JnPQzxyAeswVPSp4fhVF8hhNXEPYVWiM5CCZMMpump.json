@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Reflex",
+    "symbol": "REFLEX",
+    "pool": "9UTNenC4NFbKGcmzEZS9rqYKLJLZVTTFxXJYYobN4cGF",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-17T21:05:55.473785+00:00",
     "first_seen_at": "2026-12-17T21:05:55.473864+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T21:07:48.716799+00:00",
+      "price_usd": 1.84e-05,
+      "volume_m5": 10651.72
+    }
+  ],
   "link": "https://fomo.family/coin?address=C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T21:07:46.094513+00:00"
+  "scan": {
+    "id": 505,
+    "mint": "C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump",
+    "ts": "2026-12-17T21:07:49.117375+00:00",
+    "liquidity_usd": 7686.78,
+    "top10_pct": 25.69334762405683,
+    "h1_change_pct": -23.62,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $7.7K"
+  },
+  "updated_at": "2026-12-17T21:08:48.639252+00:00"
 }
