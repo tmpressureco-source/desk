@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "F9XA91s2cA5T9nS1KmUWjGiGTA5eQBG6YKediNtQpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TURS-DAY",
+    "symbol": "TUR",
+    "pool": "B4qgBHotuofVniha7LbbvpxhSP5usprML5MmSJZdaSUj",
     "chain": "solana",
     "creator": "Aq9jk6L7mD285yue3o9QYdzKaTvktezFuL9Q8XuSCU2y",
     "creator_balance_at_migration": 22.6988057389339,
     "migrated_at": "2026-12-17T16:16:17.402988+00:00",
     "first_seen_at": "2026-12-17T16:16:17.403022+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T16:17:57.794192+00:00",
+      "price_usd": 5.294e-10,
+      "volume_m5": 50.54
+    }
+  ],
   "link": "https://fomo.family/coin?address=F9XA91s2cA5T9nS1KmUWjGiGTA5eQBG6YKediNtQpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T16:17:54.934808+00:00"
+  "scan": {
+    "id": 498,
+    "mint": "F9XA91s2cA5T9nS1KmUWjGiGTA5eQBG6YKediNtQpump",
+    "ts": "2026-12-17T16:17:58.419942+00:00",
+    "liquidity_usd": 1.69,
+    "top10_pct": 28.2817670157382,
+    "h1_change_pct": -97.73,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-17T16:18:57.724158+00:00"
 }

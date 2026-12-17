@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 520,
+      "ts": "2026-12-17T16:17:58.420429+00:00",
+      "kind": "scan_kill",
+      "mint": "F9XA91s2cA5T9nS1KmUWjGiGTA5eQBG6YKediNtQpump",
+      "name": "TURS-DAY",
+      "agent": "scanner",
+      "title": "TURS-DAY",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 519,
       "ts": "2026-12-17T16:14:12.882444+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 320,
-      "ts": "2026-12-10T23:08:36.079027+00:00",
-      "kind": "scan_kill",
-      "mint": "Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump",
-      "name": "BITBUX",
-      "agent": "scanner",
-      "title": "BITBUX",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T16:17:54.929659+00:00"
+  "updated_at": "2026-12-17T16:18:57.720739+00:00"
 }
