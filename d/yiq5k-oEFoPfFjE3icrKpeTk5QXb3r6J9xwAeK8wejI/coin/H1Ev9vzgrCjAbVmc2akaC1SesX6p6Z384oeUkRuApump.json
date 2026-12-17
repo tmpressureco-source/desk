@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "H1Ev9vzgrCjAbVmc2akaC1SesX6p6Z384oeUkRuApump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SpaceX - Backpack Securities",
+    "symbol": "SPCX",
+    "pool": "51c8wD8755f3kL92xs7q5L8N5DvJTCYYCqq8sR9psiMj",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-17T16:13:17.852217+00:00",
     "first_seen_at": "2026-12-17T16:13:17.852301+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T16:14:11.862774+00:00",
+      "price_usd": 2.619e-05,
+      "volume_m5": 890.88
+    }
+  ],
   "link": "https://fomo.family/coin?address=H1Ev9vzgrCjAbVmc2akaC1SesX6p6Z384oeUkRuApump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T16:14:08.994782+00:00"
+  "scan": {
+    "id": 496,
+    "mint": "H1Ev9vzgrCjAbVmc2akaC1SesX6p6Z384oeUkRuApump",
+    "ts": "2026-12-17T16:14:12.508021+00:00",
+    "liquidity_usd": 9254.65,
+    "top10_pct": 32.11627444426335,
+    "h1_change_pct": 0.77,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.3K"
+  },
+  "updated_at": "2026-12-17T16:15:11.788479+00:00"
 }

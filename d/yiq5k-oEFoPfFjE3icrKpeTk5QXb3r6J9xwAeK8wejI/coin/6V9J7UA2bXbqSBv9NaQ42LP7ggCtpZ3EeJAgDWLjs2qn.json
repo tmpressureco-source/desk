@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "6V9J7UA2bXbqSBv9NaQ42LP7ggCtpZ3EeJAgDWLjs2qn",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TikTok | Official Team",
+    "symbol": "TikTok US",
+    "pool": "4v3Jh9HJ7VLJFHMF2TmxHJwLLHCojong76WBp1SjTc1e",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-17T16:13:48.468957+00:00",
     "first_seen_at": "2026-12-17T16:13:48.469079+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T16:14:12.508971+00:00",
+      "price_usd": 1.877e-05,
+      "volume_m5": 218.85
+    }
+  ],
   "link": "https://fomo.family/coin?address=6V9J7UA2bXbqSBv9NaQ42LP7ggCtpZ3EeJAgDWLjs2qn&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T16:14:08.994589+00:00"
+  "scan": {
+    "id": 497,
+    "mint": "6V9J7UA2bXbqSBv9NaQ42LP7ggCtpZ3EeJAgDWLjs2qn",
+    "ts": "2026-12-17T16:14:12.881952+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 90.74443682906191,
+    "h1_change_pct": 311.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 91%"
+  },
+  "updated_at": "2026-12-17T16:15:11.788205+00:00"
 }
