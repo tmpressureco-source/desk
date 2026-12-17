@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9bM2fzTM2cWdQG4PXTMPfS5R2suNkyCpw19y5K1Zpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "MARVEL ENTER",
+    "symbol": "MCU",
+    "pool": "AN7aJR1s6wYtz6ZZea8euM1HCiP9o7wZ6p8PLWSzPyZP",
     "chain": "solana",
     "creator": "5qrHEQcEUPpyNGH4V4NAMSkpf4marL5ZCYKvKjsrJk9u",
     "creator_balance_at_migration": 99.65017642163609,
     "migrated_at": "2026-12-17T02:12:52.889249+00:00",
     "first_seen_at": "2026-12-17T02:12:52.889336+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T03:10:13.041008+00:00",
+      "price_usd": 0.0797,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=9bM2fzTM2cWdQG4PXTMPfS5R2suNkyCpw19y5K1Zpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T03:10:09.610344+00:00"
+  "scan": {
+    "id": 479,
+    "mint": "9bM2fzTM2cWdQG4PXTMPfS5R2suNkyCpw19y5K1Zpump",
+    "ts": "2026-12-17T03:10:13.674457+00:00",
+    "liquidity_usd": 555515.93,
+    "top10_pct": 0.3050241478426927,
+    "h1_change_pct": 348050.0,
+    "age_min": 57,
+    "verdict": "kill",
+    "reason": "+348050% in 1h"
+  },
+  "updated_at": "2026-12-17T03:11:12.374220+00:00"
 }
