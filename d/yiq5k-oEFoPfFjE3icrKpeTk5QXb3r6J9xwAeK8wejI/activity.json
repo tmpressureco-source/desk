@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 509,
+      "ts": "2026-12-17T07:15:59.979558+00:00",
+      "kind": "scan_kill",
+      "mint": "BZAWpiFn6BhcKgjWVyTfJ2WxMyKwLVcmN1vxbdHspump",
+      "name": "WikiTV",
+      "agent": "scanner",
+      "title": "WikiTV",
+      "detail": "liq $23",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 508,
+      "ts": "2026-12-17T07:15:59.623524+00:00",
+      "kind": "scan_kill",
+      "mint": "BUHiUtbQ2ESeUo1pDusB9z9xsAWTZZiWKbDqh5Enpump",
+      "name": "Sharia Coin",
+      "agent": "scanner",
+      "title": "Sharia Coin",
+      "detail": "liq $7.8K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 507,
       "ts": "2026-12-17T07:14:56.840565+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 309,
-      "ts": "2026-12-10T16:06:26.941016+00:00",
-      "kind": "scan_kill",
-      "mint": "MyVVPSzFSNsu8qyciBz2GWKvzvWRhNkzbpZkAbFpump",
-      "name": "Suits",
-      "agent": "scanner",
-      "title": "Suits",
-      "detail": "liq $37",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 308,
-      "ts": "2026-12-10T16:04:20.334124+00:00",
-      "kind": "scan_kill",
-      "mint": "EUVe6amNF8WTLLy5mtDa8ShGky7p6mMCFxxf2iV7pump",
-      "name": "The Nestl\u00e9 Heist",
-      "agent": "scanner",
-      "title": "The Nestl\u00e9 Heist",
-      "detail": "top 10 hold 42%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T07:15:56.317918+00:00"
+  "updated_at": "2026-12-17T07:18:08.189275+00:00"
 }

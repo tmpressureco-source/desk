@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BZAWpiFn6BhcKgjWVyTfJ2WxMyKwLVcmN1vxbdHspump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "WikiTV",
+    "symbol": "WIKITV",
+    "pool": "2u6zG517FW8PQo9yCJwzr2WgBa8m93CXW56U2Svfbuaa",
     "chain": "solana",
     "creator": "97K6nsFhBWDKwQf6heDDhDtsCRC4779LPHSFZkc2zqK4",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-17T07:15:11.912373+00:00",
     "first_seen_at": "2026-12-17T07:15:11.912459+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T07:15:59.624046+00:00",
+      "price_usd": 9.037e-09,
+      "volume_m5": 248.92
+    }
+  ],
   "link": "https://fomo.family/coin?address=BZAWpiFn6BhcKgjWVyTfJ2WxMyKwLVcmN1vxbdHspump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T07:15:56.320620+00:00"
+  "scan": {
+    "id": 487,
+    "mint": "BZAWpiFn6BhcKgjWVyTfJ2WxMyKwLVcmN1vxbdHspump",
+    "ts": "2026-12-17T07:15:59.949164+00:00",
+    "liquidity_usd": 22.68,
+    "top10_pct": 25.007469910136553,
+    "h1_change_pct": -96.81,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $23"
+  },
+  "updated_at": "2026-12-17T07:18:08.195293+00:00"
 }
