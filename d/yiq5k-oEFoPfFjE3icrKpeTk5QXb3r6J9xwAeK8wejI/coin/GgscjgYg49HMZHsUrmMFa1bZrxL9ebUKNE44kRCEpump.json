@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GgscjgYg49HMZHsUrmMFa1bZrxL9ebUKNE44kRCEpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "scam",
+    "symbol": "scam",
+    "pool": "Bd1WiDoCxzqCUQtDaWAhA1oXXp5XHGYNPv2fkmsr4KJJ",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-17T20:11:06.586025+00:00",
     "first_seen_at": "2026-12-17T20:11:06.586123+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T21:04:31.019853+00:00",
+      "price_usd": 1.123e-08,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=GgscjgYg49HMZHsUrmMFa1bZrxL9ebUKNE44kRCEpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T21:04:27.037394+00:00"
+  "scan": {
+    "id": 503,
+    "mint": "GgscjgYg49HMZHsUrmMFa1bZrxL9ebUKNE44kRCEpump",
+    "ts": "2026-12-17T21:04:31.579502+00:00",
+    "liquidity_usd": 30.34,
+    "top10_pct": 31.920144719258232,
+    "h1_change_pct": -97.61,
+    "age_min": 53,
+    "verdict": "kill",
+    "reason": "liq $30"
+  },
+  "updated_at": "2026-12-17T21:05:30.373950+00:00"
 }

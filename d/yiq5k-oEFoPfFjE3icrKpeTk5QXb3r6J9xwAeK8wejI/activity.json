@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 526,
+      "ts": "2026-12-17T21:04:31.946188+00:00",
+      "kind": "scan_kill",
+      "mint": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+      "name": "Toycoin",
+      "agent": "scanner",
+      "title": "Toycoin",
+      "detail": "liq $29.4K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 525,
+      "ts": "2026-12-17T21:04:31.580009+00:00",
+      "kind": "scan_kill",
+      "mint": "GgscjgYg49HMZHsUrmMFa1bZrxL9ebUKNE44kRCEpump",
+      "name": "scam",
+      "agent": "scanner",
+      "title": "scam",
+      "detail": "liq $30",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 524,
       "ts": "2026-12-17T19:11:47.444559+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 326,
-      "ts": "2026-12-11T13:12:41.938706+00:00",
-      "kind": "scan_kill",
-      "mint": "4MTVmAycLeMVK6PcbZVJBz91fZFZKUj77oPE8aVspump",
-      "name": "The Prompter",
-      "agent": "scanner",
-      "title": "The Prompter",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 325,
-      "ts": "2026-12-11T11:05:40.017266+00:00",
-      "kind": "scan_kill",
-      "mint": "F92CEk5tNTr7duoHS7g3tKpEuzuW1a1xSY1JhjxGpump",
-      "name": "Punch",
-      "agent": "scanner",
-      "title": "Punch",
-      "detail": "liq $56",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T21:04:27.032034+00:00"
+  "updated_at": "2026-12-17T21:05:30.371045+00:00"
 }
