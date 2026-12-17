@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=EFwxUL8V3z1NNZfs6S3kKP5AuLybKgB8PjYB1Lx3pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T17:18:05.794642+00:00"
+  "scan": {
+    "id": 499,
+    "mint": "EFwxUL8V3z1NNZfs6S3kKP5AuLybKgB8PjYB1Lx3pump",
+    "ts": "2026-12-17T17:18:09.155574+00:00",
+    "liquidity_usd": null,
+    "top10_pct": null,
+    "h1_change_pct": null,
+    "age_min": 60,
+    "verdict": "kill",
+    "reason": "never qualified"
+  },
+  "updated_at": "2026-12-17T18:11:22.899446+00:00"
 }
