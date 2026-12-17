@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 522,
+      "ts": "2026-12-17T19:08:32.741341+00:00",
+      "kind": "scan_kill",
+      "mint": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
+      "name": "Pumpers World",
+      "agent": "scanner",
+      "title": "Pumpers World",
+      "detail": "liq $28.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 521,
       "ts": "2026-12-17T17:18:09.156146+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 322,
-      "ts": "2026-12-11T03:11:30.803917+00:00",
-      "kind": "scan_kill",
-      "mint": "sYRtYaDJJfSG6yZDqipdb3XYPrJZ3k942eXX2xdpump",
-      "name": "NBR",
-      "agent": "scanner",
-      "title": "NBR",
-      "detail": "+478346% in 1h",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T19:08:28.341684+00:00"
+  "updated_at": "2026-12-17T19:09:31.518932+00:00"
 }
