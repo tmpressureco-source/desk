@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 503,
+      "ts": "2026-12-17T05:13:17.879176+00:00",
+      "kind": "scan_kill",
+      "mint": "3hULMZUpb7uo9xbkTht3u8G9zTasfAg4R4SGoaXJpump",
+      "name": "Pablo",
+      "agent": "scanner",
+      "title": "Pablo",
+      "detail": "liq $5.3K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 502,
+      "ts": "2026-12-17T05:13:17.526319+00:00",
+      "kind": "scan_kill",
+      "mint": "EiCVW6q58Joi8VtqTfDeSimgvwVXnXiqz9Acusfypump",
+      "name": "KLEDAI",
+      "agent": "scanner",
+      "title": "KLEDAI",
+      "detail": "liq $5",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 501,
+      "ts": "2026-12-17T05:13:17.176607+00:00",
+      "kind": "scan_kill",
+      "mint": "EUjstYQF1HhtPcKPGo2RUMHeze1BT4x7AU1HRPNpump",
+      "name": "UOX",
+      "agent": "scanner",
+      "title": "UOX",
+      "detail": "+46211% in 1h",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 500,
       "ts": "2026-12-17T03:10:13.674940+00:00",
       "kind": "scan_kill",
@@ -2757,49 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 303,
-      "ts": "2026-12-10T14:07:12.618603+00:00",
-      "kind": "scan_kill",
-      "mint": "BuzPdBKwVomYcpwsz1fHBhHaBn6hshXfmzCX9R5Apump",
-      "name": "Quantus",
-      "agent": "scanner",
-      "title": "Quantus",
-      "detail": "liq $1.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 302,
-      "ts": "2026-12-10T13:10:39.571413+00:00",
-      "kind": "scan_kill",
-      "mint": "5cMuArYMprTU8w7BjMH4zevMngt4KCr5DBh3SknVpump",
-      "name": "ZetaChain",
-      "agent": "scanner",
-      "title": "ZetaChain",
-      "detail": "top 10 hold 51%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 301,
-      "ts": "2026-12-10T13:10:39.166557+00:00",
-      "kind": "scan_kill",
-      "mint": "7Rka5CVTq5X5nV3B1SBB7V5jHo6menjmB6Xfec11pump",
-      "name": "Starknet",
-      "agent": "scanner",
-      "title": "Starknet",
-      "detail": "top 10 hold 91%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T05:13:13.054272+00:00"
+  "updated_at": "2026-12-17T05:14:15.888060+00:00"
 }

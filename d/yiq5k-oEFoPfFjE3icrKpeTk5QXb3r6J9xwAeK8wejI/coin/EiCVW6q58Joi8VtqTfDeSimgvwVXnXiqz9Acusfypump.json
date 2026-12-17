@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EiCVW6q58Joi8VtqTfDeSimgvwVXnXiqz9Acusfypump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "KLEDAI",
+    "symbol": "KLED",
+    "pool": "iNkrZs8r6rsK1rq4hcbu3yMq8rehHMRsS8grswkP6Jo",
     "chain": "solana",
     "creator": "BCyNgSB1njYWrjHubBc56UXqDqzc4ixk8UHPhGbTQ5aQ",
     "creator_balance_at_migration": 3.73455779624575,
     "migrated_at": "2026-12-17T04:14:41.040797+00:00",
     "first_seen_at": "2026-12-17T04:14:41.040880+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T05:13:17.177085+00:00",
+      "price_usd": 1.357e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=EiCVW6q58Joi8VtqTfDeSimgvwVXnXiqz9Acusfypump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T05:13:13.059274+00:00"
+  "scan": {
+    "id": 481,
+    "mint": "EiCVW6q58Joi8VtqTfDeSimgvwVXnXiqz9Acusfypump",
+    "ts": "2026-12-17T05:13:17.525926+00:00",
+    "liquidity_usd": 4.87,
+    "top10_pct": 5.9504619391045,
+    "h1_change_pct": -98.67,
+    "age_min": 58,
+    "verdict": "kill",
+    "reason": "liq $5"
+  },
+  "updated_at": "2026-12-17T05:14:15.890968+00:00"
 }
