@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 524,
+      "ts": "2026-12-17T19:11:47.444559+00:00",
+      "kind": "scan_kill",
+      "mint": "5LrLeG9CmXu7p9VEJ73Crzomoc196CKPwjYg8KYupump",
+      "name": "launchoor mayhem",
+      "agent": "scanner",
+      "title": "launchoor mayhem",
+      "detail": "liq $82",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 523,
       "ts": "2026-12-17T19:09:34.719189+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 324,
-      "ts": "2026-12-11T09:10:06.593796+00:00",
-      "kind": "scan_kill",
-      "mint": "A7abhHGRwXZiGzrG129H6qn3kqofn3ydPbEtYda4pump",
-      "name": "GUCCI BAG",
-      "agent": "scanner",
-      "title": "GUCCI BAG",
-      "detail": "liq $3",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T19:11:43.836997+00:00"
+  "updated_at": "2026-12-17T20:09:39.771644+00:00"
 }
