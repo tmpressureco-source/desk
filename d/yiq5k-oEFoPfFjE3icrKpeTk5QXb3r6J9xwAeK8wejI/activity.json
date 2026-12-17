@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 529,
+      "ts": "2026-12-17T22:05:14.293479+00:00",
+      "kind": "scan_kill",
+      "mint": "3GUkuCAqXjWRKMYmbQUCYhveUX55Xktkmf8HsMBfpump",
+      "name": "Alt Caption",
+      "agent": "scanner",
+      "title": "Alt Caption",
+      "detail": "liq $4.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 528,
       "ts": "2026-12-17T21:08:52.307462+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 329,
-      "ts": "2026-12-11T14:17:22.584054+00:00",
-      "kind": "scan_kill",
-      "mint": "MK6kCZdbpdEAsLUsXqn2G3yDHC4K2gFkE7HQoUgpump",
-      "name": "Feet",
-      "agent": "scanner",
-      "title": "Feet",
-      "detail": "liq $5",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T22:05:10.663797+00:00"
+  "updated_at": "2026-12-17T22:06:13.737304+00:00"
 }
