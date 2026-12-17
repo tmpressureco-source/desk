@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 505,
+      "ts": "2026-12-17T07:11:44.851481+00:00",
+      "kind": "system",
+      "mint": null,
+      "name": null,
+      "agent": "desk",
+      "title": "Ticket check",
+      "detail": "tickets bumped to $47.50 = 23.75% of stack",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 504,
       "ts": "2026-12-17T06:12:35.434560+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 305,
-      "ts": "2026-12-10T15:08:07.177893+00:00",
-      "kind": "scan_kill",
-      "mint": "7gsfvq1mmkeNqXGTAdvjBi7Za338CjbJamUXDYxkpump",
-      "name": "Moon Inu",
-      "agent": "scanner",
-      "title": "Moon Inu",
-      "detail": "liq $12",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T06:13:34.952614+00:00"
+  "updated_at": "2026-12-17T07:11:44.989859+00:00"
 }
