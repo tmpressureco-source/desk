@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 499,
+      "ts": "2026-12-17T02:13:05.750968+00:00",
+      "kind": "scan_kill",
+      "mint": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
+      "name": "The Final Coin",
+      "agent": "scanner",
+      "title": "The Final Coin",
+      "detail": "top 10 hold 26%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 498,
       "ts": "2026-12-17T01:08:39.538951+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 299,
-      "ts": "2026-12-10T11:10:01.295925+00:00",
-      "kind": "scan_kill",
-      "mint": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump",
-      "name": "Tappr",
-      "agent": "scanner",
-      "title": "Tappr",
-      "detail": "liq $17.6K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T02:13:02.584444+00:00"
+  "updated_at": "2026-12-17T02:14:42.532870+00:00"
 }

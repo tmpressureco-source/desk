@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Final Coin",
+    "symbol": "Coin",
+    "pool": "BptSUfN8yQdrgx8YkDpU9Ch5foWEirvqLuj7K9qLkyLX",
     "chain": "solana",
     "creator": "4vzenH2VqvB2fBgGYgTT1nDemEskbkTH2GEhbhFVJgqT",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-17T02:12:49.585454+00:00",
     "first_seen_at": "2026-12-17T02:12:49.585570+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T02:13:05.369566+00:00",
+      "price_usd": 1.752e-05,
+      "volume_m5": 29566.48
+    }
+  ],
   "link": "https://fomo.family/coin?address=4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T02:13:02.587161+00:00"
+  "scan": {
+    "id": 478,
+    "mint": "4uJRtCLRCkW6B4u4yWG1ehdPZWCvqZNsJJQCqWDvpump",
+    "ts": "2026-12-17T02:13:05.750443+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 25.71001275753844,
+    "h1_change_pct": 843.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 26%"
+  },
+  "updated_at": "2026-12-17T02:14:42.538153+00:00"
 }
