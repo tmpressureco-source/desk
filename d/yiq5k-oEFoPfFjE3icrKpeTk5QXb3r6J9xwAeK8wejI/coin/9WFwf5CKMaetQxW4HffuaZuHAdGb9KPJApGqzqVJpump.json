@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9WFwf5CKMaetQxW4HffuaZuHAdGb9KPJApGqzqVJpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "$HAVE A GOOD DAY",
+    "symbol": "$LA BEAST",
+    "pool": "KsMQc1NduB29trxmvfcKhLz1JBjFjhGEqa9J4soM5b2",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "9LcHnEwchfSqP6u7sPS2nedANu4cbRxqzxjTH3ewiYG",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-17T01:08:36.215754+00:00",
     "first_seen_at": "2026-12-17T01:08:36.215922+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T01:08:38.834369+00:00",
+      "price_usd": 3.793e-09,
+      "volume_m5": 227.35
+    }
+  ],
   "link": "https://fomo.family/coin?address=9WFwf5CKMaetQxW4HffuaZuHAdGb9KPJApGqzqVJpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T01:08:36.238101+00:00"
+  "scan": {
+    "id": 477,
+    "mint": "9WFwf5CKMaetQxW4HffuaZuHAdGb9KPJApGqzqVJpump",
+    "ts": "2026-12-17T01:08:39.538428+00:00",
+    "liquidity_usd": 7.15,
+    "top10_pct": 48.745515287911296,
+    "h1_change_pct": -92.68,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $7"
+  },
+  "updated_at": "2026-12-17T02:10:57.074242+00:00"
 }

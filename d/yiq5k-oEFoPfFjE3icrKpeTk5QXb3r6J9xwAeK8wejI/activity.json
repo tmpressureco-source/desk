@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 498,
+      "ts": "2026-12-17T01:08:39.538951+00:00",
+      "kind": "scan_kill",
+      "mint": "9WFwf5CKMaetQxW4HffuaZuHAdGb9KPJApGqzqVJpump",
+      "name": "$HAVE A GOOD DAY",
+      "agent": "scanner",
+      "title": "$HAVE A GOOD DAY",
+      "detail": "liq $7",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 497,
       "ts": "2026-12-17T00:13:00.281982+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 298,
-      "ts": "2026-12-10T09:08:43.886571+00:00",
-      "kind": "scan_kill",
-      "mint": "8afa87B7u4QaL2JonAoGHNNe8RB28QMkEd92F3kwpump",
-      "name": "TwoStrangers",
-      "agent": "scanner",
-      "title": "TwoStrangers",
-      "detail": "liq $9.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T01:08:36.233547+00:00"
+  "updated_at": "2026-12-17T02:10:57.069456+00:00"
 }
