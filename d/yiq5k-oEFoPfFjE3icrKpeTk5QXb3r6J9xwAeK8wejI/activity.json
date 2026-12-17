@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 512,
+      "ts": "2026-12-17T09:11:20.487111+00:00",
+      "kind": "scan_kill",
+      "mint": "2NPauPupvJaXo82CJpNSaVXPK2k5UJhUb9avFPQ9pump",
+      "name": "MoonChacha",
+      "agent": "scanner",
+      "title": "MoonChacha",
+      "detail": "liq $5",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 511,
       "ts": "2026-12-17T08:07:06.081124+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 312,
-      "ts": "2026-12-10T16:08:32.966168+00:00",
-      "kind": "scan_kill",
-      "mint": "DiwDfvqHreQGYFynyTyNijuj7iCF5xAB2M4ufHDQpump",
-      "name": "The Pump Files",
-      "agent": "scanner",
-      "title": "The Pump Files",
-      "detail": "liq $8.3K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T09:11:16.793285+00:00"
+  "updated_at": "2026-12-17T10:08:44.583166+00:00"
 }
