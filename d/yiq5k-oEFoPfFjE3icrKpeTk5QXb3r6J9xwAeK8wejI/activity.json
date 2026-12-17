@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 507,
+      "ts": "2026-12-17T07:14:56.840565+00:00",
+      "kind": "scan_kill",
+      "mint": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+      "name": "swarmed mm",
+      "agent": "scanner",
+      "title": "swarmed mm",
+      "detail": "liq $8.8K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 506,
       "ts": "2026-12-17T07:12:51.315319+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 307,
-      "ts": "2026-12-10T16:04:19.952913+00:00",
-      "kind": "scan_kill",
-      "mint": "6L7GGCH8JKF3GnjNVfMqaMM8HgsJQqMTwmU6kF8spump",
-      "name": "BIBI",
-      "agent": "scanner",
-      "title": "BIBI",
-      "detail": "liq $3.8K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T07:14:53.598060+00:00"
+  "updated_at": "2026-12-17T07:15:56.317918+00:00"
 }
