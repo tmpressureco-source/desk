@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "5wpqGMJechKxnLmgJKwLBHkj9kSabLrk1Ysxe1bppump",
+    "name": "MJ",
+    "symbol": "$HEEHEE$",
+    "pool": "8jSLrDHQS4Sg6ZERKcWWbDB2xWsL9VwbNSpZUhdd59LV",
+    "chain": "solana",
+    "creator": "5cid7JRvzjwU2emcE1hDqLmyJZkFgXh2gtm3xZ3A17EB",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-17T08:06:45.259903+00:00",
+    "first_seen_at": "2026-12-17T08:06:45.260000+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-17T08:07:05.486121+00:00",
+      "price_usd": 2.754e-07,
+      "volume_m5": 60.54
+    }
+  ],
+  "link": "https://fomo.family/coin?address=5wpqGMJechKxnLmgJKwLBHkj9kSabLrk1Ysxe1bppump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 489,
+    "mint": "5wpqGMJechKxnLmgJKwLBHkj9kSabLrk1Ysxe1bppump",
+    "ts": "2026-12-17T08:07:06.080564+00:00",
+    "liquidity_usd": 188.04,
+    "top10_pct": 16.3109761178163,
+    "h1_change_pct": -38.09,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $188"
+  },
+  "updated_at": "2026-12-17T08:08:41.670851+00:00"
+}
