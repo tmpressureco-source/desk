@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "FPRVbj5VqZts7pzYg1wWg11wjqq6RsMrCE3oSGr9pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ANCHOR",
+    "symbol": "ANCHR",
+    "pool": "9gFvSCXqWJEM1PucpuqrqbzDNpf38cu5a1NSbcfVByk2",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-17T16:07:19.349817+00:00",
     "first_seen_at": "2026-12-17T16:07:19.349936+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T16:10:01.524064+00:00",
+      "price_usd": 2.052e-08,
+      "volume_m5": 250.32
+    }
+  ],
   "link": "https://fomo.family/coin?address=FPRVbj5VqZts7pzYg1wWg11wjqq6RsMrCE3oSGr9pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T16:09:57.854578+00:00"
+  "scan": {
+    "id": 495,
+    "mint": "FPRVbj5VqZts7pzYg1wWg11wjqq6RsMrCE3oSGr9pump",
+    "ts": "2026-12-17T16:10:02.006985+00:00",
+    "liquidity_usd": 29.46,
+    "top10_pct": 54.33109951819009,
+    "h1_change_pct": -91.27,
+    "age_min": 2,
+    "verdict": "kill",
+    "reason": "liq $29"
+  },
+  "updated_at": "2026-12-17T16:11:00.539576+00:00"
 }

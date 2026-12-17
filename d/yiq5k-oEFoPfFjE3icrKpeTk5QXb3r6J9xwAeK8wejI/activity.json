@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 517,
+      "ts": "2026-12-17T16:10:02.007506+00:00",
+      "kind": "scan_kill",
+      "mint": "FPRVbj5VqZts7pzYg1wWg11wjqq6RsMrCE3oSGr9pump",
+      "name": "ANCHOR",
+      "agent": "scanner",
+      "title": "ANCHOR",
+      "detail": "liq $29",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 516,
       "ts": "2026-12-17T16:06:28.506346+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 317,
-      "ts": "2026-12-10T21:05:54.011093+00:00",
-      "kind": "scan_kill",
-      "mint": "DhBz6TneZ17xaGrvvEX58FV54gkiqJeXF4Q2Qo34pump",
-      "name": "TYSON",
-      "agent": "scanner",
-      "title": "TYSON",
-      "detail": "liq $25",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T16:09:57.852068+00:00"
+  "updated_at": "2026-12-17T16:11:00.536626+00:00"
 }
