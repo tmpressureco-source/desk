@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4xRvsrnr8cbedxFhqytZNLv8bZGye2wtdavVeUUZpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TikTok Billion Fine",
+    "symbol": "TikTok Fined",
+    "pool": "F4LApHqwxyXSzyUdWwY2VBd8PqTag9j7khWXkhh9q6JX",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-17T16:06:11.126259+00:00",
     "first_seen_at": "2026-12-17T16:06:11.126355+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T16:06:27.982652+00:00",
+      "price_usd": 2.111e-05,
+      "volume_m5": 349.36
+    }
+  ],
   "link": "https://fomo.family/coin?address=4xRvsrnr8cbedxFhqytZNLv8bZGye2wtdavVeUUZpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T16:06:25.081615+00:00"
+  "scan": {
+    "id": 494,
+    "mint": "4xRvsrnr8cbedxFhqytZNLv8bZGye2wtdavVeUUZpump",
+    "ts": "2026-12-17T16:06:28.505811+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.68477001469884,
+    "h1_change_pct": 393.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-17T16:08:54.742592+00:00"
 }
