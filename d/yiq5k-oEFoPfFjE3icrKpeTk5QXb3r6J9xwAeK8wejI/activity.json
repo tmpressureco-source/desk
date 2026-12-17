@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 506,
+      "ts": "2026-12-17T07:12:51.315319+00:00",
+      "kind": "scan_kill",
+      "mint": "CAR1nvzvHCoVjdALZGtVLUSXCAKXKsj3udEpnDZBx567",
+      "name": "Frosty Koala",
+      "agent": "scanner",
+      "title": "Frosty Koala",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 505,
       "ts": "2026-12-17T07:11:44.851481+00:00",
       "kind": "system",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 306,
-      "ts": "2026-12-10T15:08:07.526868+00:00",
-      "kind": "scan_kill",
-      "mint": "GaqJVTPHgHFcA83tkaYMJT2hgdLGRzdocUcryi5tpump",
-      "name": "Quantiss",
-      "agent": "scanner",
-      "title": "Quantiss",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T07:12:47.924747+00:00"
+  "updated_at": "2026-12-17T07:13:50.728596+00:00"
 }
