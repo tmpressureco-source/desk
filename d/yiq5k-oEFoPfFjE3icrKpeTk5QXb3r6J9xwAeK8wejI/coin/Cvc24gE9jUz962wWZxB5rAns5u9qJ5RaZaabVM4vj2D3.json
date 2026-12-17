@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Cvc24gE9jUz962wWZxB5rAns5u9qJ5RaZaabVM4vj2D3",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Grokmas",
+    "symbol": "Grokmas",
+    "pool": "FjpMRSpANkA6g1RjUNbPLVkKrfQoGkeLA2zihUWW1b6c",
     "chain": "solana",
     "creator": "C7cN9vcGM8r3G19xzBk9ieytxUNGWxNATf3zZpH62a82",
     "creator_balance_at_migration": 26.4180072572593,
     "migrated_at": "2026-12-17T07:16:01.351264+00:00",
     "first_seen_at": "2026-12-17T07:16:01.351350+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T07:18:12.405519+00:00",
+      "price_usd": 3.494e-05,
+      "volume_m5": 2250.95
+    }
+  ],
   "link": "https://fomo.family/coin?address=Cvc24gE9jUz962wWZxB5rAns5u9qJ5RaZaabVM4vj2D3&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T07:18:08.194816+00:00"
+  "scan": {
+    "id": 488,
+    "mint": "Cvc24gE9jUz962wWZxB5rAns5u9qJ5RaZaabVM4vj2D3",
+    "ts": "2026-12-17T07:18:13.021676+00:00",
+    "liquidity_usd": 10747.05,
+    "top10_pct": 75.98901181291839,
+    "h1_change_pct": 50.4,
+    "age_min": 2,
+    "verdict": "kill",
+    "reason": "liq $10.7K"
+  },
+  "updated_at": "2026-12-17T07:19:10.818979+00:00"
 }

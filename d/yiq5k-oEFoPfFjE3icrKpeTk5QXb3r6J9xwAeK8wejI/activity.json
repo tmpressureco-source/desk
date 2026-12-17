@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 510,
+      "ts": "2026-12-17T07:18:13.022199+00:00",
+      "kind": "scan_kill",
+      "mint": "Cvc24gE9jUz962wWZxB5rAns5u9qJ5RaZaabVM4vj2D3",
+      "name": "Grokmas",
+      "agent": "scanner",
+      "title": "Grokmas",
+      "detail": "liq $10.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 509,
       "ts": "2026-12-17T07:15:59.979558+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 310,
-      "ts": "2026-12-10T16:06:27.605241+00:00",
-      "kind": "scan_kill",
-      "mint": "76FHeTXvRYug17u7dy71FuoitUX5vnKSwFLvLb4dpump",
-      "name": "Haaland Hair",
-      "agent": "scanner",
-      "title": "Haaland Hair",
-      "detail": "liq $48",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T07:18:08.189275+00:00"
+  "updated_at": "2026-12-17T07:19:10.816538+00:00"
 }
