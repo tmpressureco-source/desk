@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "67oEFUzh2fvuhKGRZSVfbw6TmY2o8PKNnL2WB454tjr3",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Royal Dec",
+    "symbol": "ROYALDEC",
+    "pool": "4WWVD4Fqod8NvN4eNysifg8iXdKKyhoeHuE7Nv9oYhVX",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-17T06:12:32.398757+00:00",
     "first_seen_at": "2026-12-17T06:12:32.399451+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-17T06:12:35.012432+00:00",
+      "price_usd": 2.512e-09,
+      "volume_m5": 61.06
+    }
+  ],
   "link": "https://fomo.family/coin?address=67oEFUzh2fvuhKGRZSVfbw6TmY2o8PKNnL2WB454tjr3&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-17T06:12:32.414916+00:00"
+  "scan": {
+    "id": 483,
+    "mint": "67oEFUzh2fvuhKGRZSVfbw6TmY2o8PKNnL2WB454tjr3",
+    "ts": "2026-12-17T06:12:35.434042+00:00",
+    "liquidity_usd": 3.99,
+    "top10_pct": 40.9799409732822,
+    "h1_change_pct": -92.26,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $4"
+  },
+  "updated_at": "2026-12-17T06:13:34.955178+00:00"
 }

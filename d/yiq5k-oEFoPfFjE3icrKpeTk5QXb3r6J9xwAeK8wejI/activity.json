@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 504,
+      "ts": "2026-12-17T06:12:35.434560+00:00",
+      "kind": "scan_kill",
+      "mint": "67oEFUzh2fvuhKGRZSVfbw6TmY2o8PKNnL2WB454tjr3",
+      "name": "Royal Dec",
+      "agent": "scanner",
+      "title": "Royal Dec",
+      "detail": "liq $4",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 503,
       "ts": "2026-12-17T05:13:17.879176+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 304,
-      "ts": "2026-12-10T15:08:06.781045+00:00",
-      "kind": "scan_kill",
-      "mint": "ugE1TuXmQt423ixquMdfCNFQDBHSjrH4AVyjv1Xpump",
-      "name": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
-      "agent": "scanner",
-      "title": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
-      "detail": "liq $2.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T06:12:32.408129+00:00"
+  "updated_at": "2026-12-17T06:13:34.952614+00:00"
 }
