@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 497,
+      "ts": "2026-12-17T00:13:00.281982+00:00",
+      "kind": "scan_kill",
+      "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
+      "name": "AgenTWO",
+      "agent": "scanner",
+      "title": "AgenTWO",
+      "detail": "liq $30.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 496,
+      "ts": "2026-12-17T00:12:59.952135+00:00",
+      "kind": "scan_kill",
+      "mint": "EbY1d8nCcccbeKmwmjDGka9U34iFz9cM1NvhLeNnpump",
+      "name": "Return To Memes",
+      "agent": "scanner",
+      "title": "Return To Memes",
+      "detail": "liq $6.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 495,
       "ts": "2026-12-17T00:11:57.037838+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 297,
-      "ts": "2026-12-10T09:07:17.477994+00:00",
-      "kind": "scan_kill",
-      "mint": "dzs7u3RWCYPg9d5qM9CaJsKso5c4nkKaT95P6Hspump",
-      "name": "UNITED GOLD RESERVE",
-      "agent": "scanner",
-      "title": "UNITED GOLD RESERVE",
-      "detail": "+2724710% in 1h",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 296,
-      "ts": "2026-12-10T00:09:13.668619+00:00",
-      "kind": "scan_kill",
-      "mint": "AvHtgqPwb5fpWxvR7PRqRKhtqs4vVzjsha3dpt3ppump",
-      "name": "FIGHT",
-      "agent": "scanner",
-      "title": "FIGHT",
-      "detail": "liq $10.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-17T00:12:56.309456+00:00"
+  "updated_at": "2026-12-17T00:13:59.210157+00:00"
 }

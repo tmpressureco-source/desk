@@ -6,8 +6,8 @@
     "pool": "4fuUiYxTQ6QCrdSq9ouBYcTM7bqSwYTSyLueGZLTy4T4",
     "chain": "solana",
     "creator": "2wmVCSfPxGPjrnMMn7rchp4uaeoTqN39mXFC2zhPdri9",
-    "creator_balance_at_migration": 1.23074037322727e-07,
-    "migrated_at": "2026-12-02T21:08:51.402671+00:00",
+    "creator_balance_at_migration": 1.2522798950104964e-07,
+    "migrated_at": "2026-12-17T00:13:54.115542+00:00",
     "first_seen_at": "2026-12-02T21:08:51.402837+00:00"
   },
   "prices": [
@@ -35,5 +35,5 @@
     "verdict": "kill",
     "reason": "never qualified"
   },
-  "updated_at": "2026-12-17T00:12:56.379681+00:00"
+  "updated_at": "2026-12-17T00:13:59.297890+00:00"
 }
