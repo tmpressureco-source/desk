@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 545,
+      "ts": "2026-12-18T06:45:18.430355+00:00",
+      "kind": "scan_kill",
+      "mint": "4mADLLQjU1y2ziGrtRVeLJwPDFr4ezPkXEHuoQ4Npump",
+      "name": "dog wif cap",
+      "agent": "scanner",
+      "title": "dog wif cap",
+      "detail": "liq $122",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 544,
       "ts": "2026-12-18T06:42:10.430436+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 345,
-      "ts": "2026-12-11T20:18:26.283433+00:00",
-      "kind": "scan_kill",
-      "mint": "Cz3gzhTU6WCzTQ1vwKwzMH1EFW38ZEcocpTBvna3pump",
-      "name": "Pew Pew Pew",
-      "agent": "scanner",
-      "title": "Pew Pew Pew",
-      "detail": "liq $5",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T06:45:15.409981+00:00"
+  "updated_at": "2026-12-18T06:46:17.869181+00:00"
 }
