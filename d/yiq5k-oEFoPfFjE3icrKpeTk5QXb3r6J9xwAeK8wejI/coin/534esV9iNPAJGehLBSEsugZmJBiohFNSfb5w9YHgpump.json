@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "534esV9iNPAJGehLBSEsugZmJBiohFNSfb5w9YHgpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Tiger",
+    "symbol": "First",
+    "pool": "84okTApUMqW25PBUaMYUS8L8kiPKx9ChyVGDRbF9amTA",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T07:34:55.155060+00:00",
     "first_seen_at": "2026-12-18T07:34:55.155085+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T07:35:58.192198+00:00",
+      "price_usd": 4.074e-09,
+      "volume_m5": 623.37
+    }
+  ],
   "link": "https://fomo.family/coin?address=534esV9iNPAJGehLBSEsugZmJBiohFNSfb5w9YHgpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T07:35:55.169501+00:00"
+  "scan": {
+    "id": 535,
+    "mint": "534esV9iNPAJGehLBSEsugZmJBiohFNSfb5w9YHgpump",
+    "ts": "2026-12-18T07:35:58.673686+00:00",
+    "liquidity_usd": 13.08,
+    "top10_pct": 17.64281711358535,
+    "h1_change_pct": -98.36,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $13"
+  },
+  "updated_at": "2026-12-18T07:36:57.577927+00:00"
 }

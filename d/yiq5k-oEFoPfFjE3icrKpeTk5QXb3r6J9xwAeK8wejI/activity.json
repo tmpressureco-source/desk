@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 557,
+      "ts": "2026-12-18T07:35:58.674131+00:00",
+      "kind": "scan_kill",
+      "mint": "534esV9iNPAJGehLBSEsugZmJBiohFNSfb5w9YHgpump",
+      "name": "Tiger",
+      "agent": "scanner",
+      "title": "Tiger",
+      "detail": "liq $13",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 556,
       "ts": "2026-12-18T07:29:15.492768+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 357,
-      "ts": "2026-12-12T05:04:34.585916+00:00",
-      "kind": "scan_kill",
-      "mint": "FqKwKdTUn613LxopWB286vfdz2XrhQCvEnDATNKPpump",
-      "name": "ASTRA",
-      "agent": "scanner",
-      "title": "ASTRA",
-      "detail": "liq $3.3K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:35:55.166953+00:00"
+  "updated_at": "2026-12-18T07:36:57.575105+00:00"
 }
