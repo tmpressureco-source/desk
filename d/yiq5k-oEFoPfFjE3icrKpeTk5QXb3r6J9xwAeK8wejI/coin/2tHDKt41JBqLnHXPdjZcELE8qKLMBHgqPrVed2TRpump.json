@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "PeerSwap",
+    "symbol": "PEERSWAP",
+    "pool": "5fp3Bo9L5wX4mjmZErsWYaXMb959HD3M9PX5BbdQfJQ1",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:15:32.510213+00:00",
     "first_seen_at": "2026-12-18T08:15:32.510280+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:16:34.551042+00:00",
+      "price_usd": 1.92e-05,
+      "volume_m5": 4321.91
+    }
+  ],
   "link": "https://fomo.family/coin?address=2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:16:31.679812+00:00"
+  "scan": {
+    "id": 545,
+    "mint": "2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump",
+    "ts": "2026-12-18T08:16:35.118229+00:00",
+    "liquidity_usd": 7708.83,
+    "top10_pct": 28.206469598727235,
+    "h1_change_pct": -15.64,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $7.7K"
+  },
+  "updated_at": "2026-12-18T08:17:34.480503+00:00"
 }
