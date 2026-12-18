@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 646,
+      "ts": "2026-12-18T13:05:26.806530+00:00",
+      "kind": "scan_kill",
+      "mint": "36HFvXvqFq9Yxy6BudAPiYh3pfuhNNKRQxmfAReepump",
+      "name": "X Money",
+      "agent": "scanner",
+      "title": "X Money",
+      "detail": "liq $9.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 645,
       "ts": "2026-12-18T13:04:24.327921+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 446,
-      "ts": "2026-12-15T08:11:28.258221+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T13:05:23.257967+00:00"
+  "updated_at": "2026-12-18T13:06:28.409001+00:00"
 }

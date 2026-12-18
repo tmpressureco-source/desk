@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "36HFvXvqFq9Yxy6BudAPiYh3pfuhNNKRQxmfAReepump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "X Money",
+    "symbol": "X Money",
+    "pool": "EUNHvJzjwNDzwCCZ2V4LFxk7hEBiAk4NLn4yB6uUibpX",
     "chain": "solana",
     "creator": "7Pa7eFb486D8uLBRuBGHMmpiJmBm8mvsFeVAfGdxa6AW",
     "creator_balance_at_migration": 30.968470802741855,
     "migrated_at": "2026-12-18T13:04:35.728578+00:00",
     "first_seen_at": "2026-12-18T13:04:35.728696+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:05:26.251256+00:00",
+      "price_usd": 2.606e-05,
+      "volume_m5": 696.2
+    }
+  ],
   "link": "https://fomo.family/coin?address=36HFvXvqFq9Yxy6BudAPiYh3pfuhNNKRQxmfAReepump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:05:23.260867+00:00"
+  "scan": {
+    "id": 624,
+    "mint": "36HFvXvqFq9Yxy6BudAPiYh3pfuhNNKRQxmfAReepump",
+    "ts": "2026-12-18T13:05:26.806029+00:00",
+    "liquidity_usd": 9086.38,
+    "top10_pct": 78.0003585560415,
+    "h1_change_pct": 9.31,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.1K"
+  },
+  "updated_at": "2026-12-18T13:06:28.412716+00:00"
 }
