@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 556,
+      "ts": "2026-12-18T07:29:15.492768+00:00",
+      "kind": "scan_kill",
+      "mint": "7vSeNrxL922oube9LYqVAuMB8DNJHski9DioUCPDpump",
+      "name": "100000",
+      "agent": "scanner",
+      "title": "100000",
+      "detail": "top 10 hold 97%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 555,
+      "ts": "2026-12-18T07:29:15.131072+00:00",
+      "kind": "scan_kill",
+      "mint": "6FqGDGPM8xjhmJS7K7RnZiKmrxsjFokw4XQSLdhVZ7kD",
+      "name": "Sunny Hamster",
+      "agent": "scanner",
+      "title": "Sunny Hamster",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 554,
       "ts": "2026-12-18T07:28:14.500890+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 356,
-      "ts": "2026-12-12T05:04:34.231367+00:00",
-      "kind": "scan_kill",
-      "mint": "2GAPvmRmeM24HhVUeMa8NHp2neR8NCJeau7ZuNk6pump",
-      "name": "67%",
-      "agent": "scanner",
-      "title": "67%",
-      "detail": "liq $13",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 355,
-      "ts": "2026-12-12T04:13:07.342267+00:00",
-      "kind": "scan_kill",
-      "mint": "CAtX2Dh3C9KhtYFyWSfxFTbLL2hNuBuVNrtUEehtpump",
-      "name": "The Toad Cat",
-      "agent": "scanner",
-      "title": "The Toad Cat",
-      "detail": "liq $5",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:28:31.915028+00:00"
+  "updated_at": "2026-12-18T07:29:34.758708+00:00"
 }

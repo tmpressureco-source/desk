@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "6FqGDGPM8xjhmJS7K7RnZiKmrxsjFokw4XQSLdhVZ7kD",
+    "name": "Sunny Hamster",
+    "symbol": "SUNNYHAM",
+    "pool": "3RRRqecfRp1UJh2Q8USyK8qkwnTEgJBWupi5yVYMNymD",
+    "chain": "solana",
+    "creator": null,
+    "creator_balance_at_migration": null,
+    "migrated_at": "2026-12-18T07:29:04.000945+00:00",
+    "first_seen_at": "2026-12-18T07:29:04.001051+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T07:29:14.583171+00:00",
+      "price_usd": 1.106e-08,
+      "volume_m5": 556.93
+    }
+  ],
+  "link": "https://fomo.family/coin?address=6FqGDGPM8xjhmJS7K7RnZiKmrxsjFokw4XQSLdhVZ7kD&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 533,
+    "mint": "6FqGDGPM8xjhmJS7K7RnZiKmrxsjFokw4XQSLdhVZ7kD",
+    "ts": "2026-12-18T07:29:15.130645+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.83982499158654,
+    "h1_change_pct": -99.29,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T07:29:34.761706+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "7vSeNrxL922oube9LYqVAuMB8DNJHski9DioUCPDpump",
+    "name": "100000",
+    "symbol": "100001",
+    "pool": "DL3tFzHBgaqGuiMdg1LzrKBD5eCitfyHgMNCZuzMx55f",
+    "chain": "solana",
+    "creator": null,
+    "creator_balance_at_migration": null,
+    "migrated_at": "2026-12-18T07:29:07.404883+00:00",
+    "first_seen_at": "2026-12-18T07:29:07.404991+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T07:29:15.131470+00:00",
+      "price_usd": 6.386e-07,
+      "volume_m5": 237.33
+    }
+  ],
+  "link": "https://fomo.family/coin?address=7vSeNrxL922oube9LYqVAuMB8DNJHski9DioUCPDpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 534,
+    "mint": "7vSeNrxL922oube9LYqVAuMB8DNJHski9DioUCPDpump",
+    "ts": "2026-12-18T07:29:15.492298+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 97.48236587509125,
+    "h1_change_pct": -59.57,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 97%"
+  },
+  "updated_at": "2026-12-18T07:29:34.761473+00:00"
+}
