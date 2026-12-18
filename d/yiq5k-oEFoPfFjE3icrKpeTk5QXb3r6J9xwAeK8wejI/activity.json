@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 534,
+      "ts": "2026-12-18T05:15:19.891773+00:00",
+      "kind": "scan_kill",
+      "mint": "4HvfKRZRfhdDVzCufs6nc5MU2Q3DyJKwhhQpmsn4pump",
+      "name": "Savage Piranha",
+      "agent": "scanner",
+      "title": "Savage Piranha",
+      "detail": "liq $27",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 533,
       "ts": "2026-12-18T04:08:30.426794+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 334,
-      "ts": "2026-12-11T16:08:37.474880+00:00",
-      "kind": "scan_kill",
-      "mint": "DuBqTbgCcpT1PSmc4bvYNbLzVPnVeWCSTTotDwPnpump",
-      "name": "THE DAD",
-      "agent": "scanner",
-      "title": "THE DAD",
-      "detail": "liq $6",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T05:15:16.367733+00:00"
+  "updated_at": "2026-12-18T06:07:28.409587+00:00"
 }

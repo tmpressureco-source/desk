@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4HvfKRZRfhdDVzCufs6nc5MU2Q3DyJKwhhQpmsn4pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Savage Piranha",
+    "symbol": "SAVPIR",
+    "pool": "3CKb5RbPWj73V7Ev31DyNmh2RWLasKqJnF7qPF5t44Jn",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T05:12:02.228044+00:00",
     "first_seen_at": "2026-12-18T05:12:02.228143+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T05:15:19.389431+00:00",
+      "price_usd": 3.119e-08,
+      "volume_m5": 465.32
+    }
+  ],
   "link": "https://fomo.family/coin?address=4HvfKRZRfhdDVzCufs6nc5MU2Q3DyJKwhhQpmsn4pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T05:15:16.370626+00:00"
+  "scan": {
+    "id": 512,
+    "mint": "4HvfKRZRfhdDVzCufs6nc5MU2Q3DyJKwhhQpmsn4pump",
+    "ts": "2026-12-18T05:15:19.891285+00:00",
+    "liquidity_usd": 27.08,
+    "top10_pct": 72.84356843352676,
+    "h1_change_pct": -71.39,
+    "age_min": 3,
+    "verdict": "kill",
+    "reason": "liq $27"
+  },
+  "updated_at": "2026-12-18T06:07:28.414089+00:00"
 }
