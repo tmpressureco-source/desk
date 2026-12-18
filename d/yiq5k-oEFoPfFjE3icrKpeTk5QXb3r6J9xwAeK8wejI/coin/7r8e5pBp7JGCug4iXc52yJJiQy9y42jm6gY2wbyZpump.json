@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "7r8e5pBp7JGCug4iXc52yJJiQy9y42jm6gY2wbyZpump",
+    "name": "ANOMALY01",
+    "symbol": "ANOMALY01",
+    "pool": "AL6hPPo2nx5A3Thq34YokgYs9PWjDZmyS3xW1GjeizGZ",
+    "chain": "solana",
+    "creator": null,
+    "creator_balance_at_migration": null,
+    "migrated_at": "2026-12-18T06:40:04.195588+00:00",
+    "first_seen_at": "2026-12-18T06:40:04.195660+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T06:40:04.846975+00:00",
+      "price_usd": 1.354e-05,
+      "volume_m5": 3301.0
+    }
+  ],
+  "link": "https://fomo.family/coin?address=7r8e5pBp7JGCug4iXc52yJJiQy9y42jm6gY2wbyZpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 521,
+    "mint": "7r8e5pBp7JGCug4iXc52yJJiQy9y42jm6gY2wbyZpump",
+    "ts": "2026-12-18T06:40:05.228102+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.09659548077138,
+    "h1_change_pct": 759.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-18T06:41:04.200748+00:00"
+}

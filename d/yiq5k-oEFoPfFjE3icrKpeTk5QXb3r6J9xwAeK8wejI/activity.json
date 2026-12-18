@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 543,
+      "ts": "2026-12-18T06:40:05.228584+00:00",
+      "kind": "scan_kill",
+      "mint": "7r8e5pBp7JGCug4iXc52yJJiQy9y42jm6gY2wbyZpump",
+      "name": "ANOMALY01",
+      "agent": "scanner",
+      "title": "ANOMALY01",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 542,
+      "ts": "2026-12-18T06:40:04.846610+00:00",
+      "kind": "scan_kill",
+      "mint": "3NUa1FFEv3MDehwRe5LLCQhAdfmyQz4yVoX5vGXFpump",
+      "name": "Looksmax CATE",
+      "agent": "scanner",
+      "title": "Looksmax CATE",
+      "detail": "liq $6",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 541,
       "ts": "2026-12-18T06:39:02.385729+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 343,
-      "ts": "2026-12-11T20:12:11.350852+00:00",
-      "kind": "scan_kill",
-      "mint": "DeKCfHNhzASD1Q6yUkLRadwLXW2fiNEs4h9J1k7vpump",
-      "name": "Claudeligula",
-      "agent": "scanner",
-      "title": "Claudeligula",
-      "detail": "liq $3.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 342,
-      "ts": "2026-12-11T20:11:08.604653+00:00",
-      "kind": "scan_kill",
-      "mint": "ryhxax6Gg4jJyLqNrQv6MzLTP4nJ37r1pgyHzXSpump",
-      "name": "Digital Oil Fund",
-      "agent": "scanner",
-      "title": "Digital Oil Fund",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T06:40:01.682175+00:00"
+  "updated_at": "2026-12-18T06:41:04.198080+00:00"
 }
