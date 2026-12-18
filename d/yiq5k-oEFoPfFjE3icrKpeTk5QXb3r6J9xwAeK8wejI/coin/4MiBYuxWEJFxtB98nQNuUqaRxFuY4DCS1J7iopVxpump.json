@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ragebait",
+    "symbol": "ragebait",
+    "pool": "FHLoV7fuLodYYCdLePVnGhD7hKHcHoWZbntu8pqTWvPY",
     "chain": "solana",
     "creator": "JCcWnP5oZcPe3roTREfj28ZuLoTMemThVQCVsMKqe2vt",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T08:48:43.886961+00:00",
     "first_seen_at": "2026-12-18T08:48:43.887053+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:48:59.204984+00:00",
+      "price_usd": 2.058e-05,
+      "volume_m5": 6092.21
+    }
+  ],
   "link": "https://fomo.family/coin?address=4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:48:56.006542+00:00"
+  "scan": {
+    "id": 556,
+    "mint": "4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump",
+    "ts": "2026-12-18T08:48:59.533440+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 47.603352951935705,
+    "h1_change_pct": 131.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 48%"
+  },
+  "updated_at": "2026-12-18T08:50:14.632398+00:00"
 }

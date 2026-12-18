@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9FBSEqukyrFi6WTRCNm44LCeXqwd75V1RZfJBRw9pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Looksmax CATE",
+    "symbol": "BPCATE",
+    "pool": "2h5scNVzwLDcMTNWSoTfK6aSpF4dJxeVjHniij39aTg2",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:48:21.710124+00:00",
     "first_seen_at": "2026-12-18T08:48:21.710232+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:48:58.914512+00:00",
+      "price_usd": 1.776e-09,
+      "volume_m5": 17.21
+    }
+  ],
   "link": "https://fomo.family/coin?address=9FBSEqukyrFi6WTRCNm44LCeXqwd75V1RZfJBRw9pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:48:56.006799+00:00"
+  "scan": {
+    "id": 555,
+    "mint": "9FBSEqukyrFi6WTRCNm44LCeXqwd75V1RZfJBRw9pump",
+    "ts": "2026-12-18T08:48:59.204064+00:00",
+    "liquidity_usd": 3.04,
+    "top10_pct": 41.3159844733988,
+    "h1_change_pct": -93.83,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $3"
+  },
+  "updated_at": "2026-12-18T08:50:14.632673+00:00"
 }

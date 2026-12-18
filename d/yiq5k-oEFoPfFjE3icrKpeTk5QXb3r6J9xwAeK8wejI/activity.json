@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 578,
+      "ts": "2026-12-18T08:48:59.533787+00:00",
+      "kind": "scan_kill",
+      "mint": "4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump",
+      "name": "ragebait",
+      "agent": "scanner",
+      "title": "ragebait",
+      "detail": "top 10 hold 48%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 577,
+      "ts": "2026-12-18T08:48:59.204422+00:00",
+      "kind": "scan_kill",
+      "mint": "9FBSEqukyrFi6WTRCNm44LCeXqwd75V1RZfJBRw9pump",
+      "name": "Looksmax CATE",
+      "agent": "scanner",
+      "title": "Looksmax CATE",
+      "detail": "liq $3",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 576,
       "ts": "2026-12-18T08:34:21.467059+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 378,
-      "ts": "2026-12-12T18:12:46.774710+00:00",
-      "kind": "scan_kill",
-      "mint": "3eVBRdKmSPrGR63gCWonupYTAGh7K6q8tZ9mJb3rpump",
-      "name": "GATTO",
-      "agent": "scanner",
-      "title": "GATTO",
-      "detail": "liq $30",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 377,
-      "ts": "2026-12-12T18:09:10.412774+00:00",
-      "kind": "scan_kill",
-      "mint": "we7rx3m7DAwF9sZ685h2dXzd81H72Jnjkeiuh6Xpump",
-      "name": "UOF",
-      "agent": "scanner",
-      "title": "UOF",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T08:48:56.003574+00:00"
+  "updated_at": "2026-12-18T08:50:14.628176+00:00"
 }
