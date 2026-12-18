@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 587,
+      "ts": "2026-12-18T09:17:30.995680+00:00",
+      "kind": "scan_kill",
+      "mint": "3U2q5PbgPbsiPWLEsQZnGeJDnVuqEriry3KPJEeMpump",
+      "name": "FEEL THE FORCE ON THE SKIN",
+      "agent": "scanner",
+      "title": "FEEL THE FORCE ON THE SKIN",
+      "detail": "liq $8",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 586,
       "ts": "2026-12-18T09:10:38.506056+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 387,
-      "ts": "2026-12-13T02:07:09.753919+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T09:14:02.662398+00:00"
+  "updated_at": "2026-12-18T09:18:29.947626+00:00"
 }

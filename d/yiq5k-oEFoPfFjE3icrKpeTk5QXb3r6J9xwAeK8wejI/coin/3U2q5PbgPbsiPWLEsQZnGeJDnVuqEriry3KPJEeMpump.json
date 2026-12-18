@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3U2q5PbgPbsiPWLEsQZnGeJDnVuqEriry3KPJEeMpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "FEEL THE FORCE ON THE SKIN",
+    "symbol": "FORCESKIN",
+    "pool": "Fx8QrPCty5axgCUskBUZbZzo8kSQ4iKY8pqSbwU1Eg2m",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T09:11:19.473668+00:00",
     "first_seen_at": "2026-12-18T09:11:19.473750+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T09:17:30.535001+00:00",
+      "price_usd": 1.556e-09,
+      "volume_m5": 0.77
+    }
+  ],
   "link": "https://fomo.family/coin?address=3U2q5PbgPbsiPWLEsQZnGeJDnVuqEriry3KPJEeMpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T09:14:02.677311+00:00"
+  "scan": {
+    "id": 565,
+    "mint": "3U2q5PbgPbsiPWLEsQZnGeJDnVuqEriry3KPJEeMpump",
+    "ts": "2026-12-18T09:17:30.995177+00:00",
+    "liquidity_usd": 7.75,
+    "top10_pct": 13.067078698357554,
+    "h1_change_pct": -98.6,
+    "age_min": 6,
+    "verdict": "kill",
+    "reason": "liq $8"
+  },
+  "updated_at": "2026-12-18T09:18:29.950450+00:00"
 }
