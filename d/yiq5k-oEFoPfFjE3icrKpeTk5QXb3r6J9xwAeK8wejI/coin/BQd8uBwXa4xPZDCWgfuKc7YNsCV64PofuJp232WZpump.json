@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "BQd8uBwXa4xPZDCWgfuKc7YNsCV64PofuJp232WZpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "PeerSwap",
+    "symbol": "PEERSWAP",
+    "pool": "8TbmUsC7npnik56rvQVAtNR5MKkgQrdsuVZwvfGiCnxf",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=BQd8uBwXa4xPZDCWgfuKc7YNsCV64PofuJp232WZpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:59:33.365124+00:00"
+  "scan": {
+    "id": 594,
+    "mint": "BQd8uBwXa4xPZDCWgfuKc7YNsCV64PofuJp232WZpump",
+    "ts": "2026-12-18T10:59:36.589648+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.00000000000001,
+    "h1_change_pct": null,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T11:00:51.549065+00:00"
 }
