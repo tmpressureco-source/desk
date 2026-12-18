@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9Sv5UsWQXKzTB659vjBw9G2aHmDwMJxbzv7aFZDHCcoW",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "DoctorLumble",
+    "symbol": "Dctrlmbl",
+    "pool": "4cdtCZ2763SAvzsJyw8RfNTVpSU811FhwJ5oGnEu7WUG",
     "chain": "solana",
     "creator": "EndoVd5G4c4Xdbwdo9YNCbBURYcFnrjyLim6xBpVK3wV",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T10:51:16.851081+00:00",
     "first_seen_at": "2026-12-18T10:51:16.851162+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:52:01.418959+00:00",
+      "price_usd": 2.214e-08,
+      "volume_m5": 148.65
+    }
+  ],
   "link": "https://fomo.family/coin?address=9Sv5UsWQXKzTB659vjBw9G2aHmDwMJxbzv7aFZDHCcoW&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:51:58.336937+00:00"
+  "scan": {
+    "id": 592,
+    "mint": "9Sv5UsWQXKzTB659vjBw9G2aHmDwMJxbzv7aFZDHCcoW",
+    "ts": "2026-12-18T10:52:01.952030+00:00",
+    "liquidity_usd": 11.27,
+    "top10_pct": 89.07462776862916,
+    "h1_change_pct": -18.63,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $11"
+  },
+  "updated_at": "2026-12-18T10:53:36.386330+00:00"
 }
