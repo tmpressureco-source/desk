@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DCMSCpquf4i15FkTSJYEMLiNMXDkbdHv1PmsCvi2J4GG",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Lumumiux",
+    "symbol": "LMM",
+    "pool": "8Z6zC18D7749dShGM2rHz5upFYMWqrBNVYHRdXauojRD",
     "chain": "solana",
     "creator": "EndoVd5G4c4Xdbwdo9YNCbBURYcFnrjyLim6xBpVK3wV",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T11:42:13.077372+00:00",
     "first_seen_at": "2026-12-18T11:42:13.077402+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T11:43:16.284272+00:00",
+      "price_usd": 2.679e-09,
+      "volume_m5": 423.84
+    }
+  ],
   "link": "https://fomo.family/coin?address=DCMSCpquf4i15FkTSJYEMLiNMXDkbdHv1PmsCvi2J4GG&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T11:43:13.085457+00:00"
+  "scan": {
+    "id": 605,
+    "mint": "DCMSCpquf4i15FkTSJYEMLiNMXDkbdHv1PmsCvi2J4GG",
+    "ts": "2026-12-18T11:43:16.847538+00:00",
+    "liquidity_usd": 7.97,
+    "top10_pct": 48.35206107628315,
+    "h1_change_pct": -94.84,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $8"
+  },
+  "updated_at": "2026-12-18T11:44:15.637771+00:00"
 }

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 627,
+      "ts": "2026-12-18T11:43:16.847974+00:00",
+      "kind": "scan_kill",
+      "mint": "DCMSCpquf4i15FkTSJYEMLiNMXDkbdHv1PmsCvi2J4GG",
+      "name": "Lumumiux",
+      "agent": "scanner",
+      "title": "Lumumiux",
+      "detail": "liq $8",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 626,
       "ts": "2026-12-18T11:35:04.840595+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 427,
-      "ts": "2026-12-14T17:18:00.981734+00:00",
-      "kind": "scan_kill",
-      "mint": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
-      "name": "Solchy",
-      "agent": "scanner",
-      "title": "Solchy",
-      "detail": "liq $9.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T11:43:13.082618+00:00"
+  "updated_at": "2026-12-18T11:44:15.634816+00:00"
 }
