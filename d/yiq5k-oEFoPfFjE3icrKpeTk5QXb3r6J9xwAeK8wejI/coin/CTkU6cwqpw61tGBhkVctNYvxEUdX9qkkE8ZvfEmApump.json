@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CTkU6cwqpw61tGBhkVctNYvxEUdX9qkkE8ZvfEmApump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Augustus",
+    "symbol": "Auggie",
+    "pool": "52EyEkfyioH8PukjyVHAYNxfUZdVYCZVeqgZoydaEfZD",
     "chain": "solana",
     "creator": "5iooqDtjUMDASWwq3x9YKD4xSdefLVqtRZfojZpa66Ra",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T11:32:37.454119+00:00",
     "first_seen_at": "2026-12-18T11:32:37.454215+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T11:34:01.528266+00:00",
+      "price_usd": 1.089e-06,
+      "volume_m5": 0.53
+    }
+  ],
   "link": "https://fomo.family/coin?address=CTkU6cwqpw61tGBhkVctNYvxEUdX9qkkE8ZvfEmApump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T11:33:58.653766+00:00"
+  "scan": {
+    "id": 603,
+    "mint": "CTkU6cwqpw61tGBhkVctNYvxEUdX9qkkE8ZvfEmApump",
+    "ts": "2026-12-18T11:34:02.034895+00:00",
+    "liquidity_usd": 220.9,
+    "top10_pct": 89.74788907562504,
+    "h1_change_pct": null,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $221"
+  },
+  "updated_at": "2026-12-18T11:35:01.457433+00:00"
 }

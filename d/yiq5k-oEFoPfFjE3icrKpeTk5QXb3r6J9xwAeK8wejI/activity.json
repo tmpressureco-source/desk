@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 625,
+      "ts": "2026-12-18T11:34:02.035368+00:00",
+      "kind": "scan_kill",
+      "mint": "CTkU6cwqpw61tGBhkVctNYvxEUdX9qkkE8ZvfEmApump",
+      "name": "Augustus",
+      "agent": "scanner",
+      "title": "Augustus",
+      "detail": "liq $221",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 624,
       "ts": "2026-12-18T11:31:56.109683+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 425,
-      "ts": "2026-12-14T16:03:22.667250+00:00",
-      "kind": "scan_kill",
-      "mint": "3onmbwbBgMunvpU9ytU9i23uVPfJQyGJm4edHyUrpump",
-      "name": "$CHIMPSHOT",
-      "agent": "scanner",
-      "title": "$CHIMPSHOT",
-      "detail": "liq $1",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T11:33:58.650417+00:00"
+  "updated_at": "2026-12-18T11:35:01.454476+00:00"
 }
