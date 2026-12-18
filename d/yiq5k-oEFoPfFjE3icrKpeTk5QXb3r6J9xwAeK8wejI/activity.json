@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 561,
+      "ts": "2026-12-18T07:52:29.169208+00:00",
+      "kind": "scan_kill",
+      "mint": "CBa4jSLf3TDBBAgSMVXjwVCiUtKRU4pv2pv4bhSxpump",
+      "name": "Screaming Vandal",
+      "agent": "scanner",
+      "title": "Screaming Vandal",
+      "detail": "liq $292",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 560,
       "ts": "2026-12-18T07:46:31.214656+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 361,
-      "ts": "2026-12-12T12:08:12.032129+00:00",
-      "kind": "scan_kill",
-      "mint": "8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack",
-      "name": "The Odyssean Kangaroo",
-      "agent": "scanner",
-      "title": "The Odyssean Kangaroo",
-      "detail": "liq $7.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:52:24.881377+00:00"
+  "updated_at": "2026-12-18T07:53:27.874644+00:00"
 }

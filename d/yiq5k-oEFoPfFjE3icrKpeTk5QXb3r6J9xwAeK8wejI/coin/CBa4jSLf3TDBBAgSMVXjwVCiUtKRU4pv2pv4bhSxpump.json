@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CBa4jSLf3TDBBAgSMVXjwVCiUtKRU4pv2pv4bhSxpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Screaming Vandal",
+    "symbol": "SCRVAN",
+    "pool": "9BEBWN3UYUqjQsbCZhRYC8ChF72ho86DgEsYyaQpNG83",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T07:47:20.054119+00:00",
     "first_seen_at": "2026-12-18T07:47:20.054204+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T07:52:28.574048+00:00",
+      "price_usd": 1.47e-06,
+      "volume_m5": 177.79
+    }
+  ],
   "link": "https://fomo.family/coin?address=CBa4jSLf3TDBBAgSMVXjwVCiUtKRU4pv2pv4bhSxpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T07:52:24.886180+00:00"
+  "scan": {
+    "id": 539,
+    "mint": "CBa4jSLf3TDBBAgSMVXjwVCiUtKRU4pv2pv4bhSxpump",
+    "ts": "2026-12-18T07:52:29.168739+00:00",
+    "liquidity_usd": 291.73,
+    "top10_pct": 95.04115390881906,
+    "h1_change_pct": 618.0,
+    "age_min": 5,
+    "verdict": "kill",
+    "reason": "liq $292"
+  },
+  "updated_at": "2026-12-18T07:53:27.877615+00:00"
 }
