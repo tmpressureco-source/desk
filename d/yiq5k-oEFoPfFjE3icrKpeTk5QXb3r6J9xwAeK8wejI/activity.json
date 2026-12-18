@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 622,
+      "ts": "2026-12-18T11:28:47.756013+00:00",
+      "kind": "scan_kill",
+      "mint": "3QTHdjpfvH4PPhmPNUNFixgSAQUJRkx42M4zcHdHEnfG",
+      "name": "zimuus",
+      "agent": "scanner",
+      "title": "zimuus",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 621,
       "ts": "2026-12-18T11:17:43.350593+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 422,
-      "ts": "2026-12-14T15:18:19.677023+00:00",
-      "kind": "scan_kill",
-      "mint": "3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump",
-      "name": "Fork",
-      "agent": "scanner",
-      "title": "Fork",
-      "detail": "liq $10.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T11:28:44.434551+00:00"
+  "updated_at": "2026-12-18T11:29:47.182512+00:00"
 }

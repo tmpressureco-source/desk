@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "3QTHdjpfvH4PPhmPNUNFixgSAQUJRkx42M4zcHdHEnfG",
+    "name": "zimuus",
+    "symbol": "zimuus",
+    "pool": "9kvMT2PV8w6dDWmryp4ainxLy21gkrzgrXtaSYJmU83v",
+    "chain": "solana",
+    "creator": "EndoVd5G4c4Xdbwdo9YNCbBURYcFnrjyLim6xBpVK3wV",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-18T11:28:47.177271+00:00",
+    "first_seen_at": "2026-12-18T11:28:47.177367+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T11:28:47.257847+00:00",
+      "price_usd": 1.096e-08,
+      "volume_m5": 299.82
+    }
+  ],
+  "link": "https://fomo.family/coin?address=3QTHdjpfvH4PPhmPNUNFixgSAQUJRkx42M4zcHdHEnfG&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 600,
+    "mint": "3QTHdjpfvH4PPhmPNUNFixgSAQUJRkx42M4zcHdHEnfG",
+    "ts": "2026-12-18T11:28:47.755530+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.96014057033295,
+    "h1_change_pct": -99.29,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T11:29:47.185387+00:00"
+}
