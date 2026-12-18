@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 648,
+      "ts": "2026-12-18T13:07:35.399775+00:00",
+      "kind": "scan_kill",
+      "mint": "DXpYH5hW5sAXG1J8UQ1wQBobWxaafjqiiNty4zAgWKSt",
+      "name": "Tesla Super Intelligence",
+      "agent": "scanner",
+      "title": "Tesla Super Intelligence",
+      "detail": "top 10 hold 98%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 647,
+      "ts": "2026-12-18T13:07:35.052396+00:00",
+      "kind": "scan_kill",
+      "mint": "3zsubF6C4BQFknZ9oyw9zCyrmnTHSbF5Sy8EkzJLpump",
+      "name": "CR7PUMP",
+      "agent": "scanner",
+      "title": "CR7PUMP",
+      "detail": "liq $97",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 646,
       "ts": "2026-12-18T13:05:26.806530+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 448,
-      "ts": "2026-12-15T10:12:22.444842+00:00",
-      "kind": "scan_kill",
-      "mint": "at9m9ctjZSK4tKGhCjSnvKvNRVsd2Z8qW3LW4qRpump",
-      "name": "Act I : The AI Prophecy",
-      "agent": "scanner",
-      "title": "Act I : The AI Prophecy",
-      "detail": "liq $9.1K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 447,
-      "ts": "2026-12-15T09:12:11.468699+00:00",
-      "kind": "scan_kill",
-      "mint": "2oUujJ5FMXFFKgCQktaBB8y6vUxXj1WSAWtfEnc1pump",
-      "name": "Buy The Cat",
-      "agent": "scanner",
-      "title": "Buy The Cat",
-      "detail": "liq $13.8K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T13:07:31.342362+00:00"
+  "updated_at": "2026-12-18T13:08:34.384135+00:00"
 }

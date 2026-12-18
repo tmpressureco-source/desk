@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DXpYH5hW5sAXG1J8UQ1wQBobWxaafjqiiNty4zAgWKSt",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Tesla Super Intelligence",
+    "symbol": "TESLA SI",
+    "pool": "2rGxCgD5dbaE7VKc428WJsULyHWV6omdPRj7t7vZUJHb",
     "chain": "solana",
     "creator": "HqRxdbUku3CdKkRPkTqQgcU6YdwmZvocUWmSR9i7Btqj",
     "creator_balance_at_migration": 36.02681800216419,
     "migrated_at": "2026-12-18T13:07:16.412595+00:00",
     "first_seen_at": "2026-12-18T13:07:16.412711+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:07:35.052856+00:00",
+      "price_usd": 3.552e-06,
+      "volume_m5": 121.73
+    }
+  ],
   "link": "https://fomo.family/coin?address=DXpYH5hW5sAXG1J8UQ1wQBobWxaafjqiiNty4zAgWKSt&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:07:31.345212+00:00"
+  "scan": {
+    "id": 626,
+    "mint": "DXpYH5hW5sAXG1J8UQ1wQBobWxaafjqiiNty4zAgWKSt",
+    "ts": "2026-12-18T13:07:35.399310+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 97.77762536646428,
+    "h1_change_pct": -17.02,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 98%"
+  },
+  "updated_at": "2026-12-18T13:08:34.386936+00:00"
 }
