@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "76iVvu4D4ViD9VH185WZoZY1y6YbKPaFFNv5DjVqpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "The Goat Rimuru Tempest",
+    "symbol": "Gluttony",
+    "pool": "2TzanBBPJT9sgwMPxPhK7hje6CEJ31XGG9y8waG2X8x4",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T09:05:32.654693+00:00",
     "first_seen_at": "2026-12-18T09:05:32.654774+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T09:06:17.537944+00:00",
+      "price_usd": 6.751e-08,
+      "volume_m5": 313.0
+    }
+  ],
   "link": "https://fomo.family/coin?address=76iVvu4D4ViD9VH185WZoZY1y6YbKPaFFNv5DjVqpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T09:06:14.566327+00:00"
+  "scan": {
+    "id": 563,
+    "mint": "76iVvu4D4ViD9VH185WZoZY1y6YbKPaFFNv5DjVqpump",
+    "ts": "2026-12-18T09:06:18.040986+00:00",
+    "liquidity_usd": 42.57,
+    "top10_pct": 37.0855610573808,
+    "h1_change_pct": -52.96,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $43"
+  },
+  "updated_at": "2026-12-18T09:07:59.476018+00:00"
 }

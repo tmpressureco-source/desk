@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 585,
+      "ts": "2026-12-18T09:06:18.041508+00:00",
+      "kind": "scan_kill",
+      "mint": "76iVvu4D4ViD9VH185WZoZY1y6YbKPaFFNv5DjVqpump",
+      "name": "The Goat Rimuru Tempest",
+      "agent": "scanner",
+      "title": "The Goat Rimuru Tempest",
+      "detail": "liq $43",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 584,
       "ts": "2026-12-18T09:05:15.182340+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 385,
-      "ts": "2026-12-13T00:07:05.639983+00:00",
-      "kind": "scan_kill",
-      "mint": "57yEA9KC4Uo6g5Jrsp5JFUwiT49VTQn2kppZsBy9pump",
-      "name": "Falqon",
-      "agent": "scanner",
-      "title": "Falqon",
-      "detail": "liq $9.7K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T09:06:14.563633+00:00"
+  "updated_at": "2026-12-18T09:07:59.470626+00:00"
 }
