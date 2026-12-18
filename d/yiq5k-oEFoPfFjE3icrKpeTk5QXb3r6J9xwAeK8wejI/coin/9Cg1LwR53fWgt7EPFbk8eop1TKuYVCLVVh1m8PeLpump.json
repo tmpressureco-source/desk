@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9Cg1LwR53fWgt7EPFbk8eop1TKuYVCLVVh1m8PeLpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Titties Save Lives",
+    "symbol": "Tits",
+    "pool": "8UL4EyxGsbtU63wSurDUK6nffTYHfAMYka2HoUtcR4dd",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "FnEH4ZSwsdbDqhpfA3dA8kxwgZuiSb8qa99yLXMKXckb",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T13:19:31.471840+00:00",
     "first_seen_at": "2026-12-18T13:19:31.471975+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:19:34.692546+00:00",
+      "price_usd": 4.716e-09,
+      "volume_m5": 178.39
+    }
+  ],
   "link": "https://fomo.family/coin?address=9Cg1LwR53fWgt7EPFbk8eop1TKuYVCLVVh1m8PeLpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:19:31.664670+00:00"
+  "scan": {
+    "id": 631,
+    "mint": "9Cg1LwR53fWgt7EPFbk8eop1TKuYVCLVVh1m8PeLpump",
+    "ts": "2026-12-18T13:19:35.177255+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.8521595895003,
+    "h1_change_pct": -99.7,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T13:20:34.623584+00:00"
 }
