@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "CatFi",
+    "symbol": "CatFi",
+    "pool": "ELo4CmPxjLwVz6QxqZSmB7PLMwLgZDdp1xW8jPMzPYLv",
     "chain": "solana",
     "creator": "CTwzzbW7uurziFTaqmGU5LDcANBnrsQCMgdzA1z1shKF",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T11:07:08.187679+00:00",
     "first_seen_at": "2026-12-18T11:07:08.187766+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T11:07:48.656645+00:00",
+      "price_usd": 1.736e-05,
+      "volume_m5": 3377.53
+    }
+  ],
   "link": "https://fomo.family/coin?address=8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T11:07:45.805125+00:00"
+  "scan": {
+    "id": 595,
+    "mint": "8dH8seLcpmpRWTXNtTtQSUBN1naptMSSeSJmhRGupump",
+    "ts": "2026-12-18T11:07:49.105978+00:00",
+    "liquidity_usd": 7274.61,
+    "top10_pct": 29.90362784335786,
+    "h1_change_pct": -24.25,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $7.3K"
+  },
+  "updated_at": "2026-12-18T11:10:07.677975+00:00"
 }
