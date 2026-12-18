@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "2DddrKvmfp4GANPb8KkkHZn2TpCscuCQKaPwXGeBpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "MOON BUCK$",
+    "symbol": "\ud83c\udf19 BUCK",
+    "pool": "66Ti8XSk4cftjdhfM8QxGMu7FWo7JJB14mQ5vz1DaBja",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T02:10:30.556486+00:00",
     "first_seen_at": "2026-12-18T02:10:30.557023+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T02:10:33.412209+00:00",
+      "price_usd": 5.443e-08,
+      "volume_m5": 40.36
+    }
+  ],
   "link": "https://fomo.family/coin?address=2DddrKvmfp4GANPb8KkkHZn2TpCscuCQKaPwXGeBpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T02:10:30.590755+00:00"
+  "scan": {
+    "id": 510,
+    "mint": "2DddrKvmfp4GANPb8KkkHZn2TpCscuCQKaPwXGeBpump",
+    "ts": "2026-12-18T02:10:33.987732+00:00",
+    "liquidity_usd": 22.06,
+    "top10_pct": 88.17019335312025,
+    "h1_change_pct": 5.03,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $22"
+  },
+  "updated_at": "2026-12-18T03:06:39.859498+00:00"
 }

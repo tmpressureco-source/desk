@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 532,
+      "ts": "2026-12-18T02:10:33.988629+00:00",
+      "kind": "scan_kill",
+      "mint": "2DddrKvmfp4GANPb8KkkHZn2TpCscuCQKaPwXGeBpump",
+      "name": "MOON BUCK$",
+      "agent": "scanner",
+      "title": "MOON BUCK$",
+      "detail": "liq $22",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 531,
       "ts": "2026-12-18T01:12:02.045546+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 332,
-      "ts": "2026-12-11T16:06:36.288117+00:00",
-      "kind": "scan_kill",
-      "mint": "99znXN81pcM8kGQQdgW7uQCjapYNsfBTwCzHjbzJpump",
-      "name": "Moon Inu",
-      "agent": "scanner",
-      "title": "Moon Inu",
-      "detail": "liq $6",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T02:10:30.576744+00:00"
+  "updated_at": "2026-12-18T03:06:39.843311+00:00"
 }
