@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 590,
+      "ts": "2026-12-18T09:30:17.294975+00:00",
+      "kind": "scan_kill",
+      "mint": "EN3HaKVN9zvo52bDqJcRZznDzuDGEAF7AgUS15Uhi4vT",
+      "name": "Starbucks Corporation",
+      "agent": "scanner",
+      "title": "Starbucks Corporation",
+      "detail": "liq $9.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 589,
       "ts": "2026-12-18T09:25:31.036234+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 390,
-      "ts": "2026-12-13T04:14:36.695786+00:00",
-      "kind": "scan_kill",
-      "mint": "8uyDrHKrr9xPye3i8EQvvK3xZJYPPcNJGGGNGnzApump",
-      "name": "Megan Fox",
-      "agent": "scanner",
-      "title": "Megan Fox",
-      "detail": "liq $18",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T09:30:13.924546+00:00"
+  "updated_at": "2026-12-18T09:32:00.671878+00:00"
 }
