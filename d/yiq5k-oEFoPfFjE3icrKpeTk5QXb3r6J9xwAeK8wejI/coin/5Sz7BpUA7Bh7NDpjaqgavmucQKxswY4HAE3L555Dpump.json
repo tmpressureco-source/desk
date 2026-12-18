@@ -1,0 +1,28 @@
+{
+  "coin": {
+    "mint": "5Sz7BpUA7Bh7NDpjaqgavmucQKxswY4HAE3L555Dpump",
+    "name": "OFFICIAL LILPUMP COIN",
+    "symbol": "LILPUMP",
+    "pool": "6jhG4YezsoSVxGrzZ3NuHuorJVp5P33WQWMc4yXNnoQn",
+    "chain": "solana",
+    "creator": "Dd4HgWVNfeZVHaGmBawoJPZuG42LhGeiSAzh8g2XdLqe",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-18T10:34:15.004081+00:00",
+    "first_seen_at": "2026-12-18T10:34:15.004165+00:00"
+  },
+  "prices": [],
+  "link": "https://fomo.family/coin?address=5Sz7BpUA7Bh7NDpjaqgavmucQKxswY4HAE3L555Dpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 581,
+    "mint": "5Sz7BpUA7Bh7NDpjaqgavmucQKxswY4HAE3L555Dpump",
+    "ts": "2026-12-18T10:34:42.300428+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 77.1621444864106,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 77%"
+  },
+  "updated_at": "2026-12-18T10:35:11.257088+00:00"
+}

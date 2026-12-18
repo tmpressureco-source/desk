@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 603,
+      "ts": "2026-12-18T10:34:42.300929+00:00",
+      "kind": "scan_kill",
+      "mint": "5Sz7BpUA7Bh7NDpjaqgavmucQKxswY4HAE3L555Dpump",
+      "name": "OFFICIAL LILPUMP COIN",
+      "agent": "scanner",
+      "title": "OFFICIAL LILPUMP COIN",
+      "detail": "top 10 hold 77%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 602,
+      "ts": "2026-12-18T10:34:41.994387+00:00",
+      "kind": "scan_kill",
+      "mint": "FKM8TqXNStEVwi3U686d5Sv8HGwKF9Cx8TtrMv11pump",
+      "name": "BLEP THE CAT",
+      "agent": "scanner",
+      "title": "BLEP THE CAT",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 601,
       "ts": "2026-12-18T10:33:41.386508+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 403,
-      "ts": "2026-12-13T16:16:19.142418+00:00",
-      "kind": "scan_kill",
-      "mint": "3dhRJxyqdfPaAtv2tUJ5TsZiJbJNwyRU4aQ1WzStmpHZ",
-      "name": "Hertz",
-      "agent": "scanner",
-      "title": "Hertz",
-      "detail": "top 10 hold 63%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 402,
-      "ts": "2026-12-13T16:13:17.067909+00:00",
-      "kind": "scan_kill",
-      "mint": "DADmyBcByPMGgtY5C1hmftjFwq6po4fBcn1pyoB6pump",
-      "name": "RDJ Pressing Button",
-      "agent": "scanner",
-      "title": "RDJ Pressing Button",
-      "detail": "liq $7.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:34:08.290784+00:00"
+  "updated_at": "2026-12-18T10:35:11.254033+00:00"
 }
