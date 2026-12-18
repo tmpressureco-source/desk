@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EaMHvPNXHKLRgApBBPGDmkzawiWoKAjw94yxe4Xmpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Squeak Peek",
+    "symbol": "squeakpeek",
+    "pool": "5L4czudmJzbJMvw3NRqySmoq3XkqfMdY4oHRsaNsrXNA",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T06:41:35.036137+00:00",
     "first_seen_at": "2026-12-18T06:41:35.036217+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T06:42:09.878231+00:00",
+      "price_usd": 1.168e-08,
+      "volume_m5": 322.9
+    }
+  ],
   "link": "https://fomo.family/coin?address=EaMHvPNXHKLRgApBBPGDmkzawiWoKAjw94yxe4Xmpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T06:42:06.912935+00:00"
+  "scan": {
+    "id": 522,
+    "mint": "EaMHvPNXHKLRgApBBPGDmkzawiWoKAjw94yxe4Xmpump",
+    "ts": "2026-12-18T06:42:10.430007+00:00",
+    "liquidity_usd": 47.38,
+    "top10_pct": 5.3476906384647,
+    "h1_change_pct": -98.74,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $47"
+  },
+  "updated_at": "2026-12-18T06:43:09.805453+00:00"
 }

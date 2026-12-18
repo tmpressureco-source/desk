@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 544,
+      "ts": "2026-12-18T06:42:10.430436+00:00",
+      "kind": "scan_kill",
+      "mint": "EaMHvPNXHKLRgApBBPGDmkzawiWoKAjw94yxe4Xmpump",
+      "name": "Squeak Peek",
+      "agent": "scanner",
+      "title": "Squeak Peek",
+      "detail": "liq $47",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 543,
       "ts": "2026-12-18T06:40:05.228584+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 344,
-      "ts": "2026-12-11T20:12:11.713989+00:00",
-      "kind": "scan_kill",
-      "mint": "C4vUob7j8oYcPsEtJmw9zVUBiKbJwQ5EKK6iv1G7pump",
-      "name": "Pina",
-      "agent": "scanner",
-      "title": "Pina",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T06:42:06.910599+00:00"
+  "updated_at": "2026-12-18T06:43:09.802762+00:00"
 }
