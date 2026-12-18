@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 539,
+      "ts": "2026-12-18T06:33:48.517194+00:00",
+      "kind": "scan_kill",
+      "mint": "FTNkakEeBorWKvn4BsNYqKryPwCg8xNTGm7GG2cQpump",
+      "name": "Girlxiom",
+      "agent": "scanner",
+      "title": "Girlxiom",
+      "detail": "liq $6.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 538,
       "ts": "2026-12-18T06:31:42.792916+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 339,
-      "ts": "2026-12-11T17:14:21.061915+00:00",
-      "kind": "scan_kill",
-      "mint": "ARgk5MstBZndJvemeUw6ic428uu7PLmiRy7Ep6Trpump",
-      "name": "\tSHINLEGION",
-      "agent": "scanner",
-      "title": "\tSHINLEGION",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T06:33:45.031233+00:00"
+  "updated_at": "2026-12-18T06:34:47.889711+00:00"
 }

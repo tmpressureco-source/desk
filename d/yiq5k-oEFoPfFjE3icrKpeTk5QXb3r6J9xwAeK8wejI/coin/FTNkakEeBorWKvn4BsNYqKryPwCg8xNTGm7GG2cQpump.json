@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "FTNkakEeBorWKvn4BsNYqKryPwCg8xNTGm7GG2cQpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Girlxiom",
+    "symbol": "GIRLXIOM",
+    "pool": "8oYFbrgmcPJtPehXMY2Hmm1woNen6pZtyjYwcwffFh6V",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T06:33:02.009414+00:00",
     "first_seen_at": "2026-12-18T06:33:02.009499+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T06:33:47.953011+00:00",
+      "price_usd": 1.5e-05,
+      "volume_m5": 3480.92
+    }
+  ],
   "link": "https://fomo.family/coin?address=FTNkakEeBorWKvn4BsNYqKryPwCg8xNTGm7GG2cQpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T06:33:45.034212+00:00"
+  "scan": {
+    "id": 517,
+    "mint": "FTNkakEeBorWKvn4BsNYqKryPwCg8xNTGm7GG2cQpump",
+    "ts": "2026-12-18T06:33:48.516447+00:00",
+    "liquidity_usd": 6705.81,
+    "top10_pct": 25.144459105151775,
+    "h1_change_pct": -17.14,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6.7K"
+  },
+  "updated_at": "2026-12-18T06:34:47.893712+00:00"
 }
