@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Hhaa2v793tr5kkzoSe9LwMX6V7XA7PHDwYDoW4Nypump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "ChibiNekoCoin",
+    "symbol": "CHIBINEKO",
+    "pool": "BbuZP5F9kmUDz5zMFNmfjdxskFPAHsmvfuEP9Cd68jEr",
     "chain": "solana",
     "creator": "GEqVo8qznUP7ShLS7wTjaFx39L7G8WVUg6zuCyXoeJ1r",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T06:31:27.559717+00:00",
     "first_seen_at": "2026-12-18T06:31:27.559840+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T06:31:42.457863+00:00",
+      "price_usd": 1.515e-05,
+      "volume_m5": 3492.74
+    }
+  ],
   "link": "https://fomo.family/coin?address=Hhaa2v793tr5kkzoSe9LwMX6V7XA7PHDwYDoW4Nypump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T06:31:39.097294+00:00"
+  "scan": {
+    "id": 516,
+    "mint": "Hhaa2v793tr5kkzoSe9LwMX6V7XA7PHDwYDoW4Nypump",
+    "ts": "2026-12-18T06:31:42.792503+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 49.44712335991839,
+    "h1_change_pct": 814.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 49%"
+  },
+  "updated_at": "2026-12-18T06:32:42.058855+00:00"
 }

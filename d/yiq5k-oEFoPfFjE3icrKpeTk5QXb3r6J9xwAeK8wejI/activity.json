@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 538,
+      "ts": "2026-12-18T06:31:42.792916+00:00",
+      "kind": "scan_kill",
+      "mint": "Hhaa2v793tr5kkzoSe9LwMX6V7XA7PHDwYDoW4Nypump",
+      "name": "ChibiNekoCoin",
+      "agent": "scanner",
+      "title": "ChibiNekoCoin",
+      "detail": "top 10 hold 49%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 537,
+      "ts": "2026-12-18T06:31:42.457466+00:00",
+      "kind": "scan_kill",
+      "mint": "7kcMPwgwf4uiGHfgNR7FCWQnjTde8ejPhb1VoHyepump",
+      "name": "ANOMALY01",
+      "agent": "scanner",
+      "title": "ANOMALY01",
+      "detail": "liq $8.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 536,
       "ts": "2026-12-18T06:27:32.866805+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 338,
-      "ts": "2026-12-11T16:09:38.902248+00:00",
-      "kind": "scan_kill",
-      "mint": "3uPNc9d1XWdA5W9AwSMnZThSjcVnkPwppeayfbRhpump",
-      "name": "goat coin",
-      "agent": "scanner",
-      "title": "goat coin",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 337,
-      "ts": "2026-12-11T16:09:38.523266+00:00",
-      "kind": "scan_kill",
-      "mint": "4SSkPiaAYoe8yFSQ2FNDN5Fuve8FYPFT9zCeGwiwpump",
-      "name": "\u30d1\u30f3\u30c1\u304f\u3093\u306e\u89aa\u53cb",
-      "agent": "scanner",
-      "title": "\u30d1\u30f3\u30c1\u304f\u3093\u306e\u89aa\u53cb",
-      "detail": "liq $9.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T06:31:39.094636+00:00"
+  "updated_at": "2026-12-18T06:32:42.056421+00:00"
 }
