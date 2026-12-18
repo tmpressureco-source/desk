@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "fPWTZYYzju3YNdHr3jEDN9x2wMGHVrCTutc2uPrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Borscht",
+    "symbol": "$BORSCH",
+    "pool": "BYX6gebfWf71y2Ra7qzN7C9kLefRkxoJM4JhoWWB1sAr",
     "chain": "solana",
     "creator": "DMu2cLMhuquRSESZL6gXs3HezSFYYWaXKKLWzw6gBCfb",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T10:35:07.357656+00:00",
     "first_seen_at": "2026-12-18T10:35:07.357767+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:35:43.002854+00:00",
+      "price_usd": 3.01e-07,
+      "volume_m5": 0.14
+    }
+  ],
   "link": "https://fomo.family/coin?address=fPWTZYYzju3YNdHr3jEDN9x2wMGHVrCTutc2uPrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:35:11.256870+00:00"
+  "scan": {
+    "id": 583,
+    "mint": "fPWTZYYzju3YNdHr3jEDN9x2wMGHVrCTutc2uPrpump",
+    "ts": "2026-12-18T10:35:43.403827+00:00",
+    "liquidity_usd": 123.53,
+    "top10_pct": 88.84232408709285,
+    "h1_change_pct": 0.42,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $124"
+  },
+  "updated_at": "2026-12-18T10:36:14.197400+00:00"
 }
