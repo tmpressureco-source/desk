@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HdcKC2EUEqkBDwnzbqczCay9yZiRZmRtw2TXdWxJpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Claudia",
+    "symbol": "claudia",
+    "pool": "94Tk2qgTDqMKxSqw5ThtDQ5Vz2Zw7wmtbqavoKmb4QiK",
     "chain": "solana",
     "creator": "3ymrNCfKzqP4gQ7oQRatWXt5gKuSpk9J2X17En6yY21Q",
     "creator_balance_at_migration": 89.6549968485429,
     "migrated_at": "2026-12-18T11:31:40.046836+00:00",
     "first_seen_at": "2026-12-18T11:31:40.046925+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T11:31:55.823512+00:00",
+      "price_usd": 2.921e-09,
+      "volume_m5": 358.65
+    }
+  ],
   "link": "https://fomo.family/coin?address=HdcKC2EUEqkBDwnzbqczCay9yZiRZmRtw2TXdWxJpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T11:31:52.879424+00:00"
+  "scan": {
+    "id": 602,
+    "mint": "HdcKC2EUEqkBDwnzbqczCay9yZiRZmRtw2TXdWxJpump",
+    "ts": "2026-12-18T11:31:56.109157+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.9743086978854,
+    "h1_change_pct": -99.85,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T11:32:55.750710+00:00"
 }
