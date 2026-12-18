@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "WRAPPED",
+    "symbol": "WRAPPED",
+    "pool": "Hh8qovAQsPt6MoYjw1LZnzmuPxfjAVYhijYEQLEBKB8v",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T01:09:22.405208+00:00",
     "first_seen_at": "2026-12-18T01:09:22.405295+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T01:12:01.444586+00:00",
+      "price_usd": 1.103e-05,
+      "volume_m5": 3507.11
+    }
+  ],
   "link": "https://fomo.family/coin?address=BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T01:11:58.156819+00:00"
+  "scan": {
+    "id": 509,
+    "mint": "BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump",
+    "ts": "2026-12-18T01:12:02.045156+00:00",
+    "liquidity_usd": 5653.79,
+    "top10_pct": 10.290642974789343,
+    "h1_change_pct": -53.53,
+    "age_min": 2,
+    "verdict": "kill",
+    "reason": "liq $5.7K"
+  },
+  "updated_at": "2026-12-18T02:07:29.416979+00:00"
 }

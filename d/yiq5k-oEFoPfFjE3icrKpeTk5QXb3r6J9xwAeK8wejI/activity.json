@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 531,
+      "ts": "2026-12-18T01:12:02.045546+00:00",
+      "kind": "scan_kill",
+      "mint": "BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump",
+      "name": "WRAPPED",
+      "agent": "scanner",
+      "title": "WRAPPED",
+      "detail": "liq $5.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 530,
       "ts": "2026-12-18T01:08:59.358076+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 331,
-      "ts": "2026-12-11T16:04:24.044300+00:00",
-      "kind": "scan_kill",
-      "mint": "C98x8g2JPacmJMStXdhUyXgcB9f17Pk1Ku8cMTTBpump",
-      "name": "BAGWORK",
-      "agent": "scanner",
-      "title": "BAGWORK",
-      "detail": "liq $1.7K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T01:11:58.154296+00:00"
+  "updated_at": "2026-12-18T02:07:29.412726+00:00"
 }
