@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DkWk3Fg6UPcviy7UHm9fUbgbH5aJVLdjA4mcEjAwx2fE",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Blanda",
+    "symbol": "Blanda",
+    "pool": "6AfgJCpTaTTxKVs8K2dNmVVwFtx3h3jxFxSBKs1VWybv",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:14:49.567563+00:00",
     "first_seen_at": "2026-12-18T08:14:49.567641+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:15:31.744233+00:00",
+      "price_usd": 2.947e-05,
+      "volume_m5": 752.76
+    }
+  ],
   "link": "https://fomo.family/coin?address=DkWk3Fg6UPcviy7UHm9fUbgbH5aJVLdjA4mcEjAwx2fE&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:15:29.009081+00:00"
+  "scan": {
+    "id": 544,
+    "mint": "DkWk3Fg6UPcviy7UHm9fUbgbH5aJVLdjA4mcEjAwx2fE",
+    "ts": "2026-12-18T08:15:32.369548+00:00",
+    "liquidity_usd": 9747.42,
+    "top10_pct": 80.46123467134804,
+    "h1_change_pct": 27.95,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.7K"
+  },
+  "updated_at": "2026-12-18T08:16:31.680034+00:00"
 }
