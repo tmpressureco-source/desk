@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 629,
+      "ts": "2026-12-18T12:09:21.635155+00:00",
+      "kind": "scan_kill",
+      "mint": "EAwz3nn4eSw9e1ddCsLPYoFtuuX7Ee1FJztiEspAvBp",
+      "name": "Feral Frog",
+      "agent": "scanner",
+      "title": "Feral Frog",
+      "detail": "liq $1",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 628,
       "ts": "2026-12-18T11:44:18.968855+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 429,
-      "ts": "2026-12-14T19:06:32.095471+00:00",
-      "kind": "scan_kill",
-      "mint": "CRSrUyHrjbHW25jR8dogtoHPkiNixM7MM9BS5eJepump",
-      "name": "GLOVA",
-      "agent": "scanner",
-      "title": "GLOVA",
-      "detail": "liq $2",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T12:08:45.115311+00:00"
+  "updated_at": "2026-12-18T12:09:48.110374+00:00"
 }
