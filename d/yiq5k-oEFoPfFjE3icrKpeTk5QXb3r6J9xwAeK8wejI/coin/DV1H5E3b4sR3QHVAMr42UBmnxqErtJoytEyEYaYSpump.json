@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "San Inu",
+    "symbol": "SAN",
+    "pool": "DKT64GqsnUupQmmkX12gkDqLWKX7PGakJByogS1boB81",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T09:21:03.185981+00:00",
     "first_seen_at": "2026-12-18T09:21:03.186013+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T09:25:30.470895+00:00",
+      "price_usd": 1.895e-05,
+      "volume_m5": 7877.34
+    }
+  ],
   "link": "https://fomo.family/coin?address=DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T09:25:26.311955+00:00"
+  "scan": {
+    "id": 567,
+    "mint": "DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump",
+    "ts": "2026-12-18T09:25:31.035709+00:00",
+    "liquidity_usd": 7649.84,
+    "top10_pct": 15.60908698254719,
+    "h1_change_pct": -17.91,
+    "age_min": 4,
+    "verdict": "kill",
+    "reason": "liq $7.6K"
+  },
+  "updated_at": "2026-12-18T09:26:29.713313+00:00"
 }
