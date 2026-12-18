@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 591,
+      "ts": "2026-12-18T09:42:39.031367+00:00",
+      "kind": "scan_kill",
+      "mint": "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
+      "name": "Roaring Kitty",
+      "agent": "scanner",
+      "title": "Roaring Kitty",
+      "detail": "liq $7.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 590,
       "ts": "2026-12-18T09:30:17.294975+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 391,
-      "ts": "2026-12-13T05:13:14.842788+00:00",
-      "kind": "scan_kill",
-      "mint": "C5oupFbGFYvtbkqi2b8AUEY9JYFCaSgQcRq5WMYppump",
-      "name": "Gaia DR4 6840450861648293504",
-      "agent": "scanner",
-      "title": "Gaia DR4 6840450861648293504",
-      "detail": "liq $1.6K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T09:42:35.149949+00:00"
+  "updated_at": "2026-12-18T09:43:37.945343+00:00"
 }
