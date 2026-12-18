@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 573,
+      "ts": "2026-12-18T08:23:53.819039+00:00",
+      "kind": "scan_kill",
+      "mint": "8CaXtSFVkMpHDC8578YdTyDxAsRm524eLpu1Jbqwpump",
+      "name": "Effective Optimism",
+      "agent": "scanner",
+      "title": "Effective Optimism",
+      "detail": "liq $9.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 572,
       "ts": "2026-12-18T08:20:45.468411+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 373,
-      "ts": "2026-12-12T16:07:36.388434+00:00",
-      "kind": "scan_kill",
-      "mint": "GU3yjJy9ugMWkJAGaiPeN1PwnrH6W3XBdxXXw1LGg2fd",
-      "name": "The Swiftie Era",
-      "agent": "scanner",
-      "title": "The Swiftie Era",
-      "detail": "liq $9.9K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T08:23:50.314528+00:00"
+  "updated_at": "2026-12-18T08:25:25.570128+00:00"
 }

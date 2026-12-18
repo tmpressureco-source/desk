@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8CaXtSFVkMpHDC8578YdTyDxAsRm524eLpu1Jbqwpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Effective Optimism",
+    "symbol": "e/opt",
+    "pool": "G1Urssxh9WXHc8em2WnznPgyXphjQt9YkaFDPnFe6b3w",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:23:22.667447+00:00",
     "first_seen_at": "2026-12-18T08:23:22.667533+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:23:53.193298+00:00",
+      "price_usd": 2.631e-05,
+      "volume_m5": 445.71
+    }
+  ],
   "link": "https://fomo.family/coin?address=8CaXtSFVkMpHDC8578YdTyDxAsRm524eLpu1Jbqwpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:23:50.317272+00:00"
+  "scan": {
+    "id": 551,
+    "mint": "8CaXtSFVkMpHDC8578YdTyDxAsRm524eLpu1Jbqwpump",
+    "ts": "2026-12-18T08:23:53.818631+00:00",
+    "liquidity_usd": 9159.93,
+    "top10_pct": 81.06975754989912,
+    "h1_change_pct": 13.29,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.2K"
+  },
+  "updated_at": "2026-12-18T08:25:25.573853+00:00"
 }
