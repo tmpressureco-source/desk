@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 576,
+      "ts": "2026-12-18T08:34:21.467059+00:00",
+      "kind": "scan_kill",
+      "mint": "Bop3SkDjJJcWLKhZir81i83n4fbTDdXhcDNiVrTzry1T",
+      "name": "Pixel Goat",
+      "agent": "scanner",
+      "title": "Pixel Goat",
+      "detail": "liq $4",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 575,
       "ts": "2026-12-18T08:33:18.118116+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 376,
-      "ts": "2026-12-12T16:17:59.030186+00:00",
-      "kind": "scan_kill",
-      "mint": "WNmLVrsBydXwHBNR3km1K2HrVfE1wJvrsG5BEmrpump",
-      "name": "One Sniff Cat",
-      "agent": "scanner",
-      "title": "One Sniff Cat",
-      "detail": "liq $8.0K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T08:34:17.497733+00:00"
+  "updated_at": "2026-12-18T08:36:27.038380+00:00"
 }

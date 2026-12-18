@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Bop3SkDjJJcWLKhZir81i83n4fbTDdXhcDNiVrTzry1T",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Pixel Goat",
+    "symbol": "GOAT",
+    "pool": "BGxbACoeu1XAmyf3NZN8F35uT6vkYEhnzekPdqQYQq81",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:33:18.785775+00:00",
     "first_seen_at": "2026-12-18T08:33:18.785859+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:34:20.956024+00:00",
+      "price_usd": 2.866e-09,
+      "volume_m5": 78.94
+    }
+  ],
   "link": "https://fomo.family/coin?address=Bop3SkDjJJcWLKhZir81i83n4fbTDdXhcDNiVrTzry1T&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:34:17.500338+00:00"
+  "scan": {
+    "id": 554,
+    "mint": "Bop3SkDjJJcWLKhZir81i83n4fbTDdXhcDNiVrTzry1T",
+    "ts": "2026-12-18T08:34:21.466632+00:00",
+    "liquidity_usd": 3.7,
+    "top10_pct": 79.49952908810586,
+    "h1_change_pct": -85.26,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $4"
+  },
+  "updated_at": "2026-12-18T08:36:27.043843+00:00"
 }
