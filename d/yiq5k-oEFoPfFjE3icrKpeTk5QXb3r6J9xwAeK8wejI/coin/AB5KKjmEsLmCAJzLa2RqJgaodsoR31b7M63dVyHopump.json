@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump",
+    "name": "GRINCH 2",
+    "symbol": "GRINCH",
+    "pool": "6MryfdCUzoJCaPLHzornAAVRxEso3UUSSz62sVr4vkgm",
+    "chain": "solana",
+    "creator": "8L3i46t1Gf2csEDR7HdwSApyhjwVm7NorNR6Nun2Q7g5",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-18T12:27:54.224982+00:00",
+    "first_seen_at": "2026-12-18T12:27:54.225073+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T12:28:39.677404+00:00",
+      "price_usd": 2.332e-05,
+      "volume_m5": 7005.04
+    }
+  ],
+  "link": "https://fomo.family/coin?address=AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 613,
+    "mint": "AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump",
+    "ts": "2026-12-18T12:28:40.259592+00:00",
+    "liquidity_usd": 8599.71,
+    "top10_pct": 23.93453973282721,
+    "h1_change_pct": -10.06,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $8.6K"
+  },
+  "updated_at": "2026-12-18T12:30:14.815139+00:00"
+}

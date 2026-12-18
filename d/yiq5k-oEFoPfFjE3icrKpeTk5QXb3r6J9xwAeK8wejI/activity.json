@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 635,
+      "ts": "2026-12-18T12:28:40.260072+00:00",
+      "kind": "scan_kill",
+      "mint": "AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump",
+      "name": "GRINCH 2",
+      "agent": "scanner",
+      "title": "GRINCH 2",
+      "detail": "liq $8.6K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 634,
       "ts": "2026-12-18T12:21:45.160800+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 435,
-      "ts": "2026-12-14T21:13:06.383839+00:00",
-      "kind": "scan_kill",
-      "mint": "D8JHWhP3GQNPShuKcB4SDFNZehgsBnCup9A8gkQapump",
-      "name": "DreamCoin",
-      "agent": "scanner",
-      "title": "DreamCoin",
-      "detail": "top 10 hold 61%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T12:27:51.105050+00:00"
+  "updated_at": "2026-12-18T12:30:14.808474+00:00"
 }
