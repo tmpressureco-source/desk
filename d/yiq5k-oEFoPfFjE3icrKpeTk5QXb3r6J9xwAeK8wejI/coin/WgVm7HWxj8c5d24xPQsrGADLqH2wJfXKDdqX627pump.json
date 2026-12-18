@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "WgVm7HWxj8c5d24xPQsrGADLqH2wJfXKDdqX627pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Just Me Then",
+    "symbol": "SOLO",
+    "pool": "J4ZSoLndNcmq9eP45z98TC2Ziguhvdt3XNxZWMHn2SoJ",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T09:10:06.882729+00:00",
     "first_seen_at": "2026-12-18T09:10:06.882839+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T09:10:37.896410+00:00",
+      "price_usd": 8.802e-05,
+      "volume_m5": 1285.23
+    }
+  ],
   "link": "https://fomo.family/coin?address=WgVm7HWxj8c5d24xPQsrGADLqH2wJfXKDdqX627pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T09:10:34.901767+00:00"
+  "scan": {
+    "id": 564,
+    "mint": "WgVm7HWxj8c5d24xPQsrGADLqH2wJfXKDdqX627pump",
+    "ts": "2026-12-18T09:10:38.505629+00:00",
+    "liquidity_usd": 17519.79,
+    "top10_pct": 45.9467407361203,
+    "h1_change_pct": 11.61,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $17.5K"
+  },
+  "updated_at": "2026-12-18T09:12:59.804957+00:00"
 }
