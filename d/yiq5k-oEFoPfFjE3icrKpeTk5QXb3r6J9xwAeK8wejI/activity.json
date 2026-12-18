@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 632,
+      "ts": "2026-12-18T12:16:23.280596+00:00",
+      "kind": "scan_kill",
+      "mint": "DtgzSkewDjYFnysgzSfMfoaAskYp7CbDGczLhZwNpump",
+      "name": "Marvel Avengers: Doomsday",
+      "agent": "scanner",
+      "title": "Marvel Avengers: Doomsday",
+      "detail": "liq $9.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 631,
       "ts": "2026-12-18T12:14:22.613452+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 432,
-      "ts": "2026-12-14T20:13:51.503197+00:00",
-      "kind": "scan_kill",
-      "mint": "7SbwD8GN38RHXfUDAnsJNiAJM6LicH13LasjqiBQpump",
-      "name": "MustStopMurad",
-      "agent": "scanner",
-      "title": "MustStopMurad",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T12:16:04.872263+00:00"
+  "updated_at": "2026-12-18T12:17:07.762189+00:00"
 }

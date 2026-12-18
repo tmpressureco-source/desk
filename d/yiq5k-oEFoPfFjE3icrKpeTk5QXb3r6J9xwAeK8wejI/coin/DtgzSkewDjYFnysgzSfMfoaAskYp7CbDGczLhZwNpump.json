@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "DtgzSkewDjYFnysgzSfMfoaAskYp7CbDGczLhZwNpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Marvel Avengers: Doomsday",
+    "symbol": "DOOMSDAY",
+    "pool": "9Uw5nZuHhcmrTnrSZYPptgDvfP6A9GXbTnuozSHyadjt",
     "chain": "solana",
     "creator": "75Y27zRwUpVvFavqmySW86frJneSgf8icbsNE5gx1mh5",
     "creator_balance_at_migration": 30.9216590831277,
     "migrated_at": "2026-12-18T12:16:00.413290+00:00",
     "first_seen_at": "2026-12-18T12:16:00.413403+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T12:16:22.707993+00:00",
+      "price_usd": 2.574e-05,
+      "volume_m5": 638.9
+    }
+  ],
   "link": "https://fomo.family/coin?address=DtgzSkewDjYFnysgzSfMfoaAskYp7CbDGczLhZwNpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T12:16:04.875068+00:00"
+  "scan": {
+    "id": 610,
+    "mint": "DtgzSkewDjYFnysgzSfMfoaAskYp7CbDGczLhZwNpump",
+    "ts": "2026-12-18T12:16:23.280144+00:00",
+    "liquidity_usd": 9039.82,
+    "top10_pct": 77.60280822622845,
+    "h1_change_pct": 8.37,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $9.0K"
+  },
+  "updated_at": "2026-12-18T12:17:07.764894+00:00"
 }
