@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5s9X4pkh45pvJyrqpT7iB1KJEVCsf6XSWHmbzx9hpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Freaky Runner Coin",
+    "symbol": "RUNNER",
+    "pool": "3QVXh7ckCLdZxGQUANBEPionJALcFBDcYtdnhDPe4tJT",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T10:04:47.083254+00:00",
     "first_seen_at": "2026-12-18T10:04:47.083386+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:04:58.000708+00:00",
+      "price_usd": 8.447e-08,
+      "volume_m5": 278.94
+    }
+  ],
   "link": "https://fomo.family/coin?address=5s9X4pkh45pvJyrqpT7iB1KJEVCsf6XSWHmbzx9hpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:04:55.143963+00:00"
+  "scan": {
+    "id": 574,
+    "mint": "5s9X4pkh45pvJyrqpT7iB1KJEVCsf6XSWHmbzx9hpump",
+    "ts": "2026-12-18T10:04:58.512034+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 96.9568348471023,
+    "h1_change_pct": -94.64,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 97%"
+  },
+  "updated_at": "2026-12-18T10:05:57.938800+00:00"
 }
