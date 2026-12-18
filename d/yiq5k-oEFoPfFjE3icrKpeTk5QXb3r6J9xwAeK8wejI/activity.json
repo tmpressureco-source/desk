@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 553,
+      "ts": "2026-12-18T07:27:13.785902+00:00",
+      "kind": "scan_kill",
+      "mint": "BXU2qcStBMZGZ1RTqX7o4VTg3vU6awm6VaBppG1Zpump",
+      "name": "Toly-SAN",
+      "agent": "scanner",
+      "title": "Toly-SAN",
+      "detail": "top 10 hold 53%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 552,
       "ts": "2026-12-18T07:25:13.109973+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 353,
-      "ts": "2026-12-12T03:12:32.552333+00:00",
-      "kind": "scan_kill",
-      "mint": "9wc5f6oZkzEiVYRqmMs6wQeeotpHgPnKZzz8radCpump",
-      "name": "America\u2019s Warrior",
-      "agent": "scanner",
-      "title": "America\u2019s Warrior",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:26:26.571542+00:00"
+  "updated_at": "2026-12-18T07:27:29.230726+00:00"
 }
