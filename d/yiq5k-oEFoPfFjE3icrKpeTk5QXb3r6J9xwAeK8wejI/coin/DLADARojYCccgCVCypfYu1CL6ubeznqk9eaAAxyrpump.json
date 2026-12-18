@@ -1,18 +1,24 @@
 {
   "coin": {
     "mint": "DLADARojYCccgCVCypfYu1CL6ubeznqk9eaAAxyrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "USMS",
+    "symbol": "USMS",
+    "pool": "EzaTYzu3avMChbMyQYeLeSqDg2KFoLnkNDhSf7sPEemB",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T09:46:01.654314+00:00",
     "first_seen_at": "2026-12-18T09:46:01.654417+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T09:46:05.194193+00:00",
+      "price_usd": 2.294e-10,
+      "volume_m5": 19.96
+    }
+  ],
   "link": "https://fomo.family/coin?address=DLADARojYCccgCVCypfYu1CL6ubeznqk9eaAAxyrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
   "scan": null,
-  "updated_at": "2026-12-18T09:46:01.661105+00:00"
+  "updated_at": "2026-12-18T09:47:04.601618+00:00"
 }

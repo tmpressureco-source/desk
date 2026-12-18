@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 592,
+      "ts": "2026-12-18T09:46:05.193786+00:00",
+      "kind": "scan_kill",
+      "mint": "GgseRu1JFCFWkYy8wfWQSSWNDuWxaF9pxZxqCs4dxDyH",
+      "name": "Hermes",
+      "agent": "scanner",
+      "title": "Hermes",
+      "detail": "liq $9.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 591,
       "ts": "2026-12-18T09:42:39.031367+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 392,
-      "ts": "2026-12-13T05:13:15.211851+00:00",
-      "kind": "scan_kill",
-      "mint": "5MRrpmrdbMF9PHb3Nfuk4LRnG2VyhLxN6Py83n2nhqy1",
-      "name": "MM Coin",
-      "agent": "scanner",
-      "title": "MM Coin",
-      "detail": "liq $1.1K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T09:46:01.658376+00:00"
+  "updated_at": "2026-12-18T09:47:04.599011+00:00"
 }

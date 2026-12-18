@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GgseRu1JFCFWkYy8wfWQSSWNDuWxaF9pxZxqCs4dxDyH",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Hermes",
+    "symbol": "HERMES",
+    "pool": "6xDM3ib7PwCcGFjPhzPuL28Jj1T2ZMQ7xsPtrWMnuNjt",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T09:43:37.412616+00:00",
     "first_seen_at": "2026-12-18T09:43:37.412723+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T09:46:04.670923+00:00",
+      "price_usd": 2.589e-05,
+      "volume_m5": 2516.39
+    }
+  ],
   "link": "https://fomo.family/coin?address=GgseRu1JFCFWkYy8wfWQSSWNDuWxaF9pxZxqCs4dxDyH&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T09:46:01.661349+00:00"
+  "scan": {
+    "id": 570,
+    "mint": "GgseRu1JFCFWkYy8wfWQSSWNDuWxaF9pxZxqCs4dxDyH",
+    "ts": "2026-12-18T09:46:05.193330+00:00",
+    "liquidity_usd": 9068.72,
+    "top10_pct": 77.59648696592546,
+    "h1_change_pct": 12.76,
+    "age_min": 2,
+    "verdict": "kill",
+    "reason": "liq $9.1K"
+  },
+  "updated_at": "2026-12-18T09:47:04.601878+00:00"
 }
