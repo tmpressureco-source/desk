@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Bulltra",
+    "symbol": "BULLTRA",
+    "pool": "7UcaFz4Hc8EyGEQykbg8yTpUdGzj5LWuW5hahDfyfJ4T",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T10:57:58.407385+00:00",
     "first_seen_at": "2026-12-18T10:57:58.407479+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:58:33.435695+00:00",
+      "price_usd": 2.294e-05,
+      "volume_m5": 100.64
+    }
+  ],
   "link": "https://fomo.family/coin?address=9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:58:30.395481+00:00"
+  "scan": {
+    "id": 593,
+    "mint": "9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump",
+    "ts": "2026-12-18T10:58:34.129552+00:00",
+    "liquidity_usd": 8478.15,
+    "top10_pct": 74.32413574862414,
+    "h1_change_pct": 2.66,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $8.5K"
+  },
+  "updated_at": "2026-12-18T10:59:33.365391+00:00"
 }

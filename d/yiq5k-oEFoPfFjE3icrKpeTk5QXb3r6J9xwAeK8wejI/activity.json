@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 615,
+      "ts": "2026-12-18T10:58:34.130088+00:00",
+      "kind": "scan_kill",
+      "mint": "9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump",
+      "name": "Bulltra",
+      "agent": "scanner",
+      "title": "Bulltra",
+      "detail": "liq $8.5K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 614,
       "ts": "2026-12-18T10:52:01.952540+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 415,
-      "ts": "2026-12-14T06:07:52.615004+00:00",
-      "kind": "scan_kill",
-      "mint": "Hw8m2ndYFybD8eXumrNUgcBhX7F5kFz9DzUYk9XBZqia",
-      "name": "Inscribe.codes",
-      "agent": "scanner",
-      "title": "Inscribe.codes",
-      "detail": "liq $8.2K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:58:30.390978+00:00"
+  "updated_at": "2026-12-18T10:59:33.362346+00:00"
 }
