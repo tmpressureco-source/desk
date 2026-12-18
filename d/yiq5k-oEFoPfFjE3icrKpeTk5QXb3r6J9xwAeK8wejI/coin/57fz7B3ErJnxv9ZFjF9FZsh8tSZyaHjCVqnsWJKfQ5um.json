@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "57fz7B3ErJnxv9ZFjF9FZsh8tSZyaHjCVqnsWJKfQ5um",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Quantum Panic",
+    "symbol": "QPANIC",
+    "pool": "6sRUrVwhhNbXLkyS78xXNNrAzVNEeNBwCTK23yJtAssd",
     "chain": "solana",
     "creator": "HqRxdbUku3CdKkRPkTqQgcU6YdwmZvocUWmSR9i7Btqj",
     "creator_balance_at_migration": 35.9762244613569,
     "migrated_at": "2026-12-18T13:25:10.500487+00:00",
     "first_seen_at": "2026-12-18T13:25:10.500585+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:25:38.340544+00:00",
+      "price_usd": 3.191e-05,
+      "volume_m5": 1054.42
+    }
+  ],
   "link": "https://fomo.family/coin?address=57fz7B3ErJnxv9ZFjF9FZsh8tSZyaHjCVqnsWJKfQ5um&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:25:35.459942+00:00"
+  "scan": {
+    "id": 635,
+    "mint": "57fz7B3ErJnxv9ZFjF9FZsh8tSZyaHjCVqnsWJKfQ5um",
+    "ts": "2026-12-18T13:25:38.881742+00:00",
+    "liquidity_usd": 10137.32,
+    "top10_pct": 80.11562643109752,
+    "h1_change_pct": 39.96,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10.1K"
+  },
+  "updated_at": "2026-12-18T13:26:38.271591+00:00"
 }
