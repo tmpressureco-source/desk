@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CyWDast2qjX2BdT4HxyFZBmt9x7RDuavejRxLRcrpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Claudia",
+    "symbol": "claudia",
+    "pool": "GMnvh8e8zgSfiMwE3QLDqKBbPKHjN9G7ZcZ6idHStYmf",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:17:12.028491+00:00",
     "first_seen_at": "2026-12-18T08:17:12.028562+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:17:37.662936+00:00",
+      "price_usd": 1.863e-08,
+      "volume_m5": 111.78
+    }
+  ],
   "link": "https://fomo.family/coin?address=CyWDast2qjX2BdT4HxyFZBmt9x7RDuavejRxLRcrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:17:34.480122+00:00"
+  "scan": {
+    "id": 547,
+    "mint": "CyWDast2qjX2BdT4HxyFZBmt9x7RDuavejRxLRcrpump",
+    "ts": "2026-12-18T08:17:37.992021+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.70781711531716,
+    "h1_change_pct": -98.89,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T08:18:37.082943+00:00"
 }

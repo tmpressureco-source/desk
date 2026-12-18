@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "PQC-Sakura",
+    "symbol": "PQCS",
+    "pool": "BCThgudRYBuSpXn1mZs4Mn13wguXRmCCrjwo6Hh3F16r",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:17:11.059308+00:00",
     "first_seen_at": "2026-12-18T08:17:11.059416+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:17:37.154168+00:00",
+      "price_usd": 2.702e-06,
+      "volume_m5": 1851.03
+    }
+  ],
   "link": "https://fomo.family/coin?address=3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:17:34.480353+00:00"
+  "scan": {
+    "id": 546,
+    "mint": "3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump",
+    "ts": "2026-12-18T08:17:37.662121+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.45628464343157,
+    "h1_change_pct": -36.73,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-18T08:18:37.083146+00:00"
 }
