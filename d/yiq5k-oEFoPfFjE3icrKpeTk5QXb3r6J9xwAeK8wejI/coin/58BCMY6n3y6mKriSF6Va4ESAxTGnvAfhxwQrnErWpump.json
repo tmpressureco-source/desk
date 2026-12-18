@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Variational",
+    "symbol": "VAR",
+    "pool": "77LK65tbgWV7FEbt68ZuQRtJMf1mmq1w3zHCPUdN62Qi",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T03:12:15.174099+00:00",
     "first_seen_at": "2026-12-18T03:12:15.174212+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T04:08:29.756243+00:00",
+      "price_usd": 3.078e-05,
+      "volume_m5": 37.66
+    }
+  ],
   "link": "https://fomo.family/coin?address=58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T04:08:26.432779+00:00"
+  "scan": {
+    "id": 511,
+    "mint": "58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump",
+    "ts": "2026-12-18T04:08:30.426301+00:00",
+    "liquidity_usd": 9990.35,
+    "top10_pct": 56.727500911648015,
+    "h1_change_pct": 33.79,
+    "age_min": 56,
+    "verdict": "kill",
+    "reason": "liq $10.0K"
+  },
+  "updated_at": "2026-12-18T04:09:29.659051+00:00"
 }

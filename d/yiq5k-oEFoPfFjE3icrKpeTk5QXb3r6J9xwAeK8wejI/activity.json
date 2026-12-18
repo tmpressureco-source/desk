@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 533,
+      "ts": "2026-12-18T04:08:30.426794+00:00",
+      "kind": "scan_kill",
+      "mint": "58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump",
+      "name": "Variational",
+      "agent": "scanner",
+      "title": "Variational",
+      "detail": "liq $10.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 532,
       "ts": "2026-12-18T02:10:33.988629+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 333,
-      "ts": "2026-12-11T16:07:36.968350+00:00",
-      "kind": "scan_kill",
-      "mint": "DtXLFvo3ksPXdYDD8L5Pvij7sbhGqBhYHLK1tPcLpump",
-      "name": "Silly Cat",
-      "agent": "scanner",
-      "title": "Silly Cat",
-      "detail": "liq $33",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T04:08:26.428428+00:00"
+  "updated_at": "2026-12-18T04:09:29.656592+00:00"
 }
