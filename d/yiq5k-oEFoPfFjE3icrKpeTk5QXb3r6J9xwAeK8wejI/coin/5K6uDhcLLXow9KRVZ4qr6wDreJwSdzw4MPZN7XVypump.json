@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "5K6uDhcLLXow9KRVZ4qr6wDreJwSdzw4MPZN7XVypump",
+    "name": "Christmas Competition Runner",
+    "symbol": "CCR",
+    "pool": "2UUCb2XhqSPp9w5a6qpvw257yqe1rmq6J74MFTfgpKUc",
+    "chain": "solana",
+    "creator": null,
+    "creator_balance_at_migration": null,
+    "migrated_at": "2026-12-18T07:28:05.988322+00:00",
+    "first_seen_at": "2026-12-18T07:28:05.988431+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T07:28:13.866789+00:00",
+      "price_usd": 1.88e-08,
+      "volume_m5": 197.73
+    }
+  ],
+  "link": "https://fomo.family/coin?address=5K6uDhcLLXow9KRVZ4qr6wDreJwSdzw4MPZN7XVypump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 532,
+    "mint": "5K6uDhcLLXow9KRVZ4qr6wDreJwSdzw4MPZN7XVypump",
+    "ts": "2026-12-18T07:28:14.500476+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.62866711494546,
+    "h1_change_pct": -98.8,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T07:28:31.917576+00:00"
+}
