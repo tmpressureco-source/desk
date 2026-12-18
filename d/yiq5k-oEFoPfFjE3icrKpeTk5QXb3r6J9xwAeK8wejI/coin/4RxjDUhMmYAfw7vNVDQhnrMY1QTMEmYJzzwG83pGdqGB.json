@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "4RxjDUhMmYAfw7vNVDQhnrMY1QTMEmYJzzwG83pGdqGB",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Radish",
+    "symbol": "Radish",
+    "pool": "9NrrQLTdVXfmrMiaJXAnZHYDRq6yWjURFa5Jr21NvBdJ",
     "chain": "solana",
     "creator": "1KqUNDtmzDUkiT6F6iZUdPjYAuaKWKh5rPpwTFTxguT",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T12:53:31.452807+00:00",
     "first_seen_at": "2026-12-18T12:53:31.452928+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T12:55:19.149736+00:00",
+      "price_usd": 5.962e-10,
+      "volume_m5": 41.17
+    }
+  ],
   "link": "https://fomo.family/coin?address=4RxjDUhMmYAfw7vNVDQhnrMY1QTMEmYJzzwG83pGdqGB&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T12:55:16.116785+00:00"
+  "scan": {
+    "id": 620,
+    "mint": "4RxjDUhMmYAfw7vNVDQhnrMY1QTMEmYJzzwG83pGdqGB",
+    "ts": "2026-12-18T12:55:19.664728+00:00",
+    "liquidity_usd": 2.27,
+    "top10_pct": 12.89516313518765,
+    "h1_change_pct": -98.61,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-18T12:56:19.063130+00:00"
 }
