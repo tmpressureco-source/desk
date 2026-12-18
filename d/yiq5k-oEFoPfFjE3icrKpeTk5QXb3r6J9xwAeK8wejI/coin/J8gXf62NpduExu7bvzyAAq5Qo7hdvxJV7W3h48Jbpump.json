@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "J8gXf62NpduExu7bvzyAAq5Qo7hdvxJV7W3h48Jbpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "WEMBY",
+    "symbol": "WEMBY",
+    "pool": "6jTrXeS1DxXk64hMSigjkBmQ9hTB8BZ8FX5F4XHNzfHu",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T09:18:48.500965+00:00",
     "first_seen_at": "2026-12-18T09:18:48.501054+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T09:21:03.266621+00:00",
+      "price_usd": 9.415e-09,
+      "volume_m5": 3113.56
+    }
+  ],
   "link": "https://fomo.family/coin?address=J8gXf62NpduExu7bvzyAAq5Qo7hdvxJV7W3h48Jbpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T09:21:00.571822+00:00"
+  "scan": {
+    "id": 566,
+    "mint": "J8gXf62NpduExu7bvzyAAq5Qo7hdvxJV7W3h48Jbpump",
+    "ts": "2026-12-18T09:21:03.886657+00:00",
+    "liquidity_usd": 46.19,
+    "top10_pct": 6.34336120155835,
+    "h1_change_pct": -98.9,
+    "age_min": 2,
+    "verdict": "kill",
+    "reason": "liq $46"
+  },
+  "updated_at": "2026-12-18T09:25:26.312610+00:00"
 }

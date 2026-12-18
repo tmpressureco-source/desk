@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 588,
+      "ts": "2026-12-18T09:21:03.887198+00:00",
+      "kind": "scan_kill",
+      "mint": "J8gXf62NpduExu7bvzyAAq5Qo7hdvxJV7W3h48Jbpump",
+      "name": "WEMBY",
+      "agent": "scanner",
+      "title": "WEMBY",
+      "detail": "liq $46",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 587,
       "ts": "2026-12-18T09:17:30.995680+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 388,
-      "ts": "2026-12-13T02:09:20.003205+00:00",
-      "kind": "scan_kill",
-      "mint": "2ajpcxPXqYJSUAXM8gAFPfBi8rqsBD5WQshzbrEtpump",
-      "name": "Imaginary Retirement Account",
-      "agent": "scanner",
-      "title": "Imaginary Retirement Account",
-      "detail": "liq $8.1K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T09:21:00.564372+00:00"
+  "updated_at": "2026-12-18T09:25:26.306715+00:00"
 }
