@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 619,
+      "ts": "2026-12-18T11:11:14.737423+00:00",
+      "kind": "scan_kill",
+      "mint": "7BVKq79jU6tg88LQ6CCDJps514p5zdnMAVjgUhVWpump",
+      "name": "Edgeball",
+      "agent": "scanner",
+      "title": "Edgeball",
+      "detail": "liq $9.8K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 618,
+      "ts": "2026-12-18T11:11:14.184682+00:00",
+      "kind": "scan_kill",
+      "mint": "Ep5uWSN68Y6xED2tunyU6GBUahfWtni84g5PdrrDpump",
+      "name": "Ep5uWSN6",
+      "agent": "scanner",
+      "title": "Ep5uWSN6",
+      "detail": "never qualified",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 617,
       "ts": "2026-12-18T11:07:49.106473+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 419,
-      "ts": "2026-12-14T14:09:36.986833+00:00",
-      "kind": "scan_kill",
-      "mint": "BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH",
-      "name": "SEALED\u2022RUNES",
-      "agent": "scanner",
-      "title": "SEALED\u2022RUNES",
-      "detail": "liq $14.5K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 418,
-      "ts": "2026-12-14T12:13:46.216387+00:00",
-      "kind": "scan_kill",
-      "mint": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
-      "name": "Inscribe",
-      "agent": "scanner",
-      "title": "Inscribe",
-      "detail": "liq $9.1K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T11:11:10.502521+00:00"
+  "updated_at": "2026-12-18T11:12:13.347798+00:00"
 }
