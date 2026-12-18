@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 595,
+      "ts": "2026-12-18T10:01:50.316807+00:00",
+      "kind": "scan_kill",
+      "mint": "EXsvesNNTo8bUNKRcgtibNktfyfp9U5BTnX2CLFMpump",
+      "name": "Blubinu",
+      "agent": "scanner",
+      "title": "Blubinu",
+      "detail": "top 10 hold 97%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 594,
       "ts": "2026-12-18T09:51:06.355886+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 395,
-      "ts": "2026-12-13T09:07:19.842889+00:00",
-      "kind": "scan_kill",
-      "mint": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
-      "name": "AI Frontier",
-      "agent": "scanner",
-      "title": "AI Frontier",
-      "detail": "top 10 hold 31%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:01:46.932864+00:00"
+  "updated_at": "2026-12-18T10:02:49.773112+00:00"
 }
