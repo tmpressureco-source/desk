@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 606,
+      "ts": "2026-12-18T10:36:43.981194+00:00",
+      "kind": "scan_kill",
+      "mint": "D3jmbfveTF7yVGabDHvJQ6raHXztwsMs1VviQm23YVr9",
+      "name": "Shiny Rocket",
+      "agent": "scanner",
+      "title": "Shiny Rocket",
+      "detail": "liq $7",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 605,
       "ts": "2026-12-18T10:35:43.404284+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 406,
-      "ts": "2026-12-13T18:13:06.275773+00:00",
-      "kind": "scan_kill",
-      "mint": "6HaMimoCPDwZgpd3uq9jiwP5BzfTBPD8oM8hh1Kzpump",
-      "name": "juan",
-      "agent": "scanner",
-      "title": "juan",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:36:14.194486+00:00"
+  "updated_at": "2026-12-18T10:37:16.957828+00:00"
 }

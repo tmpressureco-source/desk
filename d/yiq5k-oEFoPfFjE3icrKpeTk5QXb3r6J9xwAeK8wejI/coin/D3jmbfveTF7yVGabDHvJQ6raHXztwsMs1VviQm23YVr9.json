@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "D3jmbfveTF7yVGabDHvJQ6raHXztwsMs1VviQm23YVr9",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Shiny Rocket",
+    "symbol": "SHINYROC",
+    "pool": "7M2w1kKoxmZmarAgx1XCs2kvwKGQM3M3yzDcewMRuW8z",
     "chain": "solana",
     "creator": "7JXZxeQ2TUjJyZw1mdME2GYNeWvyUE6SmiSw39NJMxZs",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T10:35:46.150360+00:00",
     "first_seen_at": "2026-12-18T10:35:46.150447+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:36:43.490557+00:00",
+      "price_usd": 2.008e-08,
+      "volume_m5": 0.71
+    }
+  ],
   "link": "https://fomo.family/coin?address=D3jmbfveTF7yVGabDHvJQ6raHXztwsMs1VviQm23YVr9&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:36:14.197163+00:00"
+  "scan": {
+    "id": 584,
+    "mint": "D3jmbfveTF7yVGabDHvJQ6raHXztwsMs1VviQm23YVr9",
+    "ts": "2026-12-18T10:36:43.980751+00:00",
+    "liquidity_usd": 6.61,
+    "top10_pct": 91.80788918710604,
+    "h1_change_pct": 43.43,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $7"
+  },
+  "updated_at": "2026-12-18T10:37:16.960509+00:00"
 }
