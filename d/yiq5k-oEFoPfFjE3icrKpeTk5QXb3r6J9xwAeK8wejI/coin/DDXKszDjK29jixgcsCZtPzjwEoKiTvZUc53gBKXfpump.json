@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "DDXKszDjK29jixgcsCZtPzjwEoKiTvZUc53gBKXfpump",
+    "name": "Two angry cherry",
+    "symbol": "TAC",
+    "pool": "2zUBp89aXkPXy4THW1s2UzroEy9eJgpQ3bhi1EEuqD8R",
+    "chain": "solana",
+    "creator": null,
+    "creator_balance_at_migration": null,
+    "migrated_at": "2026-12-18T07:14:45.815017+00:00",
+    "first_seen_at": "2026-12-18T07:14:45.815103+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T07:15:10.080085+00:00",
+      "price_usd": 5.368e-09,
+      "volume_m5": 261.54
+    }
+  ],
+  "link": "https://fomo.family/coin?address=DDXKszDjK29jixgcsCZtPzjwEoKiTvZUc53gBKXfpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 529,
+    "mint": "DDXKszDjK29jixgcsCZtPzjwEoKiTvZUc53gBKXfpump",
+    "ts": "2026-12-18T07:15:10.434108+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.0003580175885,
+    "h1_change_pct": -99.66,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-18T07:16:51.567648+00:00"
+}

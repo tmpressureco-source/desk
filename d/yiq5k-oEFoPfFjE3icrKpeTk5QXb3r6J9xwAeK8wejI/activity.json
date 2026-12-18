@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 551,
+      "ts": "2026-12-18T07:15:10.434610+00:00",
+      "kind": "scan_kill",
+      "mint": "DDXKszDjK29jixgcsCZtPzjwEoKiTvZUc53gBKXfpump",
+      "name": "Two angry cherry",
+      "agent": "scanner",
+      "title": "Two angry cherry",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 550,
+      "ts": "2026-12-18T07:15:10.079685+00:00",
+      "kind": "scan_kill",
+      "mint": "ArnSD35vu79WTSP1fmsLnHvXtVF5t74xVBBkUBLQpump",
+      "name": "SpecialEducationalNeedDisability",
+      "agent": "scanner",
+      "title": "SpecialEducationalNeedDisability",
+      "detail": "liq $8.8K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 549,
       "ts": "2026-12-18T07:10:09.450560+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 351,
-      "ts": "2026-12-12T02:12:28.136737+00:00",
-      "kind": "scan_kill",
-      "mint": "4xZe4Dcv4vgAmNmZreah7VGdJpxU23cqkNmwnrrJpump",
-      "name": "claude the alligator",
-      "agent": "scanner",
-      "title": "claude the alligator",
-      "detail": "top 10 hold 96%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 350,
-      "ts": "2026-12-12T02:12:27.777844+00:00",
-      "kind": "scan_kill",
-      "mint": "7n61sAyeeF2TXQTgQeSiydSVSykF47ecUSuHSKzUpump",
-      "name": "America\u2019s Warrior",
-      "agent": "scanner",
-      "title": "America\u2019s Warrior",
-      "detail": "liq $7.6K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:14:29.192517+00:00"
+  "updated_at": "2026-12-18T07:16:51.565114+00:00"
 }

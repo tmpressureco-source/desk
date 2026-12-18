@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "ArnSD35vu79WTSP1fmsLnHvXtVF5t74xVBBkUBLQpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SpecialEducationalNeedDisability",
+    "symbol": "SEND",
+    "pool": "CHBsrDPApA65P98wxmmZGM8nf9uF9CkzNBd8qkptsnee",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T07:14:10.076192+00:00",
     "first_seen_at": "2026-12-18T07:14:10.076310+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T07:15:09.540917+00:00",
+      "price_usd": 2.441e-05,
+      "volume_m5": 3067.08
+    }
+  ],
   "link": "https://fomo.family/coin?address=ArnSD35vu79WTSP1fmsLnHvXtVF5t74xVBBkUBLQpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T07:14:29.195165+00:00"
+  "scan": {
+    "id": 528,
+    "mint": "ArnSD35vu79WTSP1fmsLnHvXtVF5t74xVBBkUBLQpump",
+    "ts": "2026-12-18T07:15:10.079233+00:00",
+    "liquidity_usd": 8830.75,
+    "top10_pct": 29.059664088383165,
+    "h1_change_pct": 6.64,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $8.8K"
+  },
+  "updated_at": "2026-12-18T07:16:51.567982+00:00"
 }
