@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 584,
+      "ts": "2026-12-18T09:05:15.182340+00:00",
+      "kind": "scan_kill",
+      "mint": "AmgeRZz7VqeUQGnn2XyZdQMckMS9MRmXcJV8P8crpump",
+      "name": "Marvel Avengers: Doomsday",
+      "agent": "scanner",
+      "title": "Marvel Avengers: Doomsday",
+      "detail": "liq $1",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 583,
       "ts": "2026-12-18T08:56:07.093615+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 384,
-      "ts": "2026-12-13T00:06:05.014365+00:00",
-      "kind": "scan_kill",
-      "mint": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
-      "name": "December Intern",
-      "agent": "scanner",
-      "title": "December Intern",
-      "detail": "liq $19.0K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T09:05:11.851026+00:00"
+  "updated_at": "2026-12-18T09:06:14.563633+00:00"
 }
