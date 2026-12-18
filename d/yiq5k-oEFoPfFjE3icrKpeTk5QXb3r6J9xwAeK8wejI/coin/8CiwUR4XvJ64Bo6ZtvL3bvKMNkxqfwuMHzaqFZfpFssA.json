@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8CiwUR4XvJ64Bo6ZtvL3bvKMNkxqfwuMHzaqFZfpFssA",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "TEST",
+    "symbol": "TEST",
+    "pool": "DE99HPrGgzadgrFNc3zqD4XgXUpg6dj5rrbD7btFhKvy",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T10:31:59.805973+00:00",
     "first_seen_at": "2026-12-18T10:31:59.806084+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:32:40.295654+00:00",
+      "price_usd": 6.481e-06,
+      "volume_m5": 10.99
+    }
+  ],
   "link": "https://fomo.family/coin?address=8CiwUR4XvJ64Bo6ZtvL3bvKMNkxqfwuMHzaqFZfpFssA&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:32:02.646031+00:00"
+  "scan": {
+    "id": 577,
+    "mint": "8CiwUR4XvJ64Bo6ZtvL3bvKMNkxqfwuMHzaqFZfpFssA",
+    "ts": "2026-12-18T10:32:40.656378+00:00",
+    "liquidity_usd": 2660.36,
+    "top10_pct": 100.0,
+    "h1_change_pct": 1.64,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $2.7K"
+  },
+  "updated_at": "2026-12-18T10:33:05.421453+00:00"
 }
