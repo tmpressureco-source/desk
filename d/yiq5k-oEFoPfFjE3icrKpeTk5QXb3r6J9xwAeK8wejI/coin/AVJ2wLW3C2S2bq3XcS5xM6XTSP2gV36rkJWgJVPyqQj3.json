@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "AVJ2wLW3C2S2bq3XcS5xM6XTSP2gV36rkJWgJVPyqQj3",
+    "name": "Ai Kinetic",
+    "symbol": "Ai kinetic",
+    "pool": "Aej71i3WALaanMbbwVVzMhwJcsQMWkQTK5tA5nfdNSwN",
+    "chain": "solana",
+    "creator": "B3pW8iJsWgQrApUmYj7G2xU628668yMDJcAFyNeAAgG7",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-18T12:35:05.189371+00:00",
+    "first_seen_at": "2026-12-18T12:35:05.189467+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T12:35:34.500344+00:00",
+      "price_usd": 1.059e-08,
+      "volume_m5": null
+    }
+  ],
+  "link": "https://fomo.family/coin?address=AVJ2wLW3C2S2bq3XcS5xM6XTSP2gV36rkJWgJVPyqQj3&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 615,
+    "mint": "AVJ2wLW3C2S2bq3XcS5xM6XTSP2gV36rkJWgJVPyqQj3",
+    "ts": "2026-12-18T12:35:35.002697+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.80971559080679,
+    "h1_change_pct": 130.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T12:35:55.550871+00:00"
+}
