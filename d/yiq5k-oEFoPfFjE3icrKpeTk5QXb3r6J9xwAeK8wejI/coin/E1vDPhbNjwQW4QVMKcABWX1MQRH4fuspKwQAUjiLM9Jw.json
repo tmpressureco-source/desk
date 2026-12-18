@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "E1vDPhbNjwQW4QVMKcABWX1MQRH4fuspKwQAUjiLM9Jw",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Wild Donut",
+    "symbol": "DONUT",
+    "pool": "3Lj7emqZ9qQLs2sE6AeWWmfUTQhkTXMLWVjxSarRPoCx",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T06:38:05.747994+00:00",
     "first_seen_at": "2026-12-18T06:38:05.748078+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T06:39:01.757637+00:00",
+      "price_usd": 5.204e-09,
+      "volume_m5": 125.6
+    }
+  ],
   "link": "https://fomo.family/coin?address=E1vDPhbNjwQW4QVMKcABWX1MQRH4fuspKwQAUjiLM9Jw&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T06:38:59.322569+00:00"
+  "scan": {
+    "id": 519,
+    "mint": "E1vDPhbNjwQW4QVMKcABWX1MQRH4fuspKwQAUjiLM9Jw",
+    "ts": "2026-12-18T06:39:02.385332+00:00",
+    "liquidity_usd": 5.95,
+    "top10_pct": 77.7575055712141,
+    "h1_change_pct": -83.32,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6"
+  },
+  "updated_at": "2026-12-18T06:40:01.684936+00:00"
 }
