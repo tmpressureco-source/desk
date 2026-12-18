@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": 660,
+      "ts": "2026-12-18T13:26:42.142575+00:00",
+      "kind": "scan_kill",
+      "mint": "69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f",
+      "name": "\u304f\u307e\u30e2\u30f3",
+      "agent": "scanner",
+      "title": "\u304f\u307e\u30e2\u30f3",
+      "detail": "top 10 hold 42%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 659,
+      "ts": "2026-12-18T13:26:41.803536+00:00",
+      "kind": "scan_kill",
+      "mint": "BjeChXgfqFsqYXCSMqdAGbfYAqRfqMoeMvpKjp5Qpump",
+      "name": "PepeVSEveryone",
+      "agent": "scanner",
+      "title": "PepeVSEveryone",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 658,
+      "ts": "2026-12-18T13:26:41.474445+00:00",
+      "kind": "scan_kill",
+      "mint": "rsjQsFmYivYfgQuB53JxqPYoKUMSd1aZaPUuYHEpump",
+      "name": "PepeVSEveryone",
+      "agent": "scanner",
+      "title": "PepeVSEveryone",
+      "detail": "top 10 hold 98%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 657,
       "ts": "2026-12-18T13:25:38.882352+00:00",
       "kind": "scan_kill",
@@ -2757,49 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 460,
-      "ts": "2026-12-15T16:08:23.154842+00:00",
-      "kind": "scan_kill",
-      "mint": "EeDcgY6uJXLGKSF22uQKUqCvC8HH7Pc92Hk2qZ6npump",
-      "name": "Solarcoin",
-      "agent": "scanner",
-      "title": "Solarcoin",
-      "detail": "top 10 hold 46%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 459,
-      "ts": "2026-12-15T16:06:34.832359+00:00",
-      "kind": "scan_kill",
-      "mint": "BxdDUSoCusyMrKdD54icwEXNyj3uj5p8EhHVpqu6pump",
-      "name": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
-      "agent": "scanner",
-      "title": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
-      "detail": "liq $8",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 458,
-      "ts": "2026-12-15T15:13:26.746528+00:00",
-      "kind": "scan_kill",
-      "mint": "HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43",
-      "name": "Looksmaxing",
-      "agent": "scanner",
-      "title": "Looksmaxing",
-      "detail": "liq $8.4K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T13:26:38.268154+00:00"
+  "updated_at": "2026-12-18T13:28:19.495578+00:00"
 }

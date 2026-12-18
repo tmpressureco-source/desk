@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "\u304f\u307e\u30e2\u30f3",
+    "symbol": "KUMAMON",
+    "pool": "ECiww4dbiZfX3pk2BnCLpDGYEtUrDHQYP9d25gxuDxBr",
     "chain": "solana",
     "creator": "CVq4JmZRMjTEMyqaakegwr7eHegSgV9jc8hAQUUYqFvu",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T13:26:21.017678+00:00",
     "first_seen_at": "2026-12-18T13:26:21.017794+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:26:41.804060+00:00",
+      "price_usd": 1.327e-05,
+      "volume_m5": 34049.83
+    }
+  ],
   "link": "https://fomo.family/coin?address=69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:26:38.271084+00:00"
+  "scan": {
+    "id": 638,
+    "mint": "69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f",
+    "ts": "2026-12-18T13:26:42.142134+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 41.50039726768453,
+    "h1_change_pct": 288.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 42%"
+  },
+  "updated_at": "2026-12-18T13:28:19.499989+00:00"
 }

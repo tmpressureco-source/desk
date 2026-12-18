@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "rsjQsFmYivYfgQuB53JxqPYoKUMSd1aZaPUuYHEpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "PepeVSEveryone",
+    "symbol": "PepeVE",
+    "pool": "5YrcoCmMX7fGmQD6atYTLTwa9E7pn6tkHZe1YMxcw6Z",
     "chain": "solana",
     "creator": "HLzdGKbAuywgtaws1dktnmoUQYi5GFYAkojbZF9KUDS8",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T13:26:15.979917+00:00",
     "first_seen_at": "2026-12-18T13:26:15.980053+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:26:40.895146+00:00",
+      "price_usd": 5.212e-09,
+      "volume_m5": 216.02
+    }
+  ],
   "link": "https://fomo.family/coin?address=rsjQsFmYivYfgQuB53JxqPYoKUMSd1aZaPUuYHEpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:26:38.271460+00:00"
+  "scan": {
+    "id": 636,
+    "mint": "rsjQsFmYivYfgQuB53JxqPYoKUMSd1aZaPUuYHEpump",
+    "ts": "2026-12-18T13:26:41.473990+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.46833504024005,
+    "h1_change_pct": -99.66,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 98%"
+  },
+  "updated_at": "2026-12-18T13:28:19.500522+00:00"
 }
