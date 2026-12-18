@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "CdiCxtsdPb3joWy8odgqdWdCpaqRP2MJaNnJQzSFpump",
+    "name": "DICE",
+    "symbol": "DICE",
+    "pool": "EPdBhkGgwcKDwBed9NStNpff5VeEWcuk8oFXRCAHBjTA",
+    "chain": "solana",
+    "creator": "HReVnQbhx51kCBwcTWyCvxJ7kifLV7EpZnnJJ488AmR",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-18T13:16:25.811866+00:00",
+    "first_seen_at": "2026-12-18T13:16:25.811949+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T13:16:26.488085+00:00",
+      "price_usd": 3.425e-08,
+      "volume_m5": 205.84
+    }
+  ],
+  "link": "https://fomo.family/coin?address=CdiCxtsdPb3joWy8odgqdWdCpaqRP2MJaNnJQzSFpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 629,
+    "mint": "CdiCxtsdPb3joWy8odgqdWdCpaqRP2MJaNnJQzSFpump",
+    "ts": "2026-12-18T13:16:26.817645+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.99882037175654,
+    "h1_change_pct": -97.78,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T13:17:25.819609+00:00"
+}
