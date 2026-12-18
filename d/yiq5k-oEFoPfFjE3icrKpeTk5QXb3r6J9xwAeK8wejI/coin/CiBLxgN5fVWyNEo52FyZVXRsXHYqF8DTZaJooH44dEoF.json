@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "CiBLxgN5fVWyNEo52FyZVXRsXHYqF8DTZaJooH44dEoF",
+    "name": "Starbucks Corporation",
+    "symbol": "STARBUCKS",
+    "pool": "6DKXnhAVykT16dWzQZL1D8CVcWMq9cphQaNTTrATNfBg",
+    "chain": "solana",
+    "creator": null,
+    "creator_balance_at_migration": null,
+    "migrated_at": "2026-12-18T07:09:29.735628+00:00",
+    "first_seen_at": "2026-12-18T07:09:29.735713+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T07:10:08.765082+00:00",
+      "price_usd": 3.213e-05,
+      "volume_m5": 922.64
+    }
+  ],
+  "link": "https://fomo.family/coin?address=CiBLxgN5fVWyNEo52FyZVXRsXHYqF8DTZaJooH44dEoF&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 527,
+    "mint": "CiBLxgN5fVWyNEo52FyZVXRsXHYqF8DTZaJooH44dEoF",
+    "ts": "2026-12-18T07:10:09.450202+00:00",
+    "liquidity_usd": 10245.44,
+    "top10_pct": 79.1337260939371,
+    "h1_change_pct": 38.34,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10.2K"
+  },
+  "updated_at": "2026-12-18T07:10:18.577695+00:00"
+}

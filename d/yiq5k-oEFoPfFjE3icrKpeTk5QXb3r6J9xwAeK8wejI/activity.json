@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 549,
+      "ts": "2026-12-18T07:10:09.450560+00:00",
+      "kind": "scan_kill",
+      "mint": "CiBLxgN5fVWyNEo52FyZVXRsXHYqF8DTZaJooH44dEoF",
+      "name": "Starbucks Corporation",
+      "agent": "scanner",
+      "title": "Starbucks Corporation",
+      "detail": "liq $10.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 548,
       "ts": "2026-12-18T07:08:08.680658+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 349,
-      "ts": "2026-12-12T01:13:17.821989+00:00",
-      "kind": "scan_kill",
-      "mint": "BdRJZbPvEEmAc35qzRZoNiNXzCzJ4fu9uMTC5s7jpump",
-      "name": "MOON BUCK$",
-      "agent": "scanner",
-      "title": "MOON BUCK$",
-      "detail": "liq $10",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:09:16.167249+00:00"
+  "updated_at": "2026-12-18T07:10:18.574219+00:00"
 }
