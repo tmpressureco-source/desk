@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BZNCmFGMHPzFrMAXfPVAXXq6FALn2tHvzYT1QF19SKkB",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Elon's Dream",
+    "symbol": "DREAM",
+    "pool": "FSRdnbNvWvzLsY9t3dc9thcbccWFauuRDVLtVgD5XYuR",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:07:32.180933+00:00",
     "first_seen_at": "2026-12-18T08:07:32.181043+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:07:42.808501+00:00",
+      "price_usd": 3.324e-06,
+      "volume_m5": 7865.06
+    }
+  ],
   "link": "https://fomo.family/coin?address=BZNCmFGMHPzFrMAXfPVAXXq6FALn2tHvzYT1QF19SKkB&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:07:39.978853+00:00"
+  "scan": {
+    "id": 542,
+    "mint": "BZNCmFGMHPzFrMAXfPVAXXq6FALn2tHvzYT1QF19SKkB",
+    "ts": "2026-12-18T08:07:43.351418+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.58672166426325,
+    "h1_change_pct": 113.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T08:08:42.737469+00:00"
 }
