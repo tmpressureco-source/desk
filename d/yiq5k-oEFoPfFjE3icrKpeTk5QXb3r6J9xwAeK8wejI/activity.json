@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 649,
+      "ts": "2026-12-18T13:15:23.020385+00:00",
+      "kind": "scan_kill",
+      "mint": "DXQAYifRgHmmqe6kJBxEuTovfftRVTxTjhTCmwZWpump",
+      "name": "Gigabart",
+      "agent": "scanner",
+      "title": "Gigabart",
+      "detail": "liq $7.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 648,
       "ts": "2026-12-18T13:07:35.399775+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 449,
-      "ts": "2026-12-15T12:08:29.358733+00:00",
-      "kind": "system",
-      "mint": null,
-      "name": null,
-      "agent": "desk",
-      "title": "Ticket check",
-      "detail": "tickets bumped to $47.50 = 23.75% of stack",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T13:15:19.360738+00:00"
+  "updated_at": "2026-12-18T13:16:22.377878+00:00"
 }
