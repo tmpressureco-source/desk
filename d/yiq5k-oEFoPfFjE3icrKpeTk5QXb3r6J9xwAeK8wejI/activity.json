@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 607,
+      "ts": "2026-12-18T10:38:44.728693+00:00",
+      "kind": "scan_kill",
+      "mint": "FAaCaxrgD1BvxMXRxbubNHMSPWCSPjw737xVytVvTsc5",
+      "name": "Moon Dog",
+      "agent": "scanner",
+      "title": "Moon Dog",
+      "detail": "top 10 hold 96%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 606,
       "ts": "2026-12-18T10:36:43.981194+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 407,
-      "ts": "2026-12-13T21:15:22.830485+00:00",
-      "kind": "scan_kill",
-      "mint": "CFegm8pavg42JeqwqUU4E3uqQqvxrgmAhSvQpJRMpump",
-      "name": "Krypton Inu",
-      "agent": "scanner",
-      "title": "Krypton Inu",
-      "detail": "liq $14",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:38:19.872928+00:00"
+  "updated_at": "2026-12-18T10:40:35.582667+00:00"
 }
