@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 608,
+      "ts": "2026-12-18T10:43:29.510317+00:00",
+      "kind": "scan_kill",
+      "mint": "7AtKu8ffAYpebg7LfcxPscknZyS5Vn22LNchiX17pump",
+      "name": "goku coin",
+      "agent": "scanner",
+      "title": "goku coin",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 607,
       "ts": "2026-12-18T10:38:44.728693+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 408,
-      "ts": "2026-12-13T22:09:15.239400+00:00",
-      "kind": "scan_kill",
-      "mint": "B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump",
-      "name": "Maker",
-      "agent": "scanner",
-      "title": "Maker",
-      "detail": "liq $7.6K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:43:25.185195+00:00"
+  "updated_at": "2026-12-18T10:44:28.235294+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "7AtKu8ffAYpebg7LfcxPscknZyS5Vn22LNchiX17pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "goku coin",
+    "symbol": "sol",
+    "pool": "C771ZF3ehmAbP1k54CnQtLsPVzqPU3eAGR2kuoo27A8V",
     "chain": "solana",
     "creator": "psbuMPN8nsLzp9MWRuZ3p9dPvnSPPMDt2RzgRzJcAPM",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T10:40:38.445076+00:00",
     "first_seen_at": "2026-12-18T10:40:38.445121+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:43:28.941965+00:00",
+      "price_usd": 6.664e-10,
+      "volume_m5": 14.22
+    }
+  ],
   "link": "https://fomo.family/coin?address=7AtKu8ffAYpebg7LfcxPscknZyS5Vn22LNchiX17pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:43:25.189766+00:00"
+  "scan": {
+    "id": 586,
+    "mint": "7AtKu8ffAYpebg7LfcxPscknZyS5Vn22LNchiX17pump",
+    "ts": "2026-12-18T10:43:29.509792+00:00",
+    "liquidity_usd": 2.23,
+    "top10_pct": 22.33204042683215,
+    "h1_change_pct": -98.3,
+    "age_min": 2,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-18T10:44:28.238522+00:00"
 }
