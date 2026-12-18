@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "ZgGLqy2SQR3nRAK6TfjKA3AzpHUnP45RU6NmD3aTUUj",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "LEGO",
+    "symbol": "LEGO",
+    "pool": "4dhM6TJ3totQB5zn82quTQKGEgkGCSRHihtNDMkhP7Wo",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T06:48:50.106379+00:00",
     "first_seen_at": "2026-12-18T06:48:50.106473+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T06:49:28.326678+00:00",
+      "price_usd": 3.569e-06,
+      "volume_m5": 1417.01
+    }
+  ],
   "link": "https://fomo.family/coin?address=ZgGLqy2SQR3nRAK6TfjKA3AzpHUnP45RU6NmD3aTUUj&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T06:49:25.624773+00:00"
+  "scan": {
+    "id": 525,
+    "mint": "ZgGLqy2SQR3nRAK6TfjKA3AzpHUnP45RU6NmD3aTUUj",
+    "ts": "2026-12-18T06:49:28.897357+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 98.0418561066575,
+    "h1_change_pct": -17.31,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 98%"
+  },
+  "updated_at": "2026-12-18T06:51:20.194641+00:00"
 }
