@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "7ahMHZdwVQWCCiaGLUayXSjAei61XrMTpk5bZpumVPgJ",
+    "name": "Grab That Ass",
+    "symbol": "GTA",
+    "pool": "ABUgtx96DBxjxN3knpG9FSJ3eu3CtADy9pq16W7mJj2h",
+    "chain": "solana",
+    "creator": null,
+    "creator_balance_at_migration": null,
+    "migrated_at": "2026-12-18T10:06:00.897062+00:00",
+    "first_seen_at": "2026-12-18T10:06:00.897138+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T10:06:00.975221+00:00",
+      "price_usd": 1.77e-05,
+      "volume_m5": 2312.13
+    }
+  ],
+  "link": "https://fomo.family/coin?address=7ahMHZdwVQWCCiaGLUayXSjAei61XrMTpk5bZpumVPgJ&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 575,
+    "mint": "7ahMHZdwVQWCCiaGLUayXSjAei61XrMTpk5bZpumVPgJ",
+    "ts": "2026-12-18T10:06:01.571041+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 96.47859223193268,
+    "h1_change_pct": 316.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 96%"
+  },
+  "updated_at": "2026-12-18T10:07:00.903983+00:00"
+}

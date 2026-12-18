@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 597,
+      "ts": "2026-12-18T10:06:01.571419+00:00",
+      "kind": "scan_kill",
+      "mint": "7ahMHZdwVQWCCiaGLUayXSjAei61XrMTpk5bZpumVPgJ",
+      "name": "Grab That Ass",
+      "agent": "scanner",
+      "title": "Grab That Ass",
+      "detail": "top 10 hold 96%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 596,
       "ts": "2026-12-18T10:04:58.512456+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 397,
-      "ts": "2026-12-13T12:09:10.092175+00:00",
-      "kind": "scan_kill",
-      "mint": "FjvTpPVTSwChHg5zgdKiry1pKmTdHk17bW2Ykhjupump",
-      "name": "HDG",
-      "agent": "scanner",
-      "title": "HDG",
-      "detail": "liq $22",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:05:57.936100+00:00"
+  "updated_at": "2026-12-18T10:07:00.901136+00:00"
 }
