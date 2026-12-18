@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 565,
+      "ts": "2026-12-18T08:11:22.112294+00:00",
+      "kind": "scan_kill",
+      "mint": "3gP6Qhy3bbPSxSNH2WnD2eVFxmVMdseLwWS7F9Q4pump",
+      "name": "laptop",
+      "agent": "scanner",
+      "title": "laptop",
+      "detail": "liq $3",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 564,
       "ts": "2026-12-18T08:07:43.353121+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 365,
-      "ts": "2026-12-12T14:09:46.475457+00:00",
-      "kind": "scan_kill",
-      "mint": "6ueN27btm7D863WyDAHmobzN51CEFpZmW9rYie1vpump",
-      "name": "memevault.fun",
-      "agent": "scanner",
-      "title": "memevault.fun",
-      "detail": "never qualified",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T08:11:18.388490+00:00"
+  "updated_at": "2026-12-18T08:12:20.795456+00:00"
 }

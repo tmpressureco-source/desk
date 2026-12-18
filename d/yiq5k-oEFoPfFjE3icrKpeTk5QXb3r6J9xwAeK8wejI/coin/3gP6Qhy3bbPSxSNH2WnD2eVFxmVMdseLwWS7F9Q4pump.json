@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "3gP6Qhy3bbPSxSNH2WnD2eVFxmVMdseLwWS7F9Q4pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "laptop",
+    "symbol": "lptp",
+    "pool": "EwsqFLLHF2RE5v4WJn6tsWn88nnyRqYviwjPHSoCDT7y",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:10:18.383279+00:00",
     "first_seen_at": "2026-12-18T08:10:18.383312+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:11:21.430396+00:00",
+      "price_usd": 7.146e-10,
+      "volume_m5": 53.57
+    }
+  ],
   "link": "https://fomo.family/coin?address=3gP6Qhy3bbPSxSNH2WnD2eVFxmVMdseLwWS7F9Q4pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:11:18.391129+00:00"
+  "scan": {
+    "id": 543,
+    "mint": "3gP6Qhy3bbPSxSNH2WnD2eVFxmVMdseLwWS7F9Q4pump",
+    "ts": "2026-12-18T08:11:22.111859+00:00",
+    "liquidity_usd": 2.65,
+    "top10_pct": 23.6003343709248,
+    "h1_change_pct": -98.29,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $3"
+  },
+  "updated_at": "2026-12-18T08:12:20.798046+00:00"
 }
