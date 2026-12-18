@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 559,
+      "ts": "2026-12-18T07:38:04.394562+00:00",
+      "kind": "scan_kill",
+      "mint": "85LmoUosRmQ9gvhSv8hgxhPRD686Zf8sGczT28zbpump",
+      "name": "An arrow can only be shot",
+      "agent": "scanner",
+      "title": "An arrow can only be shot",
+      "detail": "liq $8.9K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 558,
       "ts": "2026-12-18T07:37:01.043103+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 359,
-      "ts": "2026-12-12T11:07:50.919921+00:00",
-      "kind": "scan_kill",
-      "mint": "4ywjcHWRxZNuk5r2crDjTXwvWjftrL85R8xXS5a8pump",
-      "name": "QuantumPepe Tribute Mayhem Coin",
-      "agent": "scanner",
-      "title": "QuantumPepe Tribute Mayhem Coin",
-      "detail": "liq $2",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:38:00.400274+00:00"
+  "updated_at": "2026-12-18T07:39:52.599754+00:00"
 }
