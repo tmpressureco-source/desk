@@ -1,0 +1,34 @@
+{
+  "coin": {
+    "mint": "HHQjZgffMLK4FFvDLDawMNjK4bTjRndcF3YqhMkCpump",
+    "name": "The Miracle Boy",
+    "symbol": "Arlo",
+    "pool": "2qZDgxBikwo7j4kau51KqizWDfZjLVqvpyp5ng8uUpqV",
+    "chain": "solana",
+    "creator": "AqJ84G8XyXYSC7muFShAAqGF64jafbeZcDSmEbukBXWz",
+    "creator_balance_at_migration": 0.0,
+    "migrated_at": "2026-12-18T12:35:58.742171+00:00",
+    "first_seen_at": "2026-12-18T12:35:58.742257+00:00"
+  },
+  "prices": [
+    {
+      "ts": "2026-12-18T12:36:35.085454+00:00",
+      "price_usd": 1.942e-05,
+      "volume_m5": 2708.23
+    }
+  ],
+  "link": "https://fomo.family/coin?address=HHQjZgffMLK4FFvDLDawMNjK4bTjRndcF3YqhMkCpump&chainId=1399811149&r=savipww&source=share_link",
+  "audit": null,
+  "scan": {
+    "id": 616,
+    "mint": "HHQjZgffMLK4FFvDLDawMNjK4bTjRndcF3YqhMkCpump",
+    "ts": "2026-12-18T12:36:35.599954+00:00",
+    "liquidity_usd": 7734.36,
+    "top10_pct": 26.31141358694551,
+    "h1_change_pct": -12.21,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $7.7K"
+  },
+  "updated_at": "2026-12-18T12:37:51.464616+00:00"
+}

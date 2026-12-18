@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 638,
+      "ts": "2026-12-18T12:36:35.600364+00:00",
+      "kind": "scan_kill",
+      "mint": "HHQjZgffMLK4FFvDLDawMNjK4bTjRndcF3YqhMkCpump",
+      "name": "The Miracle Boy",
+      "agent": "scanner",
+      "title": "The Miracle Boy",
+      "detail": "liq $7.7K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 637,
       "ts": "2026-12-18T12:35:35.003206+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 438,
-      "ts": "2026-12-15T01:13:11.679857+00:00",
-      "kind": "scan_kill",
-      "mint": "H6QwSwCo8Brr6K3gdgBVoPcU9nX6GeiM3XVyJnQkpump",
-      "name": "chair",
-      "agent": "scanner",
-      "title": "chair",
-      "detail": "liq $48",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T12:35:55.547920+00:00"
+  "updated_at": "2026-12-18T12:37:51.460265+00:00"
 }
