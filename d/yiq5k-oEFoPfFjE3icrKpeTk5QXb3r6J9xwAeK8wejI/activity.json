@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 558,
+      "ts": "2026-12-18T07:37:01.043103+00:00",
+      "kind": "scan_kill",
+      "mint": "5g7UTXAbwcN2TSdkrYVm5djnD7QnGzAVvzgogWRaea9P",
+      "name": "Anthropic | Official Team",
+      "agent": "scanner",
+      "title": "Anthropic | Official Team",
+      "detail": "liq $10.1K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 557,
       "ts": "2026-12-18T07:35:58.674131+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 358,
-      "ts": "2026-12-12T05:05:35.746999+00:00",
-      "kind": "scan_kill",
-      "mint": "4vMbDmq8sk1bEPaMV7vWrVHpLEuNjDNHPV41jbPKpump",
-      "name": "AURACOIN",
-      "agent": "scanner",
-      "title": "AURACOIN",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:36:57.575105+00:00"
+  "updated_at": "2026-12-18T07:38:00.400274+00:00"
 }

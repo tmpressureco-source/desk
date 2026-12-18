@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5g7UTXAbwcN2TSdkrYVm5djnD7QnGzAVvzgogWRaea9P",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Anthropic | Official Team",
+    "symbol": "Anthropic",
+    "pool": "2dkx1dfiqWinqbCDkYAibW7hPYTCHPH9d77XR1p8PTEo",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T07:36:18.993546+00:00",
     "first_seen_at": "2026-12-18T07:36:18.993628+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T07:37:00.475203+00:00",
+      "price_usd": 3.117e-05,
+      "volume_m5": 973.92
+    }
+  ],
   "link": "https://fomo.family/coin?address=5g7UTXAbwcN2TSdkrYVm5djnD7QnGzAVvzgogWRaea9P&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T07:36:57.577706+00:00"
+  "scan": {
+    "id": 536,
+    "mint": "5g7UTXAbwcN2TSdkrYVm5djnD7QnGzAVvzgogWRaea9P",
+    "ts": "2026-12-18T07:37:01.042676+00:00",
+    "liquidity_usd": 10063.69,
+    "top10_pct": 79.71273339292961,
+    "h1_change_pct": 35.01,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $10.1K"
+  },
+  "updated_at": "2026-12-18T07:38:00.403176+00:00"
 }
