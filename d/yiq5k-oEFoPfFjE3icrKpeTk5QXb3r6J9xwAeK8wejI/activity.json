@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 626,
+      "ts": "2026-12-18T11:35:04.840595+00:00",
+      "kind": "scan_kill",
+      "mint": "4z3FKta5QvqTxaASfoNEbz8g8p7PSR7AuxkwTwANpump",
+      "name": "X Money",
+      "agent": "scanner",
+      "title": "X Money",
+      "detail": "liq $9.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 625,
       "ts": "2026-12-18T11:34:02.035368+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 426,
-      "ts": "2026-12-14T17:15:55.273680+00:00",
-      "kind": "scan_kill",
-      "mint": "59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump",
-      "name": "Conduit",
-      "agent": "scanner",
-      "title": "Conduit",
-      "detail": "top 10 hold 52%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T11:35:01.454476+00:00"
+  "updated_at": "2026-12-18T11:36:04.234579+00:00"
 }
