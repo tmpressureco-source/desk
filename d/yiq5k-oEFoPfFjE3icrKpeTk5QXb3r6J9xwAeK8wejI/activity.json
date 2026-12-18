@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 562,
+      "ts": "2026-12-18T07:58:21.341870+00:00",
+      "kind": "scan_kill",
+      "mint": "HkhH9T7NAMmULQRWqijAVLtsev7vXjN2ExoRHBaWpump",
+      "name": "laptop",
+      "agent": "scanner",
+      "title": "laptop",
+      "detail": "top 10 hold 96%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 561,
       "ts": "2026-12-18T07:52:29.169208+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 362,
-      "ts": "2026-12-12T12:08:12.358130+00:00",
-      "kind": "scan_kill",
-      "mint": "86BtpRfs2WfhovBpPztEVVYrExzUUmU4nBcsjtrMpump",
-      "name": "$POONtang POULTRY",
-      "agent": "scanner",
-      "title": "$POONtang POULTRY",
-      "detail": "liq $6",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T07:58:17.831366+00:00"
+  "updated_at": "2026-12-18T07:59:20.718832+00:00"
 }

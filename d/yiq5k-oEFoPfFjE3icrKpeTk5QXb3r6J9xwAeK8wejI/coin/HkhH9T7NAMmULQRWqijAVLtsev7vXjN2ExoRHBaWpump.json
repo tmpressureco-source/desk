@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "HkhH9T7NAMmULQRWqijAVLtsev7vXjN2ExoRHBaWpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "laptop",
+    "symbol": "lptp",
+    "pool": "D6ffzAWiZGSM7fFgFBRp9DWeceGyfKaJSQugrPgj9LtV",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T07:57:43.738994+00:00",
     "first_seen_at": "2026-12-18T07:57:43.739087+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T07:58:20.791939+00:00",
+      "price_usd": 2.028e-07,
+      "volume_m5": 1404.53
+    }
+  ],
   "link": "https://fomo.family/coin?address=HkhH9T7NAMmULQRWqijAVLtsev7vXjN2ExoRHBaWpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T07:58:17.833888+00:00"
+  "scan": {
+    "id": 540,
+    "mint": "HkhH9T7NAMmULQRWqijAVLtsev7vXjN2ExoRHBaWpump",
+    "ts": "2026-12-18T07:58:21.341448+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 95.89755903043151,
+    "h1_change_pct": -87.15,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 96%"
+  },
+  "updated_at": "2026-12-18T07:59:20.721453+00:00"
 }
