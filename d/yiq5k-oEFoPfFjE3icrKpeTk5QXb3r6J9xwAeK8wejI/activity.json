@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 636,
+      "ts": "2026-12-18T12:30:18.394079+00:00",
+      "kind": "scan_kill",
+      "mint": "F5UdQmtiUwNTryS9KYqYxyqBD2LzWQ9bGnFD8jrdTeLu",
+      "name": "Turbo Toad",
+      "agent": "scanner",
+      "title": "Turbo Toad",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 635,
       "ts": "2026-12-18T12:28:40.260072+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 436,
-      "ts": "2026-12-14T22:07:02.922691+00:00",
-      "kind": "scan_kill",
-      "mint": "G1zHF6XG7GqPyWUChZbJCrdyQt3TXwRHNd5Hxcvqpump",
-      "name": "ALICE",
-      "agent": "scanner",
-      "title": "ALICE",
-      "detail": "liq $2.1K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T12:30:14.808474+00:00"
+  "updated_at": "2026-12-18T12:31:17.825337+00:00"
 }
