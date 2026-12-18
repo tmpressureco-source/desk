@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 598,
+      "ts": "2026-12-18T10:19:04.111382+00:00",
+      "kind": "scan_kill",
+      "mint": "BSyGcNqjcNDREPujQ9XrkK3HvjNXdz5KK8k25phupump",
+      "name": "dog wif cap",
+      "agent": "scanner",
+      "title": "dog wif cap",
+      "detail": "liq $2",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 597,
       "ts": "2026-12-18T10:06:01.571419+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 398,
-      "ts": "2026-12-13T13:15:11.288757+00:00",
-      "kind": "scan_kill",
-      "mint": "9dpvWTpCDEqFmFRabQxUr8h8nAnCbqd3e7SqNk2Xpump",
-      "name": "UP",
-      "agent": "scanner",
-      "title": "UP",
-      "detail": "liq $74",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:19:00.198907+00:00"
+  "updated_at": "2026-12-18T10:20:02.946611+00:00"
 }

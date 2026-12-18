@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BSyGcNqjcNDREPujQ9XrkK3HvjNXdz5KK8k25phupump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "dog wif cap",
+    "symbol": "cap",
+    "pool": "5pHRx8vMHo2mXZqXM6py1sD67xZF5Y68NzaL9RqMah3E",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T10:16:40.303338+00:00",
     "first_seen_at": "2026-12-18T10:16:40.303430+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:19:03.558601+00:00",
+      "price_usd": 6.129e-10,
+      "volume_m5": 25.54
+    }
+  ],
   "link": "https://fomo.family/coin?address=BSyGcNqjcNDREPujQ9XrkK3HvjNXdz5KK8k25phupump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:19:00.201677+00:00"
+  "scan": {
+    "id": 576,
+    "mint": "BSyGcNqjcNDREPujQ9XrkK3HvjNXdz5KK8k25phupump",
+    "ts": "2026-12-18T10:19:04.110950+00:00",
+    "liquidity_usd": 2.05,
+    "top10_pct": 19.54513105274815,
+    "h1_change_pct": -98.32,
+    "age_min": 2,
+    "verdict": "kill",
+    "reason": "liq $2"
+  },
+  "updated_at": "2026-12-18T10:20:02.949491+00:00"
 }
