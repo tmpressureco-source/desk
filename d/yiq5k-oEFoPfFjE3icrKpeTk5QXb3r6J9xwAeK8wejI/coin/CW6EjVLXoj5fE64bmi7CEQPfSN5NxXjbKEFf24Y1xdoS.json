@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CW6EjVLXoj5fE64bmi7CEQPfSN5NxXjbKEFf24Y1xdoS",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Haaland The Meme King",
+    "symbol": "Haaland",
+    "pool": "6WpePrTTsbe9cLRAUw6V5ya52Z4qgDgeg1kULh9RE4du",
     "chain": "solana",
     "creator": "4L59XRFyUK6uo5Fk3hPTTfsFwejMN6x1GYxnizdaUgbX",
     "creator_balance_at_migration": 35.8282020846149,
     "migrated_at": "2026-12-18T13:01:41.836523+00:00",
     "first_seen_at": "2026-12-18T13:01:41.836620+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:04:23.770450+00:00",
+      "price_usd": 2.942e-05,
+      "volume_m5": 1919.92
+    }
+  ],
   "link": "https://fomo.family/coin?address=CW6EjVLXoj5fE64bmi7CEQPfSN5NxXjbKEFf24Y1xdoS&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:04:20.199624+00:00"
+  "scan": {
+    "id": 623,
+    "mint": "CW6EjVLXoj5fE64bmi7CEQPfSN5NxXjbKEFf24Y1xdoS",
+    "ts": "2026-12-18T13:04:24.327493+00:00",
+    "liquidity_usd": 9720.73,
+    "top10_pct": 79.36431942614279,
+    "h1_change_pct": 28.11,
+    "age_min": 2,
+    "verdict": "kill",
+    "reason": "liq $9.7K"
+  },
+  "updated_at": "2026-12-18T13:05:23.261167+00:00"
 }
