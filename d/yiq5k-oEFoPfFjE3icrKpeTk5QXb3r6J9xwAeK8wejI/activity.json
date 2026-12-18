@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 581,
+      "ts": "2026-12-18T08:52:23.643436+00:00",
+      "kind": "scan_kill",
+      "mint": "A9Mn3AHKhLZMjd26MrtcvsmByy2eSTmrh3NtTNWCDQGN",
+      "name": "Meow World",
+      "agent": "scanner",
+      "title": "Meow World",
+      "detail": "liq $59",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 580,
       "ts": "2026-12-18T08:50:18.636787+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 381,
-      "ts": "2026-12-12T21:06:42.829259+00:00",
-      "kind": "scan_kill",
-      "mint": "GAExqQLKapFjoSY5WEYePB1SxdfeA9BHEfDtyY5wpump",
-      "name": "The Gates Paradox",
-      "agent": "scanner",
-      "title": "The Gates Paradox",
-      "detail": "top 10 hold 93%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T08:52:20.263494+00:00"
+  "updated_at": "2026-12-18T08:53:57.779337+00:00"
 }

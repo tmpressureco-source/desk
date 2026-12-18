@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "A9Mn3AHKhLZMjd26MrtcvsmByy2eSTmrh3NtTNWCDQGN",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Meow World",
+    "symbol": "MEOWWORL",
+    "pool": "Fd8jvm8kjKH27Rk89uLDL7kAABQPkxoVmfTq2vyXUgyJ",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:51:34.858966+00:00",
     "first_seen_at": "2026-12-18T08:51:34.859046+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:52:23.152914+00:00",
+      "price_usd": 1.08e-07,
+      "volume_m5": 134.39
+    }
+  ],
   "link": "https://fomo.family/coin?address=A9Mn3AHKhLZMjd26MrtcvsmByy2eSTmrh3NtTNWCDQGN&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:52:20.266038+00:00"
+  "scan": {
+    "id": 559,
+    "mint": "A9Mn3AHKhLZMjd26MrtcvsmByy2eSTmrh3NtTNWCDQGN",
+    "ts": "2026-12-18T08:52:23.643031+00:00",
+    "liquidity_usd": 59.12,
+    "top10_pct": 89.14856823914461,
+    "h1_change_pct": -42.07,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $59"
+  },
+  "updated_at": "2026-12-18T08:53:57.787791+00:00"
 }
