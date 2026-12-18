@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 631,
+      "ts": "2026-12-18T12:14:22.613452+00:00",
+      "kind": "scan_kill",
+      "mint": "4ynnfsfva2MgwrXaNcL8Ys4id2kEz86oPLHaUnjRpump",
+      "name": "goku coin",
+      "agent": "scanner",
+      "title": "goku coin",
+      "detail": "liq $285",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 630,
+      "ts": "2026-12-18T12:14:22.264562+00:00",
+      "kind": "scan_kill",
+      "mint": "33QG8quMJYZzsTVCRoksxKdtbfUvDgQDtHtM9z2epump",
+      "name": "chair",
+      "agent": "scanner",
+      "title": "chair",
+      "detail": "liq $31",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 629,
       "ts": "2026-12-18T12:09:21.635155+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 431,
-      "ts": "2026-12-14T19:08:36.538522+00:00",
-      "kind": "scan_kill",
-      "mint": "73yqYVQXiWohzDYAiztQPak2ZRVGDDQJgT9B5ctdpump",
-      "name": "Eruc Tremp",
-      "agent": "scanner",
-      "title": "Eruc Tremp",
-      "detail": "top 10 hold 31%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 430,
-      "ts": "2026-12-14T19:06:32.501663+00:00",
-      "kind": "scan_kill",
-      "mint": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
-      "name": "\u306f\u3080\u306b\u304e\u308a",
-      "agent": "scanner",
-      "title": "\u306f\u3080\u306b\u304e\u308a",
-      "detail": "liq $21.0K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T12:13:59.287715+00:00"
+  "updated_at": "2026-12-18T12:15:01.968040+00:00"
 }
