@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "AEWFYADzLtmwzH7cXrzn5fG1NuD1y22qgcYbudZApump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Two Sakuras",
+    "symbol": "2SAKURAS",
+    "pool": "CQbiTzSDdfNfsCvYcfxXUqtAcRdcN2NDWYxoeEofuDaw",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:18:10.560290+00:00",
     "first_seen_at": "2026-12-18T08:18:10.560392+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:18:40.303557+00:00",
+      "price_usd": 6.555e-06,
+      "volume_m5": 1757.2
+    }
+  ],
   "link": "https://fomo.family/coin?address=AEWFYADzLtmwzH7cXrzn5fG1NuD1y22qgcYbudZApump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:18:37.082567+00:00"
+  "scan": {
+    "id": 549,
+    "mint": "AEWFYADzLtmwzH7cXrzn5fG1NuD1y22qgcYbudZApump",
+    "ts": "2026-12-18T08:18:40.618761+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.66815522647667,
+    "h1_change_pct": 0.31,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T08:19:39.759257+00:00"
 }
