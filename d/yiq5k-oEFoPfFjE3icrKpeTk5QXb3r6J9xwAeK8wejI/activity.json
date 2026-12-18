@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 621,
+      "ts": "2026-12-18T11:17:43.350593+00:00",
+      "kind": "scan_kill",
+      "mint": "B35tSvrZfG4RpQKdn6t7PwJieW3xGfY8rxMd69x8pump",
+      "name": "EtchydotFun",
+      "agent": "scanner",
+      "title": "EtchydotFun",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 620,
       "ts": "2026-12-18T11:12:16.443238+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 421,
-      "ts": "2026-12-14T14:10:39.629681+00:00",
-      "kind": "scan_kill",
-      "mint": "F3Srj87rBemuMhz6QswUCzKHLHy5gxm24YcL3ZCnpump",
-      "name": "La Misery",
-      "agent": "scanner",
-      "title": "La Misery",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T11:17:39.044817+00:00"
+  "updated_at": "2026-12-18T11:18:42.096972+00:00"
 }

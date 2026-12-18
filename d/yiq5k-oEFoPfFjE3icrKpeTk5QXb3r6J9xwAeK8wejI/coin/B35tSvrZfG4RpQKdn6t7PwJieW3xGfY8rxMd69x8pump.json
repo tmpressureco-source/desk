@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "B35tSvrZfG4RpQKdn6t7PwJieW3xGfY8rxMd69x8pump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "EtchydotFun",
+    "symbol": "Etchy",
+    "pool": "9ugWWQ8DZknEPMJXAptNn7XVRoMYJe91u3ctFpWFPijW",
     "chain": "solana",
     "creator": "7MLsvwsua8Yute3EhzrXGSmUz4KotXj7LkvTkr6nfSsm",
     "creator_balance_at_migration": 0.0,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=B35tSvrZfG4RpQKdn6t7PwJieW3xGfY8rxMd69x8pump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T11:17:39.050630+00:00"
+  "scan": {
+    "id": 599,
+    "mint": "B35tSvrZfG4RpQKdn6t7PwJieW3xGfY8rxMd69x8pump",
+    "ts": "2026-12-18T11:17:43.350095+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 100.00000000000001,
+    "h1_change_pct": null,
+    "age_min": 5,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T11:18:42.100731+00:00"
 }
