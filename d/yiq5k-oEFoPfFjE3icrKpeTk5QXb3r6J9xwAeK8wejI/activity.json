@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 613,
+      "ts": "2026-12-18T10:49:56.757151+00:00",
+      "kind": "scan_kill",
+      "mint": "Gq7KHXiR3EgywMqAHdzRtR5hPWWB8rKGjTLT1yV6Qh5v",
+      "name": "PLANETON",
+      "agent": "scanner",
+      "title": "PLANETON",
+      "detail": "liq $11",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 612,
+      "ts": "2026-12-18T10:49:56.435909+00:00",
+      "kind": "scan_kill",
+      "mint": "DbgipuBwwEupuwYFBBuMwNhqbcaNuKmCcL6gUs2fpump",
+      "name": "Roaring Kitty",
+      "agent": "scanner",
+      "title": "Roaring Kitty",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 611,
       "ts": "2026-12-18T10:48:47.082462+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 413,
-      "ts": "2026-12-14T03:15:03.948670+00:00",
-      "kind": "scan_kill",
-      "mint": "B3febSFthX5ZUazqLLhGt9Zv2xEHfi9huV2fYyHCpump",
-      "name": "DICE",
-      "agent": "scanner",
-      "title": "DICE",
-      "detail": "liq $19",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 412,
-      "ts": "2026-12-14T01:09:01.567397+00:00",
-      "kind": "scan_kill",
-      "mint": "8JYM6VAWJsNqY1YD59tb3roQ5ReVGpLxJbyPsLu6pump",
-      "name": "The Shitcoiners",
-      "agent": "scanner",
-      "title": "The Shitcoiners",
-      "detail": "top 10 hold 100%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:49:52.915752+00:00"
+  "updated_at": "2026-12-18T10:50:55.760945+00:00"
 }

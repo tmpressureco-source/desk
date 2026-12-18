@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "Gq7KHXiR3EgywMqAHdzRtR5hPWWB8rKGjTLT1yV6Qh5v",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "PLANETON",
+    "symbol": "$PLAN",
+    "pool": "4DPchyU39WFjWmQLNWNCuwB7tUzAhZnFrbvs54nVJ2Jw",
     "chain": "solana",
-    "creator": null,
-    "creator_balance_at_migration": null,
+    "creator": "B3pW8iJsWgQrApUmYj7G2xU628668yMDJcAFyNeAAgG7",
+    "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T10:49:52.909419+00:00",
     "first_seen_at": "2026-12-18T10:49:52.909513+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:49:56.436341+00:00",
+      "price_usd": 1.98e-08,
+      "volume_m5": 174.97
+    }
+  ],
   "link": "https://fomo.family/coin?address=Gq7KHXiR3EgywMqAHdzRtR5hPWWB8rKGjTLT1yV6Qh5v&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:49:52.918743+00:00"
+  "scan": {
+    "id": 591,
+    "mint": "Gq7KHXiR3EgywMqAHdzRtR5hPWWB8rKGjTLT1yV6Qh5v",
+    "ts": "2026-12-18T10:49:56.756747+00:00",
+    "liquidity_usd": 11.08,
+    "top10_pct": 95.1909170790085,
+    "h1_change_pct": -26.78,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $11"
+  },
+  "updated_at": "2026-12-18T10:50:55.763919+00:00"
 }
