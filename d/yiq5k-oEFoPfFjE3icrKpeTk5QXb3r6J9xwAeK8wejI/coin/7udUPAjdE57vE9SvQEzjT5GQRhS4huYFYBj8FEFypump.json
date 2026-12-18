@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "7udUPAjdE57vE9SvQEzjT5GQRhS4huYFYBj8FEFypump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "CASHKITTY",
+    "symbol": "$MEOW$",
+    "pool": "6beGDWzERMBYyQt82V78EJPswQWo7KfevhCeJw5HpuSp",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T08:20:03.292810+00:00",
     "first_seen_at": "2026-12-18T08:20:03.292893+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:20:44.899731+00:00",
+      "price_usd": 5.229e-09,
+      "volume_m5": 50.8
+    }
+  ],
   "link": "https://fomo.family/coin?address=7udUPAjdE57vE9SvQEzjT5GQRhS4huYFYBj8FEFypump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:20:42.342384+00:00"
+  "scan": {
+    "id": 550,
+    "mint": "7udUPAjdE57vE9SvQEzjT5GQRhS4huYFYBj8FEFypump",
+    "ts": "2026-12-18T08:20:45.468033+00:00",
+    "liquidity_usd": 11.2,
+    "top10_pct": 15.97290456534925,
+    "h1_change_pct": -96.16,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $11"
+  },
+  "updated_at": "2026-12-18T08:21:44.839729+00:00"
 }
