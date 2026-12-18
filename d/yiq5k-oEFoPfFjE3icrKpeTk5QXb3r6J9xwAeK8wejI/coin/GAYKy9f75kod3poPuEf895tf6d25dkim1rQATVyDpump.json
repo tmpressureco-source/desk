@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "GAYKy9f75kod3poPuEf895tf6d25dkim1rQATVyDpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "VEXQALON",
+    "symbol": "VQX",
+    "pool": "3q8NqU3si7JCVwMAmcvUoYrQfyKDRNWt2CmX9FDr7fVg",
     "chain": "solana",
     "creator": "D3mvKhCxdRPY6Prmz4S2VcUTEt7puaCthFVt5NhckquB",
     "creator_balance_at_migration": 9.735457645851161,
     "migrated_at": "2026-12-18T08:29:44.191438+00:00",
     "first_seen_at": "2026-12-18T08:29:44.191533+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T08:30:08.761447+00:00",
+      "price_usd": 2.273e-05,
+      "volume_m5": 5.9
+    }
+  ],
   "link": "https://fomo.family/coin?address=GAYKy9f75kod3poPuEf895tf6d25dkim1rQATVyDpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T08:30:05.780823+00:00"
+  "scan": {
+    "id": 552,
+    "mint": "GAYKy9f75kod3poPuEf895tf6d25dkim1rQATVyDpump",
+    "ts": "2026-12-18T08:30:09.277001+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 42.47675424783296,
+    "h1_change_pct": 5.39,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 42%"
+  },
+  "updated_at": "2026-12-18T08:31:08.692877+00:00"
 }
