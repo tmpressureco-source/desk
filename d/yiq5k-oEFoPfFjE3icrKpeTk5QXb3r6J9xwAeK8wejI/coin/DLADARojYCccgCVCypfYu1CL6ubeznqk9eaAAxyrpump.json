@@ -15,10 +15,25 @@
       "ts": "2026-12-18T09:46:05.194193+00:00",
       "price_usd": 2.294e-10,
       "volume_m5": 19.96
+    },
+    {
+      "ts": "2026-12-18T09:47:07.748129+00:00",
+      "price_usd": 2.203e-10,
+      "volume_m5": 19.96
     }
   ],
   "link": "https://fomo.family/coin?address=DLADARojYCccgCVCypfYu1CL6ubeznqk9eaAAxyrpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T09:47:04.601618+00:00"
+  "scan": {
+    "id": 571,
+    "mint": "DLADARojYCccgCVCypfYu1CL6ubeznqk9eaAAxyrpump",
+    "ts": "2026-12-18T09:47:08.313047+00:00",
+    "liquidity_usd": 0.94,
+    "top10_pct": 5.91009986141635,
+    "h1_change_pct": -98.81,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $1"
+  },
+  "updated_at": "2026-12-18T09:48:15.544639+00:00"
 }
