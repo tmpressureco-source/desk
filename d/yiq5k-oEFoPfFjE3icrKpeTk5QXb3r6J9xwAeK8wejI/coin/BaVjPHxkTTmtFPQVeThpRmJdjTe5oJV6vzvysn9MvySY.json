@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "BaVjPHxkTTmtFPQVeThpRmJdjTe5oJV6vzvysn9MvySY",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "compass type",
+    "symbol": "co77",
+    "pool": "Fzt5mLC4PfgsasefBmjpQjqpKvi8Lg82AX4gMvmnufsR",
     "chain": "solana",
     "creator": "B3pW8iJsWgQrApUmYj7G2xU628668yMDJcAFyNeAAgG7",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T13:23:25.625300+00:00",
     "first_seen_at": "2026-12-18T13:23:25.625418+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:24:35.525617+00:00",
+      "price_usd": 8.65e-10,
+      "volume_m5": 119.26
+    }
+  ],
   "link": "https://fomo.family/coin?address=BaVjPHxkTTmtFPQVeThpRmJdjTe5oJV6vzvysn9MvySY&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:24:18.322368+00:00"
+  "scan": {
+    "id": 633,
+    "mint": "BaVjPHxkTTmtFPQVeThpRmJdjTe5oJV6vzvysn9MvySY",
+    "ts": "2026-12-18T13:24:36.054096+00:00",
+    "liquidity_usd": 2.99,
+    "top10_pct": 12.9335428848449,
+    "h1_change_pct": -97.49,
+    "age_min": 1,
+    "verdict": "kill",
+    "reason": "liq $3"
+  },
+  "updated_at": "2026-12-18T13:25:35.460398+00:00"
 }

@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8FUFWcSsppYsazncbDawL2chgCd7VmCpBdhVphvoQrmn",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Mighty Mochi",
+    "symbol": "MOCHI",
+    "pool": "219k9aKvMbiWez84TxmkMu8DHNUnFKFPrSzx4nRJMMMW",
     "chain": "solana",
     "creator": "riEn5EXYULFcRGyBxEh1rsw6dkVojnmpZ1oa8oyBoj4",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T13:23:52.960133+00:00",
     "first_seen_at": "2026-12-18T13:23:52.960219+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T13:24:36.054956+00:00",
+      "price_usd": 1.336e-09,
+      "volume_m5": 30.62
+    }
+  ],
   "link": "https://fomo.family/coin?address=8FUFWcSsppYsazncbDawL2chgCd7VmCpBdhVphvoQrmn&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:24:18.322161+00:00"
+  "scan": {
+    "id": 634,
+    "mint": "8FUFWcSsppYsazncbDawL2chgCd7VmCpBdhVphvoQrmn",
+    "ts": "2026-12-18T13:24:36.397266+00:00",
+    "liquidity_usd": 3.58,
+    "top10_pct": 34.36763933208105,
+    "h1_change_pct": -97.34,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $4"
+  },
+  "updated_at": "2026-12-18T13:25:35.460182+00:00"
 }

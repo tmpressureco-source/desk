@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 656,
+      "ts": "2026-12-18T13:24:36.397752+00:00",
+      "kind": "scan_kill",
+      "mint": "8FUFWcSsppYsazncbDawL2chgCd7VmCpBdhVphvoQrmn",
+      "name": "Mighty Mochi",
+      "agent": "scanner",
+      "title": "Mighty Mochi",
+      "detail": "liq $4",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 655,
+      "ts": "2026-12-18T13:24:36.054551+00:00",
+      "kind": "scan_kill",
+      "mint": "BaVjPHxkTTmtFPQVeThpRmJdjTe5oJV6vzvysn9MvySY",
+      "name": "compass type",
+      "agent": "scanner",
+      "title": "compass type",
+      "detail": "liq $3",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 654,
       "ts": "2026-12-18T13:20:38.690036+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 456,
-      "ts": "2026-12-15T13:08:02.996874+00:00",
-      "kind": "scan_kill",
-      "mint": "2AtVC5wbgQpmou4WszF28E57pcAnL4KsDytykEPqpump",
-      "name": "1",
-      "agent": "scanner",
-      "title": "1",
-      "detail": "top 10 hold 94%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 455,
-      "ts": "2026-12-15T13:08:02.598562+00:00",
-      "kind": "scan_kill",
-      "mint": "BDzNc5LWJLhg3iJV7kMyoiLdqnxLjtThKeP1cRgCpump",
-      "name": "L\u0130ANG",
-      "agent": "scanner",
-      "title": "L\u0130ANG",
-      "detail": "top 10 hold 91%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T13:24:18.319314+00:00"
+  "updated_at": "2026-12-18T13:25:35.457015+00:00"
 }
