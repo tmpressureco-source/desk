@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "B9XBKMLMvThP2MbhPvieEjZxRVWvPGTigC7EWWKYpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Sakura",
+    "symbol": "SAKURA",
+    "pool": "iPSVuEGq1bvd1746aYPyosuSpDrypveLErWFGWw2jwU",
     "chain": "solana",
     "creator": "5xNqU4pYcmJK6NTeQxARFbBD7rUiScouB8pLvhBB7Guf",
     "creator_balance_at_migration": 31.488481629948687,
     "migrated_at": "2026-12-18T10:48:15.220415+00:00",
     "first_seen_at": "2026-12-18T10:48:15.220502+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:48:46.546457+00:00",
+      "price_usd": 1.696e-05,
+      "volume_m5": 4509.75
+    }
+  ],
   "link": "https://fomo.family/coin?address=B9XBKMLMvThP2MbhPvieEjZxRVWvPGTigC7EWWKYpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:48:43.632397+00:00"
+  "scan": {
+    "id": 589,
+    "mint": "B9XBKMLMvThP2MbhPvieEjZxRVWvPGTigC7EWWKYpump",
+    "ts": "2026-12-18T10:48:47.081925+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 54.451489045547795,
+    "h1_change_pct": 450.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 54%"
+  },
+  "updated_at": "2026-12-18T10:49:52.919249+00:00"
 }
