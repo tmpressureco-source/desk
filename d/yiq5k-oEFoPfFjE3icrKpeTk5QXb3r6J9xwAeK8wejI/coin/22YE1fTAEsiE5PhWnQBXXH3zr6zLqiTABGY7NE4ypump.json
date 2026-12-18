@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "22YE1fTAEsiE5PhWnQBXXH3zr6zLqiTABGY7NE4ypump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "microcok",
+    "symbol": "cok",
+    "pool": "663pdAg8LSVXLcHfdLAhVzPJuiwh1J8SBoaaXtxC9qDU",
     "chain": "solana",
     "creator": "gfVERfq8yr5eN9P7d4QbzWb5DiG9ufQsRdWvDuyYpf5",
     "creator_balance_at_migration": 0.0,
     "migrated_at": "2026-12-18T10:43:36.390727+00:00",
     "first_seen_at": "2026-12-18T10:43:36.390813+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:44:30.952396+00:00",
+      "price_usd": 2.62e-07,
+      "volume_m5": 54.8
+    }
+  ],
   "link": "https://fomo.family/coin?address=22YE1fTAEsiE5PhWnQBXXH3zr6zLqiTABGY7NE4ypump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:44:28.238265+00:00"
+  "scan": {
+    "id": 587,
+    "mint": "22YE1fTAEsiE5PhWnQBXXH3zr6zLqiTABGY7NE4ypump",
+    "ts": "2026-12-18T10:44:31.528088+00:00",
+    "liquidity_usd": 39.99,
+    "top10_pct": 99.3592042125088,
+    "h1_change_pct": 645.0,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $40"
+  },
+  "updated_at": "2026-12-18T10:46:37.593322+00:00"
 }

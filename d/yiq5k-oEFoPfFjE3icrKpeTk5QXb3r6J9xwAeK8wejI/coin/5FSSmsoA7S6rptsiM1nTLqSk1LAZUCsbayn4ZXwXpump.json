@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "5FSSmsoA7S6rptsiM1nTLqSk1LAZUCsbayn4ZXwXpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "SATINU",
+    "symbol": "SATINU",
+    "pool": "7mr8h2GCcQWePzmtFdDMekrA9MzowrFP2yQc9mQiPTwR",
     "chain": "solana",
     "creator": "E1cQdYZUdZ5NefETnXdNRfZUvyXeiKuEVDQFdQxEgn53",
     "creator_balance_at_migration": 44.989375039730355,
     "migrated_at": "2026-12-18T10:43:52.441346+00:00",
     "first_seen_at": "2026-12-18T10:43:52.441431+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T10:44:31.529153+00:00",
+      "price_usd": 1.807e-09,
+      "volume_m5": null
+    }
+  ],
   "link": "https://fomo.family/coin?address=5FSSmsoA7S6rptsiM1nTLqSk1LAZUCsbayn4ZXwXpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T10:44:28.238041+00:00"
+  "scan": {
+    "id": 588,
+    "mint": "5FSSmsoA7S6rptsiM1nTLqSk1LAZUCsbayn4ZXwXpump",
+    "ts": "2026-12-18T10:44:31.841702+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.46017930156945,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 99%"
+  },
+  "updated_at": "2026-12-18T10:46:37.592892+00:00"
 }

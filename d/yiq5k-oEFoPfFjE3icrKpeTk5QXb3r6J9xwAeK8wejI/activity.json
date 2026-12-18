@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 610,
+      "ts": "2026-12-18T10:44:31.842118+00:00",
+      "kind": "scan_kill",
+      "mint": "5FSSmsoA7S6rptsiM1nTLqSk1LAZUCsbayn4ZXwXpump",
+      "name": "SATINU",
+      "agent": "scanner",
+      "title": "SATINU",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 609,
+      "ts": "2026-12-18T10:44:31.528756+00:00",
+      "kind": "scan_kill",
+      "mint": "22YE1fTAEsiE5PhWnQBXXH3zr6zLqiTABGY7NE4ypump",
+      "name": "microcok",
+      "agent": "scanner",
+      "title": "microcok",
+      "detail": "liq $40",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 608,
       "ts": "2026-12-18T10:43:29.510317+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 410,
-      "ts": "2026-12-13T22:10:18.526750+00:00",
-      "kind": "scan_kill",
-      "mint": "Dhk6Z3TnELdycPpJG9WJfhWfssdpe8EXX5P4MNyspump",
-      "name": "The PumpFun Bull",
-      "agent": "scanner",
-      "title": "The PumpFun Bull",
-      "detail": "top 10 hold 50%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 409,
-      "ts": "2026-12-13T22:10:18.154520+00:00",
-      "kind": "scan_kill",
-      "mint": "9gvN5wb7rFTHY3edZ7ziXwQrsN86ambCDRMigMXmpump",
-      "name": "DERPCAT",
-      "agent": "scanner",
-      "title": "DERPCAT",
-      "detail": "liq $14",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T10:44:28.235294+00:00"
+  "updated_at": "2026-12-18T10:46:37.588906+00:00"
 }
