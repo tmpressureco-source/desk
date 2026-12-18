@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 594,
+      "ts": "2026-12-18T09:51:06.355886+00:00",
+      "kind": "scan_kill",
+      "mint": "EriCMdNVE9uKnhjdapFKP6nex6bRNciWdB77pHFBpump",
+      "name": "MushPotato",
+      "agent": "scanner",
+      "title": "MushPotato",
+      "detail": "liq $1",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 593,
       "ts": "2026-12-18T09:47:08.313512+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 394,
-      "ts": "2026-12-13T09:07:19.454320+00:00",
-      "kind": "scan_kill",
-      "mint": "EYHMJYErbvLa7tuhvjp1VbZQ1hge8YSKDipWxoBK5oSR",
-      "name": "Wild Cactus",
-      "agent": "scanner",
-      "title": "Wild Cactus",
-      "detail": "liq $2",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T09:51:02.891210+00:00"
+  "updated_at": "2026-12-18T09:52:52.087702+00:00"
 }

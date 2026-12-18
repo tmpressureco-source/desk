@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "EriCMdNVE9uKnhjdapFKP6nex6bRNciWdB77pHFBpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "MushPotato",
+    "symbol": "SALmoon2",
+    "pool": "G34kTSR4LUumqGBtccgULxGQeAkZg8rpsfmYTaAoe7M1",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T09:51:02.874049+00:00",
     "first_seen_at": "2026-12-18T09:51:02.874231+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T09:51:05.835490+00:00",
+      "price_usd": 3.127e-10,
+      "volume_m5": 4.99
+    }
+  ],
   "link": "https://fomo.family/coin?address=EriCMdNVE9uKnhjdapFKP6nex6bRNciWdB77pHFBpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T09:51:02.896026+00:00"
+  "scan": {
+    "id": 572,
+    "mint": "EriCMdNVE9uKnhjdapFKP6nex6bRNciWdB77pHFBpump",
+    "ts": "2026-12-18T09:51:06.355409+00:00",
+    "liquidity_usd": 0.88,
+    "top10_pct": 72.81578014413515,
+    "h1_change_pct": -97.79,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $1"
+  },
+  "updated_at": "2026-12-18T09:52:52.094718+00:00"
 }
