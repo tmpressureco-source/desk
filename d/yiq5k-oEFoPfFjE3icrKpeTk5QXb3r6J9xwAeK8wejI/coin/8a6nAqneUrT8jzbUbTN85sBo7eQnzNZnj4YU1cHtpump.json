@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "8a6nAqneUrT8jzbUbTN85sBo7eQnzNZnj4YU1cHtpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "LMAO",
+    "symbol": "LMAO",
+    "pool": "BeBgZJrPZrNs718Tdbz5tbbfzrRjTphxaFqfCyTSkddL",
     "chain": "solana",
     "creator": null,
     "creator_balance_at_migration": null,
     "migrated_at": "2026-12-18T06:45:57.182649+00:00",
     "first_seen_at": "2026-12-18T06:45:57.182762+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T06:46:20.417417+00:00",
+      "price_usd": 4.425e-09,
+      "volume_m5": 28.03
+    }
+  ],
   "link": "https://fomo.family/coin?address=8a6nAqneUrT8jzbUbTN85sBo7eQnzNZnj4YU1cHtpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T06:46:17.871650+00:00"
+  "scan": {
+    "id": 524,
+    "mint": "8a6nAqneUrT8jzbUbTN85sBo7eQnzNZnj4YU1cHtpump",
+    "ts": "2026-12-18T06:46:20.901489+00:00",
+    "liquidity_usd": 7.47,
+    "top10_pct": 25.0662691193443,
+    "h1_change_pct": -93.77,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $7"
+  },
+  "updated_at": "2026-12-18T06:47:20.342802+00:00"
 }

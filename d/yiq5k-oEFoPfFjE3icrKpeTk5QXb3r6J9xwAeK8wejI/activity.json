@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 546,
+      "ts": "2026-12-18T06:46:20.902063+00:00",
+      "kind": "scan_kill",
+      "mint": "8a6nAqneUrT8jzbUbTN85sBo7eQnzNZnj4YU1cHtpump",
+      "name": "LMAO",
+      "agent": "scanner",
+      "title": "LMAO",
+      "detail": "liq $7",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 545,
       "ts": "2026-12-18T06:45:18.430355+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 346,
-      "ts": "2026-12-11T20:18:26.670107+00:00",
-      "kind": "scan_kill",
-      "mint": "Bra2kEVq1Rezy3sRstA8N2JmbBXnas9BUZrtWwhHpump",
-      "name": "LMAO",
-      "agent": "scanner",
-      "title": "LMAO",
-      "detail": "liq $6",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T06:46:17.869181+00:00"
+  "updated_at": "2026-12-18T06:47:20.340265+00:00"
 }
