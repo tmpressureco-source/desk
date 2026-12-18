@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 536,
+      "ts": "2026-12-18T06:27:32.866805+00:00",
+      "kind": "scan_kill",
+      "mint": "4pLPG2CekpEykcH4gZiNWuSVfmYVR79YRUVXE6s8pump",
+      "name": "fluffy",
+      "agent": "scanner",
+      "title": "fluffy",
+      "detail": "liq $10",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 535,
+      "ts": "2026-12-18T06:27:32.468987+00:00",
+      "kind": "scan_kill",
+      "mint": "63KRR83artCkKjeXfHzQwPEzg9rhzKXo4PWWRrBZpump",
+      "name": "Marvel Avengers: Doomsday",
+      "agent": "scanner",
+      "title": "Marvel Avengers: Doomsday",
+      "detail": "liq $13.0K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 534,
       "ts": "2026-12-18T05:15:19.891773+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 336,
-      "ts": "2026-12-11T16:08:38.128975+00:00",
-      "kind": "scan_kill",
-      "mint": "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH",
-      "name": "Bitcoin Cat",
-      "agent": "scanner",
-      "title": "Bitcoin Cat",
-      "detail": "top 10 hold 40%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 335,
-      "ts": "2026-12-11T16:08:37.798240+00:00",
-      "kind": "scan_kill",
-      "mint": "12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump",
-      "name": "This is fine",
-      "agent": "scanner",
-      "title": "This is fine",
-      "detail": "liq $9.0K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T06:27:28.097818+00:00"
+  "updated_at": "2026-12-18T06:28:31.091118+00:00"
 }
