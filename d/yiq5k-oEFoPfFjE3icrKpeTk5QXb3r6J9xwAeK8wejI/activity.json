@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 628,
+      "ts": "2026-12-18T11:44:18.968855+00:00",
+      "kind": "scan_kill",
+      "mint": "CYrAc2n8ZWxxSCTQ9PxDTpo24WQCNivh8emV5RvFpump",
+      "name": "Sakura Fren",
+      "agent": "scanner",
+      "title": "Sakura Fren",
+      "detail": "liq $6.2K",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 627,
       "ts": "2026-12-18T11:43:16.847974+00:00",
       "kind": "scan_kill",
@@ -2785,21 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 428,
-      "ts": "2026-12-14T19:06:31.718560+00:00",
-      "kind": "scan_kill",
-      "mint": "Aywj1MqtPYyAFNUkoR2HQpvGvrtoWsARjLmYdopQpump",
-      "name": "monke",
-      "agent": "scanner",
-      "title": "monke",
-      "detail": "liq $2.7K",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T11:44:15.634816+00:00"
+  "updated_at": "2026-12-18T11:45:18.405619+00:00"
 }

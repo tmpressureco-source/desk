@@ -1,18 +1,34 @@
 {
   "coin": {
     "mint": "CYrAc2n8ZWxxSCTQ9PxDTpo24WQCNivh8emV5RvFpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Sakura Fren",
+    "symbol": "Ino",
+    "pool": "HV8ipPRjb7HYLjuv6ipvENhwmeD1Ni9C6yvxEGDt9t1f",
     "chain": "solana",
     "creator": "4MUizXRtKDg2cNaLnVX4pfWaqhcMiYqh4BW7Gsggjzhe",
     "creator_balance_at_migration": 40.518721582221,
     "migrated_at": "2026-12-18T11:43:26.864687+00:00",
     "first_seen_at": "2026-12-18T11:43:26.864795+00:00"
   },
-  "prices": [],
+  "prices": [
+    {
+      "ts": "2026-12-18T11:44:18.466252+00:00",
+      "price_usd": 1.31e-05,
+      "volume_m5": 2318.69
+    }
+  ],
   "link": "https://fomo.family/coin?address=CYrAc2n8ZWxxSCTQ9PxDTpo24WQCNivh8emV5RvFpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T11:44:15.637539+00:00"
+  "scan": {
+    "id": 606,
+    "mint": "CYrAc2n8ZWxxSCTQ9PxDTpo24WQCNivh8emV5RvFpump",
+    "ts": "2026-12-18T11:44:18.968438+00:00",
+    "liquidity_usd": 6169.62,
+    "top10_pct": 73.17700713741274,
+    "h1_change_pct": -42.33,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "liq $6.2K"
+  },
+  "updated_at": "2026-12-18T11:45:18.408434+00:00"
 }
