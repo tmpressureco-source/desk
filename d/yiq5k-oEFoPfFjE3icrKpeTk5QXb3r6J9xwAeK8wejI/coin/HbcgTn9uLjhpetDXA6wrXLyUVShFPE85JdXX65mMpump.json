@@ -1,9 +1,9 @@
 {
   "coin": {
     "mint": "HbcgTn9uLjhpetDXA6wrXLyUVShFPE85JdXX65mMpump",
-    "name": null,
-    "symbol": null,
-    "pool": null,
+    "name": "Banks",
+    "symbol": "Banks",
+    "pool": "EQ4rgH4SfWtnsaa6kxS1rPLorsdxGMjgtx3rz8djkTac",
     "chain": "solana",
     "creator": "GRgyKHmEibzZqX51EX2wDfY7CMjJeiBaZY6bUna41esK",
     "creator_balance_at_migration": 98.177472737321,
@@ -13,6 +13,16 @@
   "prices": [],
   "link": "https://fomo.family/coin?address=HbcgTn9uLjhpetDXA6wrXLyUVShFPE85JdXX65mMpump&chainId=1399811149&r=savipww&source=share_link",
   "audit": null,
-  "scan": null,
-  "updated_at": "2026-12-18T13:34:26.018301+00:00"
+  "scan": {
+    "id": 640,
+    "mint": "HbcgTn9uLjhpetDXA6wrXLyUVShFPE85JdXX65mMpump",
+    "ts": "2026-12-18T13:34:29.845295+00:00",
+    "liquidity_usd": null,
+    "top10_pct": 99.99999999999999,
+    "h1_change_pct": null,
+    "age_min": 0,
+    "verdict": "kill",
+    "reason": "top 10 hold 100%"
+  },
+  "updated_at": "2026-12-18T13:37:00.745059+00:00"
 }

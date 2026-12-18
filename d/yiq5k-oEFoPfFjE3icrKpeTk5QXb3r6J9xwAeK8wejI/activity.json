@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 662,
+      "ts": "2026-12-18T13:34:29.845940+00:00",
+      "kind": "scan_kill",
+      "mint": "HbcgTn9uLjhpetDXA6wrXLyUVShFPE85JdXX65mMpump",
+      "name": "Banks",
+      "agent": "scanner",
+      "title": "Banks",
+      "detail": "top 10 hold 100%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
+      "id": 661,
+      "ts": "2026-12-18T13:34:29.461758+00:00",
+      "kind": "scan_kill",
+      "mint": "GxNkRpwUktDVwY3akzGa3uSWsiSyPzRZgvEbPzHApump",
+      "name": "STENKS",
+      "agent": "scanner",
+      "title": "STENKS",
+      "detail": "top 10 hold 99%",
+      "amount_usd": null,
+      "pct": null,
+      "link": null,
+      "read_at": null
+    },
+    {
       "id": 660,
       "ts": "2026-12-18T13:26:42.142575+00:00",
       "kind": "scan_kill",
@@ -2771,35 +2799,7 @@
       "pct": null,
       "link": null,
       "read_at": null
-    },
-    {
-      "id": 462,
-      "ts": "2026-12-15T16:10:24.374912+00:00",
-      "kind": "scan_kill",
-      "mint": "4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump",
-      "name": "HODL",
-      "agent": "scanner",
-      "title": "HODL",
-      "detail": "top 10 hold 41%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
-    },
-    {
-      "id": 461,
-      "ts": "2026-12-15T16:09:23.885720+00:00",
-      "kind": "scan_kill",
-      "mint": "Cp5caefJRePrmeUV7HJf7X18c2MbAdNH5UNgdLNXpump",
-      "name": "Kanji",
-      "agent": "scanner",
-      "title": "Kanji",
-      "detail": "top 10 hold 47%",
-      "amount_usd": null,
-      "pct": null,
-      "link": null,
-      "read_at": null
     }
   ],
-  "updated_at": "2026-12-18T13:34:26.015278+00:00"
+  "updated_at": "2026-12-18T13:37:00.736564+00:00"
 }
